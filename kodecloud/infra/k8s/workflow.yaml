@@ -1,0 +1,41 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Workflow
+metadata:
+  generateName: kodecloud-churn-
+  namespace: argo
+spec:
+  entrypoint: lifecycle
+  serviceAccountName: pipeline
+  securityContext:
+    runAsNonRoot: true
+    runAsUser: 10001
+    fsGroup: 10001
+  volumeClaimTemplates:
+    - metadata: {name: artifacts}
+      spec:
+        accessModes: [ReadWriteOnce]
+        resources:
+          requests: {storage: 1Gi}
+  templates:
+    - name: lifecycle
+      dag:
+        tasks:
+          - name: train-monitor-retrain
+            template: pipeline
+          - name: validate-promotion
+            dependencies: [train-monitor-retrain]
+            template: validate
+    - name: pipeline
+      container:
+        image: kodecloud-mlops:local
+        imagePullPolicy: Never
+        command: [python, -m, mlops.cli, capstone, --output, /results/run]
+        volumeMounts: [{name: artifacts, mountPath: /results}]
+    - name: validate
+      container:
+        image: kodecloud-mlops:local
+        imagePullPolicy: Never
+        command: [python, -c]
+        args:
+          - "import json; from pathlib import Path; p=Path('/results/run'); r=json.loads((p/'summary.json').read_text()); assert r['promotion']['retrained']; assert (p/'active-model.json').exists(); print(json.dumps(r, indent=2))"
+        volumeMounts: [{name: artifacts, mountPath: /results}]

@@ -1,0 +1,1 @@
+"""Local MLOps curriculum projects."""

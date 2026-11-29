@@ -1,0 +1,20 @@
+apiVersion: v1
+kind: ServiceAccount
+metadata: {name: pipeline, namespace: argo}
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata: {name: pipeline-executor, namespace: argo}
+rules:
+  - apiGroups: [argoproj.io]
+    resources: [workflowtaskresults]
+    verbs: [create, patch]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata: {name: pipeline-executor, namespace: argo}
+subjects:
+  - kind: ServiceAccount
+    name: pipeline
+    namespace: argo
+roleRef: {apiGroup: rbac.authorization.k8s.io, kind: Role, name: pipeline-executor}

@@ -1,0 +1,25 @@
+services:
+  api:
+    build: ..
+    ports: ['127.0.0.1:8000:8000']
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+  prometheus:
+    image: prom/prometheus:v3.2.1
+    volumes: ['./prometheus.yaml:/etc/prometheus/prometheus.yml:ro']
+    ports: ['127.0.0.1:9090:9090']
+    depends_on: [api]
+  grafana:
+    image: grafana/grafana:11.6.0
+    environment:
+      GF_SECURITY_ADMIN_USER: learner
+      GF_SECURITY_ADMIN_PASSWORD: local-learning-only
+      GF_USERS_ALLOW_SIGN_UP: 'false'
+    volumes:
+      - './grafana/provisioning:/etc/grafana/provisioning:ro'
+      - './grafana/dashboard.json:/var/lib/grafana/dashboards/churn.json:ro'
+    ports: ['127.0.0.1:3000:3000']
+    depends_on: [prometheus]

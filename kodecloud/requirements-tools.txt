@@ -1,0 +1,7 @@
+-r requirements.txt
+dvc==3.66.1
+mlflow==3.12.0
+feast==0.60.0
+evidently==0.7.21
+pyarrow>=18,<24
+pydantic==2.12.5
