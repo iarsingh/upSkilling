@@ -1,6 +1,6 @@
 # Carousel calendar
 
-72 seven-page LinkedIn document carousels, published Tuesday and Thursday at 08:00 Asia/Kolkata from 2026-10-08 to 2027-06-15. The first 48 (to 2027-03-23) replaced the 515 upcoming daily and FDE posts, many of which repeated the same topics. The second phase (from 2027-03-25) covers the multi-cloud FDE skill set.
+Originally 72 seven-page LinkedIn document carousels, scheduled Tuesday and Thursday at 08:00 Asia/Kolkata from 2026-10-08 to 2027-06-15. The first 48 (to 2027-03-23) replaced the 515 upcoming daily and FDE posts, many of which repeated the same topics. The second phase (from 2027-03-25) covers the multi-cloud FDE skill set.
 
 | Series | Carousels | Accent |
 | --- | --- | --- |
@@ -14,6 +14,8 @@
 | Multi-Cloud FDE Stack (phase 2) | 8 | teal |
 | FDE Scenario Drills (phase 2) | 8 | pink |
 | FDE Interview Prep (phase 2) | 8 | lime |
+
+As of 2 December 2026, 15 confirmed published carousels have been removed from the active calendar, drafts and generated output. Their LinkedIn IDs and publication evidence remain in `../publish-state.json`. The planner excludes those IDs without shifting any dates. There are 57 remaining carousels: one missed 1 December post and 56 future posts.
 
 Each carousel is a cover, five content slides and a closing slide with the takeaway, a question and the next issue.
 

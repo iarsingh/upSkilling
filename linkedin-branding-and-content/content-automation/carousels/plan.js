@@ -1,5 +1,8 @@
 // Series metadata, publishing order and dates for the carousel calendar.
 
+const fs = require("fs");
+const path = require("path");
+
 const SERIES = {
   ai: {
     label: "Platform AI Transformation Playbook",
@@ -139,7 +142,10 @@ function buildPlan() {
     item.next = next ? { date: next.date, title: next.title } : null;
     item.nextLabel = next ? `Next in the series: #${next.issue} ${next.title.replace(/\.$/, "")}` : `Series complete \u2014 save it for your next review`;
   }
-  return plan;
+  // Filter after assigning dates so removing published issues never shifts future slots.
+  const state = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "publish-state.json"), "utf8"));
+  const published = new Set(state.published.map((entry) => entry.id));
+  return plan.filter((item) => !published.has(item.id));
 }
 
 module.exports = { SERIES, SLOT, buildPlan };
