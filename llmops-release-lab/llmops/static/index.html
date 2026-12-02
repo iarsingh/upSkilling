@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>LLMOps Release Lab · Playground</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/app.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="/" aria-label="LLMOps Release Lab home"><span class="brand-icon">L</span><span>LLMOps<span class="brand-sub">RELEASE LAB</span></span></a>
+    <span class="nav-label">WORKSPACE</span>
+    <a class="nav active" href="/" aria-current="page"><span aria-hidden="true">▧</span> Playground</a>
+    <a class="nav" href="/api" target="_blank" rel="noopener"><span aria-hidden="true">⌘</span> API reference ↗</a>
+    <a class="nav" href="/metrics" target="_blank" rel="noopener"><span aria-hidden="true">▥</span> Raw metrics ↗</a>
+    <div class="sidebar-note"><span class="local-dot"></span> Runs on your machine<p>Your questions stay within this configured local application and model service.</p></div>
+  </aside>
+  <main>
+    <header><span>Workspace <span class="slash">/</span> Playground</span><a href="/health" target="_blank" rel="noopener" id="connection" class="badge">Connecting…</a></header>
+    <section class="intro"><div class="eyebrow">LOCAL INFERENCE WORKSPACE</div><h1>From question to evidence.</h1><p>Explore your operations runbooks with a traceable AI assistant.</p></section>
+    <section class="stats" aria-label="Runtime information">
+      <div class="stat"><span>PROVIDER</span><strong id="provider">—</strong><small id="provider-detail">Checking configuration</small></div>
+      <div class="stat"><span>ACTIVE PROMPT</span><strong id="prompt">—</strong><small>Current release version</small></div>
+      <div class="stat"><span>INFERENCE REQUESTS</span><strong id="requests">—</strong><small>Includes CLI evaluations</small></div>
+      <div class="stat"><span>INFERENCE ERRORS</span><strong id="errors">—</strong><small>Admitted request failures</small></div>
+    </section>
+    <div id="mode-notice" class="notice" hidden></div>
+    <div class="workspace">
+      <section class="panel question-panel"><div class="panel-heading"><h2>Ask your runbooks</h2><span class="step">01 / INPUT</span></div>
+        <p class="hint">Start with a question about deployments, latency, memory, credentials, or prompt releases.</p>
+        <form id="ask-form"><label for="question">Your question</label><textarea id="question" name="question" rows="5" maxlength="2000" placeholder="How do I handle model memory pressure?" required></textarea>
+          <div class="input-footer"><span id="count">0 / 2000</span><span>Evidence-backed answers</span></div>
+          <button id="submit" type="submit">Generate answer <span aria-hidden="true">↗</span></button>
+        </form>
+        <div class="examples"><span class="nav-label">TRY A QUESTION</span><button type="button" class="example" data-question="How do I handle model memory pressure?">Reduce model memory usage <span>↗</span></button><button type="button" class="example" data-question="How do I investigate deployment failures?">Investigate a failed deployment <span>↗</span></button><button type="button" class="example" data-question="How can I reduce inference latency?">Improve inference latency <span>↗</span></button></div>
+      </section>
+      <section class="panel answer-panel"><div class="panel-heading"><h2>Response</h2><span id="response-state" class="step">02 / OUTPUT</span></div>
+        <div id="error" class="error" role="alert" hidden></div>
+        <div id="empty" class="empty"><div class="empty-icon" aria-hidden="true">✳</div><h3>A little context goes a long way.</h3><p>Ask a question to see an answer, the evidence behind it, and a trace for the request.</p></div>
+        <div id="loading" class="loading" role="status" hidden><span class="spinner"></span><strong>Looking through your runbooks…</strong><p>Local model inference can take a few seconds.</p></div>
+        <div id="result" hidden><div class="answer-meta"><span id="answer-provider" class="badge"></span><span id="elapsed"></span></div><div id="answer" class="answer"></div>
+          <div class="sources-heading"><h3>Retrieved evidence</h3><span id="source-count"></span></div><div id="sources"></div>
+          <details class="trace"><summary>Request details</summary><dl><dt>Trace ID</dt><dd id="trace-id"></dd><dt>Prompt</dt><dd id="answer-prompt"></dd><dt>Model</dt><dd id="model"></dd></dl></details>
+        </div>
+        <p id="announcement" class="sr-only" role="status" aria-live="polite"></p>
+      </section>
+    </div>
+    <footer><span>LLMOps Release Lab</span><span>Retrieve · Generate · Evaluate · Release</span></footer>
+  </main>
+</body>
+</html>

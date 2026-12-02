@@ -1,0 +1,33 @@
+// Database of the product service: products and their size/colour variants.
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Product {
+  id          Int       @id @default(autoincrement())
+  name        String
+  description String    @default("")
+  category    String    @default("")
+  imageUrl    String    @default("")
+  isActive    Boolean   @default(true)
+  createdAt   DateTime  @default(now())
+  variants    Variant[]
+}
+
+model Variant {
+  id         Int     @id @default(autoincrement())
+  productId  Int
+  product    Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  size       String  @default("")
+  color      String  @default("")
+  sku        String  @unique
+  pricePaise Int
+  stock      Int
+}

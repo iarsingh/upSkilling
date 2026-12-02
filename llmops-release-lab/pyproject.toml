@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llmops-release-lab"
+version = "0.1.0"
+description = "Local-first RAG evaluation, release governance and inference observability"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools]
+packages = ["llmops"]
+
+[tool.setuptools.package-data]
+llmops = ["static/*.html", "static/*.css", "static/*.js"]

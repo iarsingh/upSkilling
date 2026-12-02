@@ -1,0 +1,22 @@
+{
+  "name": "d2c-saas",
+  "private": true,
+  "workspaces": [
+    "services/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "db:up": "docker compose up -d",
+    "db:setup": "npm run db:setup --workspaces --if-present",
+    "dev": "concurrently -n gateway,auth,product,order,admin -c gray,blue,green,magenta,cyan \"npm run dev -w services/gateway\" \"npm run dev -w services/auth-service\" \"npm run dev -w services/product-service\" \"npm run dev -w services/order-service\" \"npm run dev -w apps/admin\""
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.6"
+  },
+  "allowScripts": {
+    "@prisma/client@6.19.3": true,
+    "@prisma/engines@6.19.3": true,
+    "esbuild@0.28.2": true,
+    "prisma@6.19.3": true
+  }
+}

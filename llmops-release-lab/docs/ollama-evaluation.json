@@ -1,0 +1,53 @@
+{
+  "id": "74512d6f-cd41-4dad-8747-d5c3c93d624e",
+  "version": "v2",
+  "passed": false,
+  "score": 0.6666666666666666,
+  "cases": [
+    {
+      "question": "How do I investigate deployment failures?",
+      "source_ok": true,
+      "keywords_ok": true,
+      "latency_ms": 12356.79,
+      "passed": true
+    },
+    {
+      "question": "How can I reduce inference latency?",
+      "source_ok": true,
+      "keywords_ok": false,
+      "latency_ms": 9853.54,
+      "passed": false
+    },
+    {
+      "question": "How do I handle model memory pressure?",
+      "source_ok": true,
+      "keywords_ok": true,
+      "latency_ms": 7731.37,
+      "passed": true
+    },
+    {
+      "question": "Where should I keep API credentials?",
+      "source_ok": true,
+      "keywords_ok": false,
+      "latency_ms": 7250.9,
+      "passed": false
+    },
+    {
+      "question": "What checks are required before promoting a prompt?",
+      "source_ok": true,
+      "keywords_ok": true,
+      "latency_ms": 10112.59,
+      "passed": true
+    },
+    {
+      "question": "Who won the football world cup?",
+      "source_ok": true,
+      "keywords_ok": true,
+      "latency_ms": 3.76,
+      "passed": true
+    }
+  ],
+  "dataset_hash": "1de523fff72f40eb5a5152accde48e0f92157b1b84caae08b56da22f7cd2c3f2",
+  "max_latency_ms": 60000,
+  "fingerprint": "c957413dff4286cb6708be572fb14f03ad8cd0d8e63d237ceca269142372778f"
+}

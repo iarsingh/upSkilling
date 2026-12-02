@@ -1,0 +1,15 @@
+# Local database server. Each service gets its own database (see db/init.sql).
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: d2c
+      POSTGRES_PASSWORD: d2c
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+
+volumes:
+  pgdata:

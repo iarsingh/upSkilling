@@ -1,0 +1,49 @@
+// Database of the order service: orders and the items in them.
+// Item names and prices are copied into the order, so editing a product later
+// never changes an old order.
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum PaymentMethod {
+  COD
+  PREPAID
+}
+
+enum OrderStatus {
+  NEW
+  PACKED
+  SHIPPED
+  DELIVERED
+  CANCELLED
+}
+
+model Order {
+  id            Int           @id @default(autoincrement())
+  customerName  String
+  customerPhone String
+  address       String
+  paymentMethod PaymentMethod
+  status        OrderStatus   @default(NEW)
+  totalPaise    Int
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+  items         OrderItem[]
+}
+
+model OrderItem {
+  id           Int    @id @default(autoincrement())
+  orderId      Int
+  order        Order  @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  productName  String
+  variantLabel String @default("") // e.g. "M / Maroon"
+  quantity     Int
+  pricePaise   Int
+}

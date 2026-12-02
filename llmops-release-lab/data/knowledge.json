@@ -1,0 +1,7 @@
+[
+  {"id":"deploy", "text":"For deployment failures, inspect the rollout status and pod events. Compare the current image with the last healthy release. Roll back the deployment if the new image causes errors."},
+  {"id":"latency", "text":"For inference latency, measure queue time and model generation time separately. Reduce max output tokens, limit concurrency, and warm the model before accepting traffic."},
+  {"id":"memory", "text":"For model memory pressure, use a smaller quantized model, reduce context length, and limit concurrent inference requests. Check resident memory before scaling."},
+  {"id":"secrets", "text":"Keep API credentials in environment variables or a secret manager. Never put secrets in prompts, repositories, or application logs. Rotate exposed credentials immediately."},
+  {"id":"quality", "text":"Before promoting a prompt, run a versioned evaluation dataset. Check answer relevance, retrieved source coverage, refusal behavior, and latency. Roll back when quality regresses."}
+]
