@@ -1,5 +1,7 @@
 # Carousel calendar
 
+Current cadence (updated 28 December 2026): Monday, Tuesday, Thursday and Friday at 02:00 Asia/Kolkata. The 114 pending posts retain their current order and now run from 29 December 2026 through 15 July 2027. `../content-calendar.json` owns the active dates; the planner preserves them using stable IDs. The original schedule below is historical.
+
 Originally 72 seven-page LinkedIn document carousels, scheduled Tuesday and Thursday at 08:00 Asia/Kolkata from 2026-10-08 to 2027-06-15. The first 48 (to 2027-03-23) replaced the 515 upcoming daily and FDE posts, many of which repeated the same topics. The second phase (from 2027-03-25) covers the multi-cloud FDE skill set.
 
 | Series | Carousels | Accent |
@@ -15,7 +17,7 @@ Originally 72 seven-page LinkedIn document carousels, scheduled Tuesday and Thur
 | FDE Scenario Drills (phase 2) | 8 | pink |
 | FDE Interview Prep (phase 2) | 8 | lime |
 
-As of 2 December 2026, 15 confirmed published carousels have been removed from the active calendar, drafts and generated output. Their LinkedIn IDs and publication evidence remain in `../publish-state.json`. The planner excludes those IDs without shifting any dates. There are 57 remaining carousels: one missed 1 December post and 56 future posts.
+As of 28 December 2026, the active calendar contains 57 carousel entries. The 49 upcoming carousel dates remain unchanged. Eight past carousels, together with 57 older daily posts without local publication records, were appended after the original schedule, from 2027-06-17 through 2028-01-27. The original plan contains 72 carousels; 15 confirmed published issues are excluded without shifting dates. See [publication reconciliation](../publication-reconciliation.md) and `../rescheduled-backlog.json` for the appended backlog.
 
 Each carousel is a cover, five content slides and a closing slide with the takeaway, a question and the next issue.
 

@@ -1,6 +1,6 @@
 ---
-date: 2026-12-10
-slot: 08:00
+date: 2027-07-08
+slot: 02:00
 series: Lab Notes
 issue: 02
 topic: "Lab: a self-service deployment platform."
@@ -32,8 +32,6 @@ Or just reply 1, 2 or 3: which is hardest to get your team to do?
 3️⃣ Practise failure on purpose
 
 🔖 Save this for your next portfolio review. ♻️ Repost if it would help someone on your team.
-
-Next in Lab Notes, Thu 21 Jan: Lab: MLOps on Kubernetes with GitOps. Follow so it lands in your feed.
 
 Lab Notes · #02 of 4
 

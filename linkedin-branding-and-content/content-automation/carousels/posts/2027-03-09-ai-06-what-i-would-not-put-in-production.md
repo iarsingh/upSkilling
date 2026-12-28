@@ -1,6 +1,6 @@
 ---
-date: 2027-03-09
-slot: 08:00
+date: 2027-02-02
+slot: 02:00
 series: Platform AI Transformation Playbook
 issue: 06
 topic: "What I would not put in production."
@@ -34,14 +34,7 @@ The playbook is one sentence: treat agents like production software, then give t
 
 If you are building this, what is the first production action you would still refuse?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Grant only the autonomy you could defend on a bridge call
-2️⃣ Start read-only, earn Propose, rarely Act
-3️⃣ Label labs as labs
-
-🔖 Save this for your next AI architecture review. ♻️ Repost if it would help someone on your team.
-
-That closes Platform AI Transformation Playbook. Follow for the next series.
+That closes Platform AI Transformation Playbook.
 
 Platform AI Transformation Playbook · #06 of 6
 

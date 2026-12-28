@@ -1,6 +1,6 @@
 ---
-date: 2026-12-01
-slot: 08:00
+date: 2027-07-02
+slot: 02:00
 series: MLOps in Production
 issue: 03
 topic: "Data drift vs concept drift."
@@ -32,8 +32,6 @@ Or just reply 1, 2 or 3: which is hardest to get your team to do?
 3️⃣ Triage first, act second
 
 🔖 Save this for your next model launch review. ♻️ Repost if it would help someone on your team.
-
-Next in MLOps in Production, Thu 24 Dec: Monitoring signals and retraining triggers. Follow so it lands in your feed.
 
 MLOps in Production · #03 of 8
 

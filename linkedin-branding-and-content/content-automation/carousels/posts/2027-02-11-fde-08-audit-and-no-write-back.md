@@ -1,6 +1,6 @@
 ---
-date: 2027-02-11
-slot: 08:00
+date: 2027-01-21
+slot: 02:00
 series: FDE Field Notes
 issue: 08
 topic: "Audit logs and the no-write-back rule."
@@ -26,14 +26,7 @@ The takeaway: Suggest first, audit decisions, store nothing you do not need.
 
 Would your audit log survive a privacy review today?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ No write-back until evidence earns it
-2️⃣ Audit IDs, hashes and decisions
-3️⃣ Retention is part of the design
-
-🔖 Save this for your next customer discovery call. ♻️ Repost if it would help someone on your team.
-
-Next in FDE Field Notes, Thu 25 Feb: Shadow, stop, and replay. Follow so it lands in your feed.
+Next in FDE Field Notes, Thu 28 Jan: Shadow, stop, and replay.
 
 FDE Field Notes · #08 of 10
 

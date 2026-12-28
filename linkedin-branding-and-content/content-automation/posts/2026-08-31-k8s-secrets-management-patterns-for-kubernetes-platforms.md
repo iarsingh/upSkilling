@@ -1,6 +1,6 @@
 ---
-date: 2026-08-31
-slot: 08:00
+date: 2027-04-27
+slot: 02:00
 day: 6
 series: Kubernetes Series
 topic: Secrets management patterns for Kubernetes platforms

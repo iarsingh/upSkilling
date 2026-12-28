@@ -46,13 +46,13 @@ function weekdayForLocalDate(dateString, timezone = "Asia/Kolkata") {
 function slotForWeeklyRotation(dateString, timezone = "Asia/Kolkata") {
   const weekday = weekdayForLocalDate(dateString, timezone);
   const slotsByWeekday = {
-    1: "08:00",
-    2: "08:00",
-    3: "08:00",
-    4: "08:00",
-    5: "08:00",
-    6: "08:00",
-    0: "08:00"
+    1: "02:00",
+    2: "02:00",
+    3: "02:00",
+    4: "02:00",
+    5: "02:00",
+    6: "02:00",
+    0: "02:00"
   };
 
   return slotsByWeekday[weekday] || "";

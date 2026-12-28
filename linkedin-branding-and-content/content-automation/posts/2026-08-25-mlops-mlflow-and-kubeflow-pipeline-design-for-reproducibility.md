@@ -1,6 +1,6 @@
 ---
-date: 2026-08-25
-slot: 08:00
+date: 2027-04-16
+slot: 02:00
 day: 4
 series: MLOps Series
 topic: MLflow and Kubeflow pipeline design for reproducibility

@@ -1,6 +1,6 @@
 ---
-date: 2026-12-08
-slot: 08:00
+date: 2027-07-06
+slot: 02:00
 series: Python for Platform Engineers
 issue: 02
 topic: "Health checks for APIs and Kubernetes in Python."
@@ -32,8 +32,6 @@ Or just reply 1, 2 or 3: which is hardest to get your team to do?
 3️⃣ Read-only identity
 
 🔖 Save this for your next automation sprint. ♻️ Repost if it would help someone on your team.
-
-Next in Python for Platform Engineers, Tue 19 Jan: Python validation scripts in CI. Follow so it lands in your feed.
 
 Python for Platform Engineers · #02 of 4
 

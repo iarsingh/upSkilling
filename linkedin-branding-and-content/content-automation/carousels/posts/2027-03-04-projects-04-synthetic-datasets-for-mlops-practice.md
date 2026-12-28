@@ -1,6 +1,6 @@
 ---
-date: 2027-03-04
-slot: 08:00
+date: 2027-02-01
+slot: 02:00
 series: Lab Notes
 issue: 04
 topic: "Lab: synthetic datasets for MLOps and GenAI practice."
@@ -26,14 +26,7 @@ The takeaway: Practise monitoring and evaluation on data you can share.
 
 What dataset do you wish existed for MLOps practice?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Seeded and reproducible
-2️⃣ Monitoring drift and RAG quality
-3️⃣ Real interview questions
-
-🔖 Save this for your next portfolio review. ♻️ Repost if it would help someone on your team.
-
-That closes Lab Notes. Follow for the next series.
+That closes Lab Notes.
 
 Lab Notes · #04 of 4
 

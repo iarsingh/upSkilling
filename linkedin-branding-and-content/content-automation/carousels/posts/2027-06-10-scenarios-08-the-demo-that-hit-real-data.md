@@ -1,6 +1,6 @@
 ---
-date: 2027-06-10
-slot: 08:00
+date: 2027-03-22
+slot: 02:00
 series: FDE Scenario Drills
 issue: 08
 topic: "The demo that met real data."
@@ -26,14 +26,7 @@ The takeaway: Demos use samples. Production uses their documents.
 
 What broke first when your demo met real customer data?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Build the eval set from real questions
-2️⃣ Fix retrieval and metadata first
-3️⃣ Report what still fails
-
-🔖 Save this for your next incident review. ♻️ Repost if it would help someone on your team.
-
-That closes FDE Scenario Drills. Follow for the next series.
+That closes FDE Scenario Drills.
 
 FDE Scenario Drills · #08 of 8
 

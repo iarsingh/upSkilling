@@ -1,6 +1,6 @@
 ---
-date: 2027-04-06
-slot: 08:00
+date: 2027-02-16
+slot: 02:00
 series: Multi-Cloud FDE Stack
 issue: 02
 topic: "Identity is the first integration."
@@ -26,14 +26,7 @@ The takeaway: If a credential can be copied, assume it will be.
 
 How long did your last project wait for cloud access?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Federate pods and pipelines
-2️⃣ Validate JWTs fully, every time
-3️⃣ Authorise on the resource, not the screen
-
-🔖 Save this for your next cloud architecture review. ♻️ Repost if it would help someone on your team.
-
-Next in Multi-Cloud FDE Stack, Thu 15 Apr: VPC, firewall rules, VNet. Follow so it lands in your feed.
+Next in Multi-Cloud FDE Stack, Mon 22 Feb: VPC, firewall rules, VNet.
 
 Multi-Cloud FDE Stack · #02 of 8
 

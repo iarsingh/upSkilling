@@ -1,6 +1,6 @@
 ---
-date: 2027-03-18
-slot: 08:00
+date: 2027-02-08
+slot: 02:00
 series: MLOps in Production
 issue: 08
 topic: "Vertex AI vs self-managed GKE."
@@ -26,14 +26,7 @@ The takeaway: Managed when you can, self-managed when you must.
 
 Which did your team choose — and would you choose it again?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Compare ops effort, control and cost
-2️⃣ Hybrids are common and fine
-3️⃣ Use the checklist either way
-
-🔖 Save this for your next model launch review. ♻️ Repost if it would help someone on your team.
-
-That closes MLOps in Production. Follow for the next series.
+That closes MLOps in Production.
 
 MLOps in Production · #08 of 8
 

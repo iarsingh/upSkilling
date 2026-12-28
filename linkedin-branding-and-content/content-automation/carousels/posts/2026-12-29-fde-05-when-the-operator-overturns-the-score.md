@@ -1,6 +1,6 @@
 ---
 date: 2026-12-29
-slot: 08:00
+slot: 02:00
 series: FDE Field Notes
 issue: 05
 topic: "When the operator overturns the score."
@@ -26,14 +26,7 @@ The takeaway: Every overturned score is a free label. Collect it.
 
 How do you capture operator disagreement today — or does it disappear?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Log every disagreement
-2️⃣ Review next morning, change a rule or an eval
-3️⃣ Operations owns the tie-break order
-
-🔖 Save this for your next customer discovery call. ♻️ Repost if it would help someone on your team.
-
-Next in FDE Field Notes, Thu 31 Dec: Two stakeholders, one week. Follow so it lands in your feed.
+Next in FDE Field Notes, Thu 31 Dec: Two stakeholders, one week.
 
 FDE Field Notes · #05 of 10
 

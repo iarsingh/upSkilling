@@ -1,6 +1,6 @@
 ---
-date: 2026-09-26
-slot: 08:00
+date: 2027-06-11
+slot: 02:00
 day: 14
 series: Python Automation Series
 topic: Python CLI tools for DevOps engineers

@@ -1,6 +1,6 @@
 ---
-date: 2027-04-08
-slot: 08:00
+date: 2027-02-18
+slot: 02:00
 series: FDE Scenario Drills
 issue: 02
 topic: "Forty pods, zero database connections."
@@ -26,14 +26,7 @@ The takeaway: Every pod you add is also a set of database connections.
 
 What is the dependency your autoscaler forgets about?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Cap autoscaling to what dependencies can take
-2️⃣ Put a pooler in front of Postgres
-3️⃣ Load test the real peak
-
-🔖 Save this for your next incident review. ♻️ Repost if it would help someone on your team.
-
-Next in FDE Scenario Drills, Tue 20 Apr: The pod that could not reach the LLM. Follow so it lands in your feed.
+Next in FDE Scenario Drills, Tue 23 Feb: The pod that could not reach the LLM.
 
 FDE Scenario Drills · #02 of 8
 

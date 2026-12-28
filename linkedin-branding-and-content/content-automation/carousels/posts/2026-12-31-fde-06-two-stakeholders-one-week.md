@@ -1,6 +1,6 @@
 ---
 date: 2026-12-31
-slot: 08:00
+slot: 02:00
 series: FDE Field Notes
 issue: 06
 topic: "Two stakeholders, one week."
@@ -26,14 +26,7 @@ The takeaway: Give the sponsor evidence and the operator safety — in the same 
 
 Which stakeholder do you find hardest to satisfy in week one?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Map each stakeholder to what they need
-2️⃣ One-page readout by Friday
-3️⃣ Demo the boring path, not the highlight reel
-
-🔖 Save this for your next customer discovery call. ♻️ Repost if it would help someone on your team.
-
-Next in FDE Field Notes, Tue 26 Jan: The export is missing a column. Follow so it lands in your feed.
+Next in FDE Field Notes, Tue 12 Jan: The export is missing a column.
 
 FDE Field Notes · #06 of 10
 

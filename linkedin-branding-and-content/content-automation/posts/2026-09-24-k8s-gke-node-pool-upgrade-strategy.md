@@ -1,6 +1,6 @@
 ---
-date: 2026-09-24
-slot: 08:00
+date: 2027-06-08
+slot: 02:00
 day: 13
 series: Kubernetes Series
 topic: GKE node pool upgrade strategy

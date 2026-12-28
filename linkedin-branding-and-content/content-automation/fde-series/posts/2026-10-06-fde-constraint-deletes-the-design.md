@@ -1,6 +1,6 @@
 ---
-date: 2026-10-07
-slot: 08:00
+date: 2027-07-01
+slot: 02:00
 series: FDE Interview Series
 topic: A constraint has to delete a design
 drill: Q2
@@ -8,8 +8,6 @@ image: ../../assets/2026-10-06-fde-constraint-deletes-the-design-doodle.png
 status: scheduled
 publish: true
 ---
-
-![A constraint has to delete a design](../../assets/2026-10-06-fde-constraint-deletes-the-design-doodle.png)
 
 A discovery brief that deletes nothing is a status meeting.
 

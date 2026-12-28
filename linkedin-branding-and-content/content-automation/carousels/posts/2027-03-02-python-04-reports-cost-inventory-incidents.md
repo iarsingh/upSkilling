@@ -1,6 +1,6 @@
 ---
-date: 2027-03-02
-slot: 08:00
+date: 2027-01-29
+slot: 02:00
 series: Python for Platform Engineers
 issue: 04
 topic: "Python reports for cost, inventory and incidents."
@@ -26,14 +26,7 @@ The takeaway: Let scripts gather the facts so people can make the calls.
 
 Which weekly report would you automate first?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Collect, normalize, enrich, summarize, publish
-2️⃣ Owner tags make cost actionable
-3️⃣ Humans write the why
-
-🔖 Save this for your next automation sprint. ♻️ Repost if it would help someone on your team.
-
-That closes Python for Platform Engineers. Follow for the next series.
+That closes Python for Platform Engineers.
 
 Python for Platform Engineers · #04 of 4
 

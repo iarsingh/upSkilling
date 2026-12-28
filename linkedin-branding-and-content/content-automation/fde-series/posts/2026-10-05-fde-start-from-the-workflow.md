@@ -1,6 +1,6 @@
 ---
-date: 2026-10-05
-slot: 08:00
+date: 2027-06-28
+slot: 02:00
 series: FDE Interview Series
 topic: Start from the workflow, not the model
 drill: Q1
@@ -8,8 +8,6 @@ image: ../../assets/2026-10-05-fde-start-from-the-workflow-doodle.png
 status: scheduled
 publish: true
 ---
-
-![Start from the workflow, not the model](../../assets/2026-10-05-fde-start-from-the-workflow-doodle.png)
 
 "We need an AI copilot" is not a requirement. It is a request for a familiar interface.
 

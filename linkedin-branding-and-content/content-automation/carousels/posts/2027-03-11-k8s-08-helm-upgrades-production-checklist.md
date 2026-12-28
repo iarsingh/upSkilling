@@ -1,6 +1,6 @@
 ---
-date: 2027-03-11
-slot: 08:00
+date: 2027-02-04
+slot: 02:00
 series: Kubernetes in Production
 issue: 08
 topic: "Helm, cluster upgrades and the production checklist."
@@ -26,14 +26,7 @@ The takeaway: Structure the chart, rehearse the upgrade, check the list.
 
 What is on your production checklist that is not on mine?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Small env overrides, schema-validated values
-2️⃣ --atomic releases with history
-3️⃣ Upgrade one minor version at a time
-
-🔖 Save this for your next cluster review. ♻️ Repost if it would help someone on your team.
-
-That closes Kubernetes in Production. Follow for the next series.
+That closes Kubernetes in Production.
 
 Kubernetes in Production · #08 of 8
 

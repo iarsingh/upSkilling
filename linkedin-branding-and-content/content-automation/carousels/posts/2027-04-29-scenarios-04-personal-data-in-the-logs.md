@@ -1,6 +1,6 @@
 ---
-date: 2027-04-29
-slot: 08:00
+date: 2027-03-01
+slot: 02:00
 series: FDE Scenario Drills
 issue: 04
 topic: "Security found personal data in our logs."
@@ -26,14 +26,7 @@ The takeaway: If you would not store it in the database, do not log it.
 
 Does your team test logs for personal data?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Log identifiers, not content
-2️⃣ Redact centrally, before export
-3️⃣ Add a test that fails on leaks
-
-🔖 Save this for your next incident review. ♻️ Repost if it would help someone on your team.
-
-Next in FDE Scenario Drills, Tue 11 May: The CDC slot that filled the disk. Follow so it lands in your feed.
+Next in FDE Scenario Drills, Fri 5 Mar: The CDC slot that filled the disk.
 
 FDE Scenario Drills · #04 of 8
 

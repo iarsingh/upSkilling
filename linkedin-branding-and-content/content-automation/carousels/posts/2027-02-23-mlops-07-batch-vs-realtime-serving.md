@@ -1,6 +1,6 @@
 ---
-date: 2027-02-23
-slot: 08:00
+date: 2027-01-26
+slot: 02:00
 series: MLOps in Production
 issue: 07
 topic: "Batch vs real-time serving."
@@ -26,14 +26,7 @@ The takeaway: Batch by default. Real-time when the request needs the answer.
 
 Which of your real-time models could have been a batch job?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Compare latency, cost and failure modes
-2️⃣ Load the model once, gate readiness
-3️⃣ Throttling and cold starts cause most latency
-
-🔖 Save this for your next model launch review. ♻️ Repost if it would help someone on your team.
-
-Next in MLOps in Production, Thu 18 Mar: Vertex AI vs self-managed GKE. Follow so it lands in your feed.
+Next in MLOps in Production, Mon 8 Feb: Vertex AI vs self-managed GKE.
 
 MLOps in Production · #07 of 8
 

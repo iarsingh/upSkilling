@@ -4,8 +4,6 @@
 const fs = require("fs");
 const path = require("path");
 
-const NUMBERS = ["1\uFE0F\u20E3", "2\uFE0F\u20E3", "3\uFE0F\u20E3"];
-
 function stripFrontmatter(md) {
   return md.replace(/^---\n[\s\S]*?\n---\n+/, "").trim();
 }
@@ -19,14 +17,12 @@ function shortDate(date) {
 }
 
 function nextLine(c) {
-  if (!c.next) return `That closes ${c.series.label}. Follow for the next series.`;
-  return `Next in ${c.series.label}, ${shortDate(c.next.date)}: ${c.next.title.replace(/\.$/, "")}. Follow so it lands in your feed.`;
+  if (!c.next) return `That closes ${c.series.label}.`;
+  return `Next in ${c.series.label}, ${shortDate(c.next.date)}: ${c.next.title.replace(/\.$/, "")}.`;
 }
 
 function engagement(c) {
   return [
-    [`Or just reply 1, 2 or 3: which is hardest to get your team to do?`, ...c.points.map((p, i) => `${NUMBERS[i]} ${p}`)].join("\n"),
-    `\uD83D\uDD16 Save this for your next ${c.series.saveFor}. \u267B\uFE0F Repost if it would help someone on your team.`,
     nextLine(c),
     `${c.series.label} \u00B7 #${c.issue} of ${c.total}`,
     c.series.hashtags.join(" "),

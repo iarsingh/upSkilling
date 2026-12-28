@@ -1,6 +1,6 @@
 ---
-date: 2027-01-19
-slot: 08:00
+date: 2027-01-08
+slot: 02:00
 series: Python for Platform Engineers
 issue: 03
 topic: "Python validation scripts in CI."
@@ -26,14 +26,7 @@ The takeaway: Turn team conventions into checks with file-level feedback.
 
 Which convention does your team keep repeating in code review?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Small scripts for team-specific rules
-2️⃣ safe_load and full error lists
-3️⃣ Annotations instead of review comments
-
-🔖 Save this for your next automation sprint. ♻️ Repost if it would help someone on your team.
-
-Next in Python for Platform Engineers, Tue 2 Mar: Python reports for cost, inventory and incidents. Follow so it lands in your feed.
+Next in Python for Platform Engineers, Fri 29 Jan: Python reports for cost, inventory and incidents.
 
 Python for Platform Engineers · #03 of 4
 

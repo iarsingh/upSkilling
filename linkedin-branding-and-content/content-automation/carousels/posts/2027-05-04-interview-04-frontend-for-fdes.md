@@ -1,6 +1,6 @@
 ---
-date: 2027-05-04
-slot: 08:00
+date: 2027-03-02
+slot: 02:00
 series: FDE Interview Prep
 issue: 04
 topic: "Frontend questions for FDEs."
@@ -26,14 +26,7 @@ The takeaway: Build for the operator's workflow, not for the demo.
 
 What makes an internal AI tool feel trustworthy to operators?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Validate twice: client and server
-2️⃣ Page large tables on the server
-3️⃣ Stream, allow stop, show sources
-
-🔖 Save this for your next interview prep. ♻️ Repost if it would help someone on your team.
-
-Next in FDE Interview Prep, Thu 13 May: Data engineering questions for FDEs. Follow so it lands in your feed.
+Next in FDE Interview Prep, Mon 8 Mar: Data engineering questions for FDEs.
 
 FDE Interview Prep · #04 of 8
 

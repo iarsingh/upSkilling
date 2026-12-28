@@ -1,6 +1,6 @@
 ---
-date: 2027-01-14
-slot: 08:00
+date: 2027-01-07
+slot: 02:00
 series: Platform AI Transformation Playbook
 issue: 04
 topic: "Appropriate autonomy."
@@ -30,14 +30,7 @@ If you cannot name the rollback, the agent stays in Propose.
 
 Where is the line in your shop between Propose and Act?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Classes: Read, Propose, Sandbox, Production
-2️⃣ Promote on evidence, demote automatically
-3️⃣ Every version change resets trust
-
-🔖 Save this for your next AI architecture review. ♻️ Repost if it would help someone on your team.
-
-Next in Platform AI Transformation Playbook, Tue 9 Feb: GitOps, evals and human gates. Follow so it lands in your feed.
+Next in Platform AI Transformation Playbook, Tue 19 Jan: GitOps, evals and human gates.
 
 Platform AI Transformation Playbook · #04 of 6
 

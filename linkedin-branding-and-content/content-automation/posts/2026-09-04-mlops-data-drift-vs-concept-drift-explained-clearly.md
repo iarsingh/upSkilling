@@ -1,6 +1,6 @@
 ---
-date: 2026-09-04
-slot: 08:00
+date: 2027-05-04
+slot: 02:00
 day: 7
 series: MLOps Series
 topic: Data drift vs concept drift explained clearly

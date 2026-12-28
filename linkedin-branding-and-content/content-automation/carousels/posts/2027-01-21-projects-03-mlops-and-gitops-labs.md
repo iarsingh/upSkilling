@@ -1,6 +1,6 @@
 ---
-date: 2027-01-21
-slot: 08:00
+date: 2027-01-11
+slot: 02:00
 series: Lab Notes
 issue: 03
 topic: "Lab: MLOps on Kubernetes with GitOps."
@@ -26,14 +26,7 @@ The takeaway: Gate the model, then let GitOps handle the deploy.
 
 Do you keep model promotion and service deployment in one pipeline or two?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Evaluation gate before promotion
-2️⃣ Readiness reflects model state
-3️⃣ Scripted promote, drift check, rollback
-
-🔖 Save this for your next portfolio review. ♻️ Repost if it would help someone on your team.
-
-Next in Lab Notes, Thu 4 Mar: Lab: synthetic datasets for MLOps and GenAI practice. Follow so it lands in your feed.
+Next in Lab Notes, Mon 1 Feb: Lab: synthetic datasets for MLOps and GenAI practice.
 
 Lab Notes · #03 of 4
 

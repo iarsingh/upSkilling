@@ -1,6 +1,6 @@
 ---
-date: 2027-01-07
-slot: 08:00
+date: 2027-01-04
+slot: 02:00
 series: DevSecOps & Platform
 issue: 05
 topic: "Terraform at scale."
@@ -26,14 +26,7 @@ The takeaway: Remote state, plan in the PR, apply only from the pipeline.
 
 Does anyone still run terraform apply from a laptop in your team?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Split state by blast radius
-2️⃣ Policy-check the plan JSON
-3️⃣ Detect drift nightly
-
-🔖 Save this for your next pipeline review. ♻️ Repost if it would help someone on your team.
-
-Next in DevSecOps & Platform, Tue 2 Feb: SLIs, SLOs and error budgets. Follow so it lands in your feed.
+Next in DevSecOps & Platform, Fri 15 Jan: SLIs, SLOs and error budgets.
 
 DevSecOps & Platform · #05 of 8
 

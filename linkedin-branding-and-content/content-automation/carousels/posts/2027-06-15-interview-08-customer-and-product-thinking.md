@@ -1,6 +1,6 @@
 ---
-date: 2027-06-15
-slot: 08:00
+date: 2027-03-23
+slot: 02:00
 series: FDE Interview Prep
 issue: 08
 topic: "The customer questions in an FDE loop."
@@ -26,14 +26,7 @@ The takeaway: Find the real problem, scope it small, and hand it over well.
 
 Which customer skill was hardest for you to learn as an engineer?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Interview operators, not just sponsors
-2️⃣ Scope one slice with a baseline
-3️⃣ Measure adoption after handoff
-
-🔖 Save this for your next interview prep. ♻️ Repost if it would help someone on your team.
-
-That closes FDE Interview Prep. Follow for the next series.
+That closes FDE Interview Prep.
 
 FDE Interview Prep · #08 of 8
 

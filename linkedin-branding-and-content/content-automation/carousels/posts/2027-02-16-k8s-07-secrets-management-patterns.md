@@ -1,6 +1,6 @@
 ---
-date: 2027-02-16
-slot: 08:00
+date: 2027-01-22
+slot: 02:00
 series: Kubernetes in Production
 issue: 07
 topic: "Secrets management patterns."
@@ -26,14 +26,7 @@ The takeaway: Keep secrets in the vault, identities in the cluster.
 
 How long would it take you to rotate every production secret today?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Base64 is not protection
-2️⃣ Workload identity over static keys
-3️⃣ Plan rotation before you need it
-
-🔖 Save this for your next cluster review. ♻️ Repost if it would help someone on your team.
-
-Next in Kubernetes in Production, Thu 11 Mar: Helm, cluster upgrades and the production checklist. Follow so it lands in your feed.
+Next in Kubernetes in Production, Thu 4 Feb: Helm, cluster upgrades and the production checklist.
 
 Kubernetes in Production · #07 of 8
 

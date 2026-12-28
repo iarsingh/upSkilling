@@ -1,6 +1,6 @@
 ---
-date: 2026-10-01
-slot: 08:00
+date: 2027-06-21
+slot: 02:00
 day: 15
 series: Kubernetes Series
 topic: Production checklist before deploying to Kubernetes

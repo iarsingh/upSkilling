@@ -1,6 +1,6 @@
 ---
-date: 2027-05-20
-slot: 08:00
+date: 2027-03-11
+slot: 02:00
 series: FDE Scenario Drills
 issue: 06
 topic: "Built on GKE. Customer runs EKS."
@@ -26,14 +26,7 @@ The takeaway: Port the edges, keep the core, and start access on day one.
 
 What took longest the last time you moved a workload between clouds?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Isolate cloud specifics in overlays
-2️⃣ Request access in parallel
-3️⃣ Prove it with the same eval set
-
-🔖 Save this for your next incident review. ♻️ Repost if it would help someone on your team.
-
-Next in FDE Scenario Drills, Tue 1 Jun: The bottleneck nobody asked about. Follow so it lands in your feed.
+Next in FDE Scenario Drills, Tue 16 Mar: The bottleneck nobody asked about.
 
 FDE Scenario Drills · #06 of 8
 

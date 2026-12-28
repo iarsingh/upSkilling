@@ -1,6 +1,6 @@
 ---
-date: 2027-04-01
-slot: 08:00
+date: 2027-02-15
+slot: 02:00
 series: FDE Interview Prep
 issue: 01
 topic: "LLM apps: RAG, evals, guardrails."
@@ -26,14 +26,7 @@ The takeaway: Talk about failure modes and evals, not frameworks.
 
 Which LLM interview question do you find hardest to answer well?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Retrieval causes most bad answers
-2️⃣ Evals from real questions, run in CI
-3️⃣ Guardrails live in code, not the prompt
-
-🔖 Save this for your next interview prep. ♻️ Repost if it would help someone on your team.
-
-Next in FDE Interview Prep, Tue 13 Apr: Agentic AI interview questions. Follow so it lands in your feed.
+Next in FDE Interview Prep, Fri 19 Feb: Agentic AI interview questions.
 
 FDE Interview Prep · #01 of 8
 

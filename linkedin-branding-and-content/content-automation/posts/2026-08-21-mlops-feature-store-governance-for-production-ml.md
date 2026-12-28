@@ -1,6 +1,6 @@
 ---
-date: 2026-08-21
-slot: 08:00
+date: 2027-04-09
+slot: 02:00
 day: 3
 series: MLOps Series
 topic: Feature store governance for production ML

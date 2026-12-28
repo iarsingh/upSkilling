@@ -1,6 +1,6 @@
 ---
-date: 2026-08-18
-slot: 08:00
+date: 2027-04-05
+slot: 02:00
 day: 2
 series: MLOps Series
 topic: Canary deployment strategy for machine learning models

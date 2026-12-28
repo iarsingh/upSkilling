@@ -1,6 +1,6 @@
 ---
-date: 2026-12-15
-slot: 08:00
+date: 2027-07-09
+slot: 02:00
 series: Platform AI Transformation Playbook
 issue: 03
 topic: "Identity is the first tool."
@@ -35,8 +35,6 @@ Or just reply 1, 2 or 3: which is hardest to get your team to do?
 3️⃣ Audit who, what, result, approval
 
 🔖 Save this for your next AI architecture review. ♻️ Repost if it would help someone on your team.
-
-Next in Platform AI Transformation Playbook, Thu 14 Jan: Appropriate autonomy. Follow so it lands in your feed.
 
 Platform AI Transformation Playbook · #03 of 6
 

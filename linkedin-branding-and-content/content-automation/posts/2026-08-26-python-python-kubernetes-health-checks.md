@@ -1,6 +1,6 @@
 ---
-date: 2026-08-26
-slot: 08:00
+date: 2027-04-19
+slot: 02:00
 day: 5
 series: Python Automation Series
 topic: Python Kubernetes health checks

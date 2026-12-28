@@ -1,6 +1,6 @@
 ---
-date: 2027-03-23
-slot: 08:00
+date: 2027-02-09
+slot: 02:00
 series: FDE Field Notes
 issue: 10
 topic: "Rollout, rollback, and handoff."
@@ -26,14 +26,7 @@ The takeaway: Ship the rollback and the runbook, not just the feature.
 
 What is always missing from handoff packs you receive?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Stage the rollout with sign-offs
-2️⃣ Rehearse the rollback
-3️⃣ Hand off owner, evals and access
-
-🔖 Save this for your next customer discovery call. ♻️ Repost if it would help someone on your team.
-
-That closes FDE Field Notes. Follow for the next series.
+That closes FDE Field Notes.
 
 FDE Field Notes · #10 of 10
 

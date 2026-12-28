@@ -1,6 +1,6 @@
 ---
-date: 2026-08-15
-slot: 08:00
+date: 2027-03-30
+slot: 02:00
 day: 2
 series: Python Automation Series
 topic: Build a log analyzer with Python

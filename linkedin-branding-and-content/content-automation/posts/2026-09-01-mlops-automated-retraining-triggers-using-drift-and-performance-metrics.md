@@ -1,6 +1,6 @@
 ---
-date: 2026-09-01
-slot: 08:00
+date: 2027-04-29
+slot: 02:00
 day: 6
 series: MLOps Series
 topic: Automated retraining triggers using drift and performance metrics

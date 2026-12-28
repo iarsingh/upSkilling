@@ -1,6 +1,6 @@
 ---
-date: 2026-09-12
-slot: 08:00
+date: 2027-05-18
+slot: 02:00
 day: 10
 series: Python Automation Series
 topic: Python MLOps data drift checks

@@ -1,6 +1,6 @@
 ---
-date: 2026-08-17
-slot: 08:00
+date: 2027-04-02
+slot: 02:00
 day: 2
 series: Kubernetes Series
 topic: How HPA, VPA, and Cluster Autoscaler work together

@@ -1,6 +1,6 @@
 ---
-date: 2027-03-25
-slot: 08:00
+date: 2027-02-11
+slot: 02:00
 series: Multi-Cloud FDE Stack
 issue: 01
 topic: "One architecture, three clouds."
@@ -26,14 +26,7 @@ The takeaway: Keep the app neutral. Make the cloud edges explicit.
 
 Which cloud service surprised you most when you ported a deployment?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Map every managed service, row by row
-2️⃣ Call out behaviour, not just names
-3️⃣ Only promise clouds you have tested
-
-🔖 Save this for your next cloud architecture review. ♻️ Repost if it would help someone on your team.
-
-Next in Multi-Cloud FDE Stack, Tue 6 Apr: Identity is the first integration. Follow so it lands in your feed.
+Next in Multi-Cloud FDE Stack, Tue 16 Feb: Identity is the first integration.
 
 Multi-Cloud FDE Stack · #01 of 8
 

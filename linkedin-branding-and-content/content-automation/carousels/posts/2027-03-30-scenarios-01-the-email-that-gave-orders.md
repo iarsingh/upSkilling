@@ -1,6 +1,6 @@
 ---
-date: 2027-03-30
-slot: 08:00
+date: 2027-02-12
+slot: 02:00
 series: FDE Scenario Drills
 issue: 01
 topic: "The email that gave the agent orders."
@@ -26,14 +26,7 @@ The takeaway: Limit what injected text can do, not just what it can say.
 
 How would you test an agent for indirect prompt injection?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Turn off the risky tool first
-2️⃣ Treat retrieved content as untrusted
-3️⃣ Approval gates for writes and sends
-
-🔖 Save this for your next incident review. ♻️ Repost if it would help someone on your team.
-
-Next in FDE Scenario Drills, Thu 8 Apr: Forty pods, zero database connections. Follow so it lands in your feed.
+Next in FDE Scenario Drills, Thu 18 Feb: Forty pods, zero database connections.
 
 FDE Scenario Drills · #01 of 8
 

@@ -1,6 +1,6 @@
 ---
-date: 2027-02-09
-slot: 08:00
+date: 2027-01-19
+slot: 02:00
 series: Platform AI Transformation Playbook
 issue: 05
 topic: "GitOps, evals and human gates."
@@ -29,14 +29,7 @@ If the path to production is only a chat message, we skipped the control plane.
 
 What is your eval for an agent run today — none, a rubric, or a human staring at the output?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Agents open PRs, GitOps applies
-2️⃣ Evals gate merges like tests do
-3️⃣ Humans approve the irreversible
-
-🔖 Save this for your next AI architecture review. ♻️ Repost if it would help someone on your team.
-
-Next in Platform AI Transformation Playbook, Tue 9 Mar: What I would not put in production. Follow so it lands in your feed.
+Next in Platform AI Transformation Playbook, Tue 2 Feb: What I would not put in production.
 
 Platform AI Transformation Playbook · #05 of 6
 

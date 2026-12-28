@@ -1,6 +1,6 @@
 ---
-date: 2026-08-29
-slot: 08:00
+date: 2027-04-23
+slot: 02:00
 day: 6
 series: Python Automation Series
 topic: Python CI/CD validation scripts

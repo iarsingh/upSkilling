@@ -1,6 +1,6 @@
 ---
-date: 2026-09-15
-slot: 08:00
+date: 2027-05-24
+slot: 02:00
 day: 10
 series: MLOps Series
 topic: Rollback strategy for bad model releases

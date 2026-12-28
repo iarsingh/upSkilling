@@ -1,6 +1,6 @@
 ---
-date: 2026-09-08
-slot: 08:00
+date: 2027-05-11
+slot: 02:00
 day: 8
 series: MLOps Series
 topic: Building audit-ready ML lineage on cloud platforms

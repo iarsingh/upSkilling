@@ -1,6 +1,6 @@
 ---
-date: 2027-06-01
-slot: 08:00
+date: 2027-03-16
+slot: 02:00
 series: FDE Scenario Drills
 issue: 07
 topic: "The bottleneck nobody asked about."
@@ -26,14 +26,7 @@ The takeaway: Map the workflow before you accept the ask.
 
 Have you ever been asked to automate the wrong step?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Time the real process
-2️⃣ Show the trade-off with numbers
-3️⃣ Let the customer decide, in writing
-
-🔖 Save this for your next incident review. ♻️ Repost if it would help someone on your team.
-
-Next in FDE Scenario Drills, Thu 10 Jun: The demo that met real data. Follow so it lands in your feed.
+Next in FDE Scenario Drills, Mon 22 Mar: The demo that met real data.
 
 FDE Scenario Drills · #07 of 8
 

@@ -1,6 +1,6 @@
 ---
-date: 2026-09-19
-slot: 08:00
+date: 2027-05-31
+slot: 02:00
 day: 12
 series: Python Automation Series
 topic: Python helpers inside GitHub Actions

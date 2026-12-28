@@ -1,6 +1,6 @@
 ---
-date: 2027-01-12
-slot: 08:00
+date: 2027-01-05
+slot: 02:00
 series: MLOps in Production
 issue: 05
 topic: "Reproducible pipelines with MLflow and Kubeflow."
@@ -26,14 +26,7 @@ The takeaway: Version code, data, environment and evaluation together.
 
 Could you rerun the model that is in production right now?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Seven things to version
-2️⃣ MLflow tracks, Kubeflow orchestrates
-3️⃣ Same image in CI and training
-
-🔖 Save this for your next model launch review. ♻️ Repost if it would help someone on your team.
-
-Next in MLOps in Production, Thu 4 Feb: Feature quality and lineage. Follow so it lands in your feed.
+Next in MLOps in Production, Mon 18 Jan: Feature quality and lineage.
 
 MLOps in Production · #05 of 8
 

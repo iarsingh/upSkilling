@@ -1,6 +1,6 @@
 ---
-date: 2026-09-22
-slot: 08:00
+date: 2027-06-04
+slot: 02:00
 day: 12
 series: MLOps Series
 topic: Vertex AI vs self-managed GKE for ML workloads

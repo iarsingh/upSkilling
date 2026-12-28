@@ -1,6 +1,6 @@
 ---
-date: 2026-12-17
-slot: 08:00
+date: 2027-07-12
+slot: 02:00
 series: Kubernetes in Production
 issue: 04
 topic: "Debugging CrashLoopBackOff and ImagePullBackOff."
@@ -32,8 +32,6 @@ Or just reply 1, 2 or 3: which is hardest to get your team to do?
 3️⃣ Pull errors are usually auth or network
 
 🔖 Save this for your next cluster review. ♻️ Repost if it would help someone on your team.
-
-Next in Kubernetes in Production, Tue 5 Jan: Namespaces and RBAC for multi-team clusters. Follow so it lands in your feed.
 
 Kubernetes in Production · #04 of 8
 

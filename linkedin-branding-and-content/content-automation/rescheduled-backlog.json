@@ -1,0 +1,397 @@
+{
+  "rescheduledOn": "2026-12-28",
+  "previousScheduleEnd": "2027-06-15",
+  "cadence": "Monday, Tuesday, Thursday and Friday at 02:00 Asia/Kolkata",
+  "items": [
+    {
+      "id": "2026-08-12-python",
+      "originalDate": "2026-08-12",
+      "date": "2027-03-25",
+      "topic": "Python automation for real engineering work"
+    },
+    {
+      "id": "2026-08-13-k8s",
+      "originalDate": "2026-08-13",
+      "date": "2027-03-26",
+      "topic": "Kubernetes requests and limits explained with production examples"
+    },
+    {
+      "id": "2026-08-14-mlops",
+      "originalDate": "2026-08-14",
+      "date": "2027-03-29",
+      "topic": "Model registry approvals and controlled production releases"
+    },
+    {
+      "id": "2026-08-15-python",
+      "originalDate": "2026-08-15",
+      "date": "2027-03-30",
+      "topic": "Build a log analyzer with Python"
+    },
+    {
+      "id": "2026-08-16-fundamentals",
+      "originalDate": "2026-08-16",
+      "date": "2027-04-01",
+      "topic": "Kubernetes multi-tenancy patterns for shared clusters"
+    },
+    {
+      "id": "2026-08-17-k8s",
+      "originalDate": "2026-08-17",
+      "date": "2027-04-02",
+      "topic": "How HPA, VPA, and Cluster Autoscaler work together"
+    },
+    {
+      "id": "2026-08-18-mlops",
+      "originalDate": "2026-08-18",
+      "date": "2027-04-05",
+      "topic": "Canary deployment strategy for machine learning models"
+    },
+    {
+      "id": "2026-08-19-python",
+      "originalDate": "2026-08-19",
+      "date": "2027-04-06",
+      "topic": "Python file and folder automation"
+    },
+    {
+      "id": "2026-08-20-k8s",
+      "originalDate": "2026-08-20",
+      "date": "2027-04-08",
+      "topic": "Pod disruption budgets for reliable deployments"
+    },
+    {
+      "id": "2026-08-21-mlops",
+      "originalDate": "2026-08-21",
+      "date": "2027-04-09",
+      "topic": "Feature store governance for production ML"
+    },
+    {
+      "id": "2026-08-22-python",
+      "originalDate": "2026-08-22",
+      "date": "2027-04-12",
+      "topic": "Python cloud cost reporting"
+    },
+    {
+      "id": "2026-08-23-fundamentals",
+      "originalDate": "2026-08-23",
+      "date": "2027-04-13",
+      "topic": "Terraform state management and locking for multi-team environments"
+    },
+    {
+      "id": "2026-08-24-k8s",
+      "originalDate": "2026-08-24",
+      "date": "2027-04-15",
+      "topic": "Debugging CrashLoopBackOff step by step"
+    },
+    {
+      "id": "2026-08-25-mlops",
+      "originalDate": "2026-08-25",
+      "date": "2027-04-16",
+      "topic": "MLflow and Kubeflow pipeline design for reproducibility"
+    },
+    {
+      "id": "2026-08-26-python",
+      "originalDate": "2026-08-26",
+      "date": "2027-04-19",
+      "topic": "Python Kubernetes health checks"
+    },
+    {
+      "id": "2026-08-27-k8s",
+      "originalDate": "2026-08-27",
+      "date": "2027-04-20",
+      "topic": "Readiness probes vs liveness probes in real workloads"
+    },
+    {
+      "id": "2026-08-28-mlops",
+      "originalDate": "2026-08-28",
+      "date": "2027-04-22",
+      "topic": "Model monitoring signals every ML platform should track"
+    },
+    {
+      "id": "2026-08-29-python",
+      "originalDate": "2026-08-29",
+      "date": "2027-04-23",
+      "topic": "Python CI/CD validation scripts"
+    },
+    {
+      "id": "2026-08-30-fundamentals",
+      "originalDate": "2026-08-30",
+      "date": "2027-04-26",
+      "topic": "Linux performance troubleshooting with strace, perf, and /proc"
+    },
+    {
+      "id": "2026-08-31-k8s",
+      "originalDate": "2026-08-31",
+      "date": "2027-04-27",
+      "topic": "Secrets management patterns for Kubernetes platforms"
+    },
+    {
+      "id": "2026-09-01-mlops",
+      "originalDate": "2026-09-01",
+      "date": "2027-04-29",
+      "topic": "Automated retraining triggers using drift and performance metrics"
+    },
+    {
+      "id": "2026-09-02-python",
+      "originalDate": "2026-09-02",
+      "date": "2027-04-30",
+      "topic": "Python API health monitoring"
+    },
+    {
+      "id": "2026-09-03-k8s",
+      "originalDate": "2026-09-03",
+      "date": "2027-05-03",
+      "topic": "Designing namespaces for multi-team platforms"
+    },
+    {
+      "id": "2026-09-04-mlops",
+      "originalDate": "2026-09-04",
+      "date": "2027-05-04",
+      "topic": "Data drift vs concept drift explained clearly"
+    },
+    {
+      "id": "2026-09-05-python",
+      "originalDate": "2026-09-05",
+      "date": "2027-05-06",
+      "topic": "Python Excel and CSV automation"
+    },
+    {
+      "id": "2026-09-06-fundamentals",
+      "originalDate": "2026-09-06",
+      "date": "2027-05-07",
+      "topic": "TCP/IP fundamentals every cloud engineer should know cold"
+    },
+    {
+      "id": "2026-09-07-k8s",
+      "originalDate": "2026-09-07",
+      "date": "2027-05-10",
+      "topic": "Kubernetes RBAC mistakes that create security risk"
+    },
+    {
+      "id": "2026-09-08-mlops",
+      "originalDate": "2026-09-08",
+      "date": "2027-05-11",
+      "topic": "Building audit-ready ML lineage on cloud platforms"
+    },
+    {
+      "id": "2026-09-09-python",
+      "originalDate": "2026-09-09",
+      "date": "2027-05-13",
+      "topic": "Python SRE incident summaries"
+    },
+    {
+      "id": "2026-09-10-k8s",
+      "originalDate": "2026-09-10",
+      "date": "2027-05-14",
+      "topic": "Ingress troubleshooting for production applications"
+    },
+    {
+      "id": "2026-09-11-mlops",
+      "originalDate": "2026-09-11",
+      "date": "2027-05-17",
+      "topic": "Batch inference vs real-time inference tradeoffs"
+    },
+    {
+      "id": "2026-09-12-python",
+      "originalDate": "2026-09-12",
+      "date": "2027-05-18",
+      "topic": "Python MLOps data drift checks"
+    },
+    {
+      "id": "2026-09-13-fundamentals",
+      "originalDate": "2026-09-13",
+      "date": "2027-05-20",
+      "topic": "How containers actually isolate processes: namespaces and cgroups explained"
+    },
+    {
+      "id": "2026-09-14-k8s",
+      "originalDate": "2026-09-14",
+      "date": "2027-05-21",
+      "topic": "ImagePullBackOff debugging checklist"
+    },
+    {
+      "id": "2026-09-15-mlops",
+      "originalDate": "2026-09-15",
+      "date": "2027-05-24",
+      "topic": "Rollback strategy for bad model releases"
+    },
+    {
+      "id": "2026-09-16-python",
+      "originalDate": "2026-09-16",
+      "date": "2027-05-25",
+      "topic": "Python security checks for config files"
+    },
+    {
+      "id": "2026-09-17-k8s",
+      "originalDate": "2026-09-17",
+      "date": "2027-05-27",
+      "topic": "NetworkPolicy design for safer workloads"
+    },
+    {
+      "id": "2026-09-18-mlops",
+      "originalDate": "2026-09-18",
+      "date": "2027-05-28",
+      "topic": "Model serving on Kubernetes with FastAPI"
+    },
+    {
+      "id": "2026-09-19-python",
+      "originalDate": "2026-09-19",
+      "date": "2027-05-31",
+      "topic": "Python helpers inside GitHub Actions"
+    },
+    {
+      "id": "2026-09-20-fundamentals",
+      "originalDate": "2026-09-20",
+      "date": "2027-06-01",
+      "topic": "Designing a CI/CD pipeline that fails fast and rolls back safely"
+    },
+    {
+      "id": "2026-09-21-k8s",
+      "originalDate": "2026-09-21",
+      "date": "2027-06-03",
+      "topic": "Helm values structure for repeatable deployments"
+    },
+    {
+      "id": "2026-09-22-mlops",
+      "originalDate": "2026-09-22",
+      "date": "2027-06-04",
+      "topic": "Vertex AI vs self-managed GKE for ML workloads"
+    },
+    {
+      "id": "2026-09-23-python",
+      "originalDate": "2026-09-23",
+      "date": "2027-06-07",
+      "topic": "Python infrastructure inventory reports"
+    },
+    {
+      "id": "2026-09-24-k8s",
+      "originalDate": "2026-09-24",
+      "date": "2027-06-08",
+      "topic": "GKE node pool upgrade strategy"
+    },
+    {
+      "id": "2026-09-25-mlops",
+      "originalDate": "2026-09-25",
+      "date": "2027-06-10",
+      "topic": "Inference latency troubleshooting workflow"
+    },
+    {
+      "id": "2026-09-26-python",
+      "originalDate": "2026-09-26",
+      "date": "2027-06-11",
+      "topic": "Python CLI tools for DevOps engineers"
+    },
+    {
+      "id": "2026-09-27-fundamentals",
+      "originalDate": "2026-09-27",
+      "date": "2027-06-14",
+      "topic": "Trunk-based development vs Git Flow for fast-moving teams"
+    },
+    {
+      "id": "2026-09-28-k8s",
+      "originalDate": "2026-09-28",
+      "date": "2027-06-15",
+      "topic": "Kubernetes service discovery explained practically"
+    },
+    {
+      "id": "2026-09-29-mlops",
+      "originalDate": "2026-09-29",
+      "date": "2027-06-17",
+      "topic": "Feature pipeline quality checks before training"
+    },
+    {
+      "id": "2026-09-30-python",
+      "originalDate": "2026-09-30",
+      "date": "2027-06-18",
+      "topic": "Python learning roadmap for DevOps and MLOps"
+    },
+    {
+      "id": "2026-10-01-k8s",
+      "originalDate": "2026-10-01",
+      "date": "2027-06-21",
+      "topic": "Production checklist before deploying to Kubernetes"
+    },
+    {
+      "id": "2026-10-02-mlops",
+      "originalDate": "2026-10-02",
+      "date": "2027-06-22",
+      "topic": "Production checklist for ML model deployment"
+    },
+    {
+      "id": "2026-10-03-python",
+      "originalDate": "2026-10-03",
+      "date": "2027-06-24",
+      "topic": "Python automation for real engineering work"
+    },
+    {
+      "id": "2026-10-04-fundamentals",
+      "originalDate": "2026-10-04",
+      "date": "2027-06-25",
+      "topic": "Choosing between GCP, AWS, and Azure for a new platform: a practical framework"
+    },
+    {
+      "id": "2026-10-05-fde",
+      "originalDate": "2026-10-05",
+      "date": "2027-06-28",
+      "topic": "Start from the workflow, not the model"
+    },
+    {
+      "id": "2026-10-06-mlops",
+      "originalDate": "2026-10-06",
+      "date": "2027-06-29",
+      "topic": "Model registry approvals and controlled production releases"
+    },
+    {
+      "id": "2026-10-07-fde",
+      "originalDate": "2026-10-07",
+      "date": "2027-07-01",
+      "topic": "A constraint has to delete a design"
+    },
+    {
+      "id": "2026-12-01-carousel-mlops-03",
+      "originalDate": "2026-12-01",
+      "date": "2027-07-02",
+      "topic": "Data drift vs concept drift."
+    },
+    {
+      "id": "2026-12-03-carousel-fde-04",
+      "originalDate": "2026-12-03",
+      "date": "2027-07-05",
+      "topic": "Do not invent the ROI."
+    },
+    {
+      "id": "2026-12-08-carousel-python-02",
+      "originalDate": "2026-12-08",
+      "date": "2027-07-06",
+      "topic": "Health checks for APIs and Kubernetes in Python."
+    },
+    {
+      "id": "2026-12-10-carousel-projects-02",
+      "originalDate": "2026-12-10",
+      "date": "2027-07-08",
+      "topic": "Lab: a self-service deployment platform."
+    },
+    {
+      "id": "2026-12-15-carousel-ai-03",
+      "originalDate": "2026-12-15",
+      "date": "2027-07-09",
+      "topic": "Identity is the first tool."
+    },
+    {
+      "id": "2026-12-17-carousel-k8s-04",
+      "originalDate": "2026-12-17",
+      "date": "2027-07-12",
+      "topic": "Debugging CrashLoopBackOff and ImagePullBackOff."
+    },
+    {
+      "id": "2026-12-22-carousel-devsecops-04",
+      "originalDate": "2026-12-22",
+      "date": "2027-07-13",
+      "topic": "Helm vs Kustomize."
+    },
+    {
+      "id": "2026-12-24-carousel-mlops-04",
+      "originalDate": "2026-12-24",
+      "date": "2027-07-15",
+      "topic": "Monitoring signals and retraining triggers."
+    }
+  ]
+}

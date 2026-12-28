@@ -1,6 +1,6 @@
 ---
-date: 2027-06-08
-slot: 08:00
+date: 2027-03-19
+slot: 02:00
 series: Multi-Cloud FDE Stack
 issue: 08
 topic: "Ship to any cloud from one pipeline."
@@ -26,14 +26,7 @@ The takeaway: Promote the same image. Change only the cloud edge.
 
 Does your pipeline still use a long-lived cloud key?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Federate GitHub Actions to each cloud
-2️⃣ One Terraform interface, many modules
-3️⃣ Never apply from a laptop
-
-🔖 Save this for your next cloud architecture review. ♻️ Repost if it would help someone on your team.
-
-That closes Multi-Cloud FDE Stack. Follow for the next series.
+That closes Multi-Cloud FDE Stack.
 
 Multi-Cloud FDE Stack · #08 of 8
 

@@ -1,6 +1,6 @@
 ---
-date: 2027-04-27
-slot: 08:00
+date: 2027-02-26
+slot: 02:00
 series: Multi-Cloud FDE Stack
 issue: 04
 topic: "Secrets: one pattern, three vaults."
@@ -26,14 +26,7 @@ The takeaway: A secret you have never rotated is a secret you cannot rotate.
 
 When did you last rotate a production database password?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Use workload identity to reach the vault
-2️⃣ Re-read secrets, do not cache forever
-3️⃣ Rehearse rotation before go-live
-
-🔖 Save this for your next cloud architecture review. ♻️ Repost if it would help someone on your team.
-
-Next in Multi-Cloud FDE Stack, Thu 6 May: SQS, Pub/Sub, Service Bus. Follow so it lands in your feed.
+Next in Multi-Cloud FDE Stack, Thu 4 Mar: SQS, Pub/Sub, Service Bus.
 
 Multi-Cloud FDE Stack · #04 of 8
 

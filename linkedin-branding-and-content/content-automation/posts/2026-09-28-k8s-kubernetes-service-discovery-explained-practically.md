@@ -1,6 +1,6 @@
 ---
-date: 2026-09-28
-slot: 08:00
+date: 2027-06-15
+slot: 02:00
 day: 14
 series: Kubernetes Series
 topic: Kubernetes service discovery explained practically

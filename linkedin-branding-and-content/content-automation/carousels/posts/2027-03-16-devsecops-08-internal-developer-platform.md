@@ -1,6 +1,6 @@
 ---
-date: 2027-03-16
-slot: 08:00
+date: 2027-02-05
+slot: 02:00
 series: DevSecOps & Platform
 issue: 08
 topic: "An internal developer platform teams actually use."
@@ -26,14 +26,7 @@ The takeaway: The best platform is the one developers choose.
 
 What is the one developer pain your platform should solve first?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Golden path with security built in
-2️⃣ Self-service with clear refusals
-3️⃣ Measure adoption, not features
-
-🔖 Save this for your next pipeline review. ♻️ Repost if it would help someone on your team.
-
-That closes DevSecOps & Platform. Follow for the next series.
+That closes DevSecOps & Platform.
 
 DevSecOps & Platform · #08 of 8
 

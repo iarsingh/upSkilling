@@ -1,6 +1,6 @@
 ---
-date: 2026-08-13
-slot: 08:00
+date: 2027-03-26
+slot: 02:00
 day: 1
 series: Kubernetes Series
 topic: Kubernetes requests and limits explained with production examples

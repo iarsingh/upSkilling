@@ -1,6 +1,6 @@
 ---
-date: 2026-09-09
-slot: 08:00
+date: 2027-05-13
+slot: 02:00
 day: 9
 series: Python Automation Series
 topic: Python SRE incident summaries

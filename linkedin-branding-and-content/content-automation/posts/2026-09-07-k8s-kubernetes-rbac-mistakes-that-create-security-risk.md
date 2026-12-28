@@ -1,6 +1,6 @@
 ---
-date: 2026-09-07
-slot: 08:00
+date: 2027-05-10
+slot: 02:00
 day: 8
 series: Kubernetes Series
 topic: Kubernetes RBAC mistakes that create security risk

@@ -1,6 +1,6 @@
 ---
-date: 2026-12-24
-slot: 08:00
+date: 2027-07-15
+slot: 02:00
 series: MLOps in Production
 issue: 04
 topic: "Monitoring signals and retraining triggers."
@@ -32,8 +32,6 @@ Or just reply 1, 2 or 3: which is hardest to get your team to do?
 3️⃣ Never auto-promote
 
 🔖 Save this for your next model launch review. ♻️ Repost if it would help someone on your team.
-
-Next in MLOps in Production, Tue 12 Jan: Reproducible pipelines with MLflow and Kubeflow. Follow so it lands in your feed.
 
 MLOps in Production · #04 of 8
 

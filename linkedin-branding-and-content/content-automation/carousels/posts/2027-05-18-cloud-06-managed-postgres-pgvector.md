@@ -1,6 +1,6 @@
 ---
-date: 2027-05-18
-slot: 08:00
+date: 2027-03-09
+slot: 02:00
 series: Multi-Cloud FDE Stack
 issue: 06
 topic: "Managed Postgres for RAG."
@@ -26,14 +26,7 @@ The takeaway: Use the database they already trust before adding a new one.
 
 Postgres with pgvector or a dedicated vector database for your last project?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ pgvector covers most pilots
-2️⃣ Filter by permission in the query
-3️⃣ Pool connections before you scale
-
-🔖 Save this for your next cloud architecture review. ♻️ Repost if it would help someone on your team.
-
-Next in Multi-Cloud FDE Stack, Thu 27 May: See it before the customer does. Follow so it lands in your feed.
+Next in Multi-Cloud FDE Stack, Mon 15 Mar: See it before the customer does.
 
 Multi-Cloud FDE Stack · #06 of 8
 

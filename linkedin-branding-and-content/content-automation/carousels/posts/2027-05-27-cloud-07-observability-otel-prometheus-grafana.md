@@ -1,6 +1,6 @@
 ---
-date: 2027-05-27
-slot: 08:00
+date: 2027-03-15
+slot: 02:00
 series: Multi-Cloud FDE Stack
 issue: 07
 topic: "See it before the customer does."
@@ -26,14 +26,7 @@ The takeaway: If you cannot see it, you cannot support it.
 
 What is the one metric you add to every AI service?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ One OpenTelemetry pipeline, any backend
-2️⃣ Watch AI quality, not just uptime
-3️⃣ Redact before data leaves the network
-
-🔖 Save this for your next cloud architecture review. ♻️ Repost if it would help someone on your team.
-
-Next in Multi-Cloud FDE Stack, Tue 8 Jun: Ship to any cloud from one pipeline. Follow so it lands in your feed.
+Next in Multi-Cloud FDE Stack, Fri 19 Mar: Ship to any cloud from one pipeline.
 
 Multi-Cloud FDE Stack · #07 of 8
 

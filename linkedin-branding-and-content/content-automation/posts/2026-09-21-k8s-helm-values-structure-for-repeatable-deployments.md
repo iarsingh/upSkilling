@@ -1,6 +1,6 @@
 ---
-date: 2026-09-21
-slot: 08:00
+date: 2027-06-03
+slot: 02:00
 day: 12
 series: Kubernetes Series
 topic: Helm values structure for repeatable deployments

@@ -1,6 +1,6 @@
 ---
-date: 2027-01-05
-slot: 08:00
+date: 2027-01-01
+slot: 02:00
 series: Kubernetes in Production
 issue: 05
 topic: "Namespaces and RBAC for multi-team clusters."
@@ -26,14 +26,7 @@ The takeaway: Tenancy is quotas, RBAC and network policy together.
 
 Who has cluster-admin in your cluster right now — and do you know why?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Namespace per team and env
-2️⃣ Least-privilege, group-based RBAC
-3️⃣ Audit bindings regularly
-
-🔖 Save this for your next cluster review. ♻️ Repost if it would help someone on your team.
-
-Next in Kubernetes in Production, Thu 28 Jan: Services, Ingress and NetworkPolicy. Follow so it lands in your feed.
+Next in Kubernetes in Production, Thu 14 Jan: Services, Ingress and NetworkPolicy.
 
 Kubernetes in Production · #05 of 8
 

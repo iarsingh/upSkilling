@@ -84,7 +84,7 @@ const PHASES = [
 ];
 const START_DATE = "2026-10-08";
 const PUBLISH_WEEKDAYS = [2, 4]; // Tuesday, Thursday
-const SLOT = "08:00";
+const SLOT = "02:00";
 
 function loadSeries() {
   return Object.fromEntries(PHASES.flat().map((key) => [key, require(`./content/${key}.js`)]));
@@ -137,8 +137,18 @@ function buildPlan() {
     };
   });
 
+  // Existing IDs and asset filenames are stable; the active calendar owns rescheduled dates.
+  const calendarFile = path.join(__dirname, "..", "content-calendar.json");
+  const scheduled = new Map(fs.existsSync(calendarFile)
+    ? JSON.parse(fs.readFileSync(calendarFile, "utf8")).items.map((item) => [item.id, item])
+    : []);
   for (const item of plan) {
-    const next = plan.find((p) => p.seriesKey === item.seriesKey && Number(p.issue) === Number(item.issue) + 1);
+    if (scheduled.has(item.id)) item.date = scheduled.get(item.id).date;
+  }
+
+  for (const item of plan) {
+    const next = plan.filter((p) => p.seriesKey === item.seriesKey && p.date > item.date)
+      .sort((a, b) => a.date.localeCompare(b.date))[0];
     item.next = next ? { date: next.date, title: next.title } : null;
     item.nextLabel = next ? `Next in the series: #${next.issue} ${next.title.replace(/\.$/, "")}` : `Series complete \u2014 save it for your next review`;
   }

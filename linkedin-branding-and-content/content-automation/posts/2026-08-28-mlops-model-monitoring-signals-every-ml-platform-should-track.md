@@ -1,6 +1,6 @@
 ---
-date: 2026-08-28
-slot: 08:00
+date: 2027-04-22
+slot: 02:00
 day: 5
 series: MLOps Series
 topic: Model monitoring signals every ML platform should track

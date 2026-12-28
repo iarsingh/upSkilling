@@ -1,6 +1,6 @@
 ---
-date: 2026-09-29
-slot: 08:00
+date: 2027-06-17
+slot: 02:00
 day: 14
 series: MLOps Series
 topic: Feature pipeline quality checks before training

@@ -1,6 +1,6 @@
 ---
-date: 2026-12-22
-slot: 08:00
+date: 2027-07-13
+slot: 02:00
 series: DevSecOps & Platform
 issue: 04
 topic: "Helm vs Kustomize."
@@ -32,8 +32,6 @@ Or just reply 1, 2 or 3: which is hardest to get your team to do?
 3️⃣ Always review rendered output
 
 🔖 Save this for your next pipeline review. ♻️ Repost if it would help someone on your team.
-
-Next in DevSecOps & Platform, Thu 7 Jan: Terraform at scale. Follow so it lands in your feed.
 
 DevSecOps & Platform · #04 of 8
 

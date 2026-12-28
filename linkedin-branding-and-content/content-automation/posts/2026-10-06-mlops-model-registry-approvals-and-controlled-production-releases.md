@@ -1,6 +1,6 @@
 ---
-date: 2026-10-06
-slot: 08:00
+date: 2027-06-29
+slot: 02:00
 day: 16
 series: MLOps Series
 topic: Model registry approvals and controlled production releases

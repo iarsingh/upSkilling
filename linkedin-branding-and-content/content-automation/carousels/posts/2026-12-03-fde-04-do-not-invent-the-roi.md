@@ -1,6 +1,6 @@
 ---
-date: 2026-12-03
-slot: 08:00
+date: 2027-07-05
+slot: 02:00
 series: FDE Field Notes
 issue: 04
 topic: "Do not invent the ROI."
@@ -32,8 +32,6 @@ Or just reply 1, 2 or 3: which is hardest to get your team to do?
 3️⃣ Keep the formula in the repo
 
 🔖 Save this for your next customer discovery call. ♻️ Repost if it would help someone on your team.
-
-Next in FDE Field Notes, Tue 29 Dec: When the operator overturns the score. Follow so it lands in your feed.
 
 FDE Field Notes · #04 of 10
 

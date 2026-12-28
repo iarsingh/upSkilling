@@ -1,6 +1,6 @@
 ---
-date: 2027-04-20
-slot: 08:00
+date: 2027-02-23
+slot: 02:00
 series: FDE Scenario Drills
 issue: 03
 topic: "The pod that could not reach the LLM."
@@ -26,14 +26,7 @@ The takeaway: Ask how traffic leaves the network before you build.
 
 What was the strangest network blocker you have hit on a customer site?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Debug from inside the pod
-2️⃣ Check DNS, route, rule, proxy, allowlist
-3️⃣ Prefer private model endpoints
-
-🔖 Save this for your next incident review. ♻️ Repost if it would help someone on your team.
-
-Next in FDE Scenario Drills, Thu 29 Apr: Security found personal data in our logs. Follow so it lands in your feed.
+Next in FDE Scenario Drills, Mon 1 Mar: Security found personal data in our logs.
 
 FDE Scenario Drills · #03 of 8
 

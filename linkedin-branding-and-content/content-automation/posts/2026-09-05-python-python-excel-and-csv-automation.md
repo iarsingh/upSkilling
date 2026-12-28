@@ -1,6 +1,6 @@
 ---
-date: 2026-09-05
-slot: 08:00
+date: 2027-05-06
+slot: 02:00
 day: 8
 series: Python Automation Series
 topic: Python Excel and CSV automation

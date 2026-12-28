@@ -1,6 +1,6 @@
 ---
-date: 2027-05-25
-slot: 08:00
+date: 2027-03-12
+slot: 02:00
 series: FDE Interview Prep
 issue: 06
 topic: "Cloud and DevOps questions for FDEs."
@@ -26,14 +26,7 @@ The takeaway: Know the patterns. Look up the service names.
 
 Which cloud would you pick for an AI workload, and why?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Map services across clouds by behaviour
-2️⃣ No static keys in pipelines
-3️⃣ Always have a rollback
-
-🔖 Save this for your next interview prep. ♻️ Repost if it would help someone on your team.
-
-Next in FDE Interview Prep, Thu 3 Jun: Security and governance questions. Follow so it lands in your feed.
+Next in FDE Interview Prep, Thu 18 Mar: Security and governance questions.
 
 FDE Interview Prep · #06 of 8
 

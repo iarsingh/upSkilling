@@ -6,7 +6,7 @@ The AI Engineer Revision Series is an open-ended interview knowledge library rat
 
 ## Carousel calendar
 
-From 2026-10-08 the active calendar is 48 seven-page document carousels, two per week. Content, rendering and scheduling live in [`carousels/`](carousels/README.md). The daily workflow uploads each carousel PDF as a LinkedIn document.
+The publishing plan contains 72 seven-page document carousels, originally scheduled from 2026-10-08 through 2027-06-15. Published issues are excluded from the active plan. Content, rendering and scheduling live in [`carousels/`](carousels/README.md). The daily workflow uploads each carousel PDF as a LinkedIn document.
 
 ## What It Does
 
@@ -42,7 +42,7 @@ npm run render:doodles -- --from=2026-10-06
 
 Omit `--from` to start from today's date in the configured timezone. The renderer skips archived posts and IDs recorded in `publish-state.json`. It updates SVG and PNG assets under their existing `*-doodle` filenames without editing post text or publication dates.
 
-## Create 100 Days Of Content
+## Legacy daily content generator
 
 ```bash
 npm run prepare:100
@@ -85,72 +85,28 @@ npm run publish:next
 
 The script publishes text only by default and records the result in `publish-state.json`. Image assets are still generated for local review, but they are not attached unless `LINKEDIN_ATTACH_IMAGES=true` is set.
 
-## Daily Local Trigger
+## Active publishing schedule
 
-Generate a cron line:
+The GitHub Actions workflow `.github/workflows/linkedin-daily.yml` checks the calendar on the four publishing days at `02:00 Asia/Kolkata` (`20:30 UTC on the previous day`). The active calendar now publishes four times weekly: Monday, Tuesday, Thursday and Friday at 02:00 Asia/Kolkata. Carousel entries upload a PDF; older daily entries publish their configured text/image. Dates without an entry publish nothing. It does not generate a new post during publishing.
 
-```bash
-npm run schedule:cron
-```
+The workflow requires repository secrets `LINKEDIN_ACCESS_TOKEN` and `LINKEDIN_AUTHOR_URN`. Manual runs accept `publish_date` and an optional `publish_slot` (`02:00`).
 
-Install or replace the local cron trigger:
+The carousel planner and `content-calendar.json` are the source of truth. Legacy daily generators (`prepare:100`, `schedule:three-daily`, and `schedule:ai-revision`) are available for experiments but should not be run against the active calendar without reviewing their replacement behavior. Local cron is optional; use one scheduler to avoid overlapping publishing attempts.
 
-```bash
-npm run install:cron
-```
-
-Recommended schedule for profile growth: one strong weekday post at `09:00 Asia/Kolkata`, one Saturday portfolio/practical update at `10:30 Asia/Kolkata`, and one Sunday DevOps & Cloud Fundamentals post at `11:30 Asia/Kolkata`.
-
-The installed cron trigger runs once per weekday, once on Saturday, and once on Sunday:
+To refresh future unpublished captions after editing `carousels/caption.js`:
 
 ```bash
-node src/publish-calendar-date.js
+node carousels/recaption.js --after 2026-12-28
+node carousels/recaption.js --after 2026-12-28 --apply
 ```
 
-It uses `PUBLISH_MODE=weekly-rotation`, so the local schedule publishes one selected content stream per run.
+The cutoff is exclusive. Use the day before the first date you want to refresh. This changes captions and markdown drafts; dates, documents and publication records stay intact.
 
-## GitHub Actions Publishing
-
-The repository includes `.github/workflows/linkedin-daily.yml`, which publishes one scheduled post every day at `08:00 Asia/Kolkata` (`02:30 UTC`).
-
-Add these repository secrets in GitHub:
-
-```bash
-LINKEDIN_ACCESS_TOKEN=your_token
-LINKEDIN_AUTHOR_URN=urn:li:person:your_person_id
-```
-
-The workflow reads `content-calendar.json` and publishes one item whose `date` matches the current date in `Asia/Kolkata`. With `PUBLISH_MODE=weekly-rotation`, it rotates the existing calendar streams:
-
-- Monday and Thursday: Kubernetes / platform engineering
-- Tuesday and Friday: MLOps
-- Wednesday and Saturday: Python automation / portfolio update
-- Sunday: DevOps & Cloud Fundamentals (105 post ideas: three practical angles for each of 35 technology pillars, including Terraform/OpenTofu, Linux, Networking, Docker internals, CI/CD, Git, GCP/AWS/Azure, Observability, System Design, Python, Ansible, DevSecOps, Platform Engineering, MLOps/AI infra, SRE, GitOps, Helm/Kustomize, landing zones, IAM, databases, messaging, microservices, service mesh, secrets, policy as code, FinOps, HA/DR, incidents, performance, artifacts, supply-chain security, Go, Bash, and distributed systems)
-
-You can also run it manually from the GitHub Actions tab and provide `publish_date` in `YYYY-MM-DD` format. To publish the scheduled item manually, provide `publish_slot` as `08:00`.
-
-## Calendar Streams
-
-```bash
-npm run schedule:three-daily
-```
-
-By default, this creates 365 days of calendar items, **exactly one per day**, rotating across four content streams by weekday. Pass a different day count as the first argument when you need a shorter or longer planning window:
-
-```bash
-node scripts/schedule-three-daily-series.js 365 2026-07-14
-```
-
-- Monday and Thursday: Kubernetes (slot `08:00`)
-- Tuesday and Friday: MLOps (slot `08:00`)
-- Wednesday and Saturday: Python Automation (slot `08:00`)
-- Sunday: DevOps & Cloud Fundamentals (slot `08:00` - see topic list above)
-
-This weekday assignment is defined in `weekdayStream` in `scripts/schedule-three-daily-series.js` and mirrors `slotForWeeklyRotation` in `src/publish-calendar-date.js`, so generation and publishing always agree on the single item due each day - the calendar file itself never contains more than one item per date. `publish-calendar-date.js` also defaults to this one-per-day selection even without `PUBLISH_MODE` set; pass `PUBLISH_MODE=all-slots` only for a deliberate catch-up run. Manual GitHub workflow runs can still provide `publish_date` and an optional `publish_slot` for one-off recovery.
+See [the reconciliation report](publication-reconciliation.md) for past entries without local publication evidence.
 
 ## Reach Optimization
 
-The scheduled series uses five rotating post formats: practical breakdown, troubleshooting, architecture review, interview lens, and hands-on lab. Generation fails when a post is not reach-ready: it must have a strong first-line hook, 600-3,000 characters, 3-5 relevant hashtags, a practical takeaway, a conversation prompt, and no external URL in the body.
+The scheduled series uses five rotating post formats: practical breakdown, troubleshooting, architecture review, interview lens, and hands-on lab. The legacy daily generator validates these format requirements: it must have a strong first-line hook, 600-3,000 characters, 3-5 relevant hashtags, a practical takeaway, a conversation prompt, and no external URL in the body.
 
 Reach is an outcome to measure, not a guarantee. Review LinkedIn combined post analytics every two weeks and track impressions, out-of-network impressions, reactions, comments, saves, sends, reposts, profile views, and follower growth by `contentFormat`, `pillar`, topic, weekday, and publish time. Keep the formats and topics that earn meaningful comments, saves, and out-of-network reach; rewrite or retire consistently weak patterns. Respond to substantive comments promptly to develop a real conversation rather than treating publishing as a one-way broadcast.
 

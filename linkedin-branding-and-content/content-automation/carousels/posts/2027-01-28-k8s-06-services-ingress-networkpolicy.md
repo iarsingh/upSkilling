@@ -1,6 +1,6 @@
 ---
-date: 2027-01-28
-slot: 08:00
+date: 2027-01-14
+slot: 02:00
 series: Kubernetes in Production
 issue: 06
 topic: "Services, Ingress and NetworkPolicy."
@@ -26,14 +26,7 @@ The takeaway: Walk the hops in order. Check labels and ports first.
 
 Which hop has cost you the most debugging time?
 
-Or just reply 1, 2 or 3: which is hardest to get your team to do?
-1️⃣ Six hops from DNS to pod
-2️⃣ Selectors and targetPorts break most often
-3️⃣ Default-deny, then allow
-
-🔖 Save this for your next cluster review. ♻️ Repost if it would help someone on your team.
-
-Next in Kubernetes in Production, Tue 16 Feb: Secrets management patterns. Follow so it lands in your feed.
+Next in Kubernetes in Production, Fri 22 Jan: Secrets management patterns.
 
 Kubernetes in Production · #06 of 8
 
