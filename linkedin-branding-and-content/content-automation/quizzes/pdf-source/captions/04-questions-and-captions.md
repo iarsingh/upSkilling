@@ -8,7 +8,7 @@ Related-topic adaptations. Shared scenario patterns and scheduled dates are iden
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2028-12-17 02:00 IST
+**Publication:** 2027-11-02 02:00 IST
 
 ### Caption
 
@@ -53,7 +53,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2028-12-20 02:00 IST
+**Publication:** 2027-11-03 02:00 IST
 
 ### Caption
 
@@ -98,7 +98,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `delivery-metrics`
 
-**Publication:** 2028-12-23 02:00 IST
+**Publication:** 2027-11-04 02:00 IST
 
 ### Caption
 
@@ -143,7 +143,7 @@ Delivery measures answer different questions: speed, throughput, failure impact 
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2028-12-24 02:00 IST
+**Publication:** 2027-11-05 02:00 IST
 
 ### Caption
 
@@ -188,7 +188,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2028-12-27 02:00 IST
+**Publication:** 2027-11-06 02:00 IST
 
 ### Caption
 
@@ -233,7 +233,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `gitops`
 
-**Publication:** 2028-12-30 02:00 IST
+**Publication:** 2027-11-07 02:00 IST
 
 ### Caption
 
@@ -278,7 +278,7 @@ Reconciliation compares live resources with declared desired state. Emergency ch
 
 **Adaptation:** Related-topic scenario draft · pattern `gitops`
 
-**Publication:** 2028-12-31 02:00 IST
+**Publication:** 2027-11-08 02:00 IST
 
 ### Caption
 
@@ -323,7 +323,7 @@ Reconciliation compares live resources with declared desired state. Emergency ch
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-security`
 
-**Publication:** 2029-01-03 02:00 IST
+**Publication:** 2027-11-09 02:00 IST
 
 ### Caption
 
@@ -368,7 +368,7 @@ A workflow runner executes submitted code. Log masking cannot stop a script from
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-security`
 
-**Publication:** 2029-01-06 02:00 IST
+**Publication:** 2027-11-10 02:00 IST
 
 ### Caption
 
@@ -413,7 +413,7 @@ A workflow runner executes submitted code. Log masking cannot stop a script from
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-security`
 
-**Publication:** 2029-01-07 02:00 IST
+**Publication:** 2027-11-11 02:00 IST
 
 ### Caption
 
@@ -458,7 +458,7 @@ A workflow runner executes submitted code. Log masking cannot stop a script from
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-security`
 
-**Publication:** 2029-01-10 02:00 IST
+**Publication:** 2027-11-12 02:00 IST
 
 ### Caption
 
@@ -503,7 +503,7 @@ A workflow runner executes submitted code. Log masking cannot stop a script from
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-security`
 
-**Publication:** 2029-01-13 02:00 IST
+**Publication:** 2027-11-13 02:00 IST
 
 ### Caption
 
@@ -548,7 +548,7 @@ A workflow runner executes submitted code. Log masking cannot stop a script from
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-security`
 
-**Publication:** 2029-01-14 02:00 IST
+**Publication:** 2027-11-14 02:00 IST
 
 ### Caption
 
@@ -593,7 +593,7 @@ A workflow runner executes submitted code. Log masking cannot stop a script from
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-security`
 
-**Publication:** 2029-01-17 02:00 IST
+**Publication:** 2027-11-15 02:00 IST
 
 ### Caption
 
@@ -638,7 +638,7 @@ A workflow runner executes submitted code. Log masking cannot stop a script from
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-security`
 
-**Publication:** 2029-01-20 02:00 IST
+**Publication:** 2027-11-16 02:00 IST
 
 ### Caption
 
@@ -683,7 +683,7 @@ A workflow runner executes submitted code. Log masking cannot stop a script from
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-security`
 
-**Publication:** 2029-01-21 02:00 IST
+**Publication:** 2027-11-17 02:00 IST
 
 ### Caption
 
@@ -728,7 +728,7 @@ A workflow runner executes submitted code. Log masking cannot stop a script from
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-security`
 
-**Publication:** 2029-01-24 02:00 IST
+**Publication:** 2027-11-18 02:00 IST
 
 ### Caption
 
@@ -773,7 +773,7 @@ A workflow runner executes submitted code. Log masking cannot stop a script from
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-security`
 
-**Publication:** 2029-01-27 02:00 IST
+**Publication:** 2027-11-19 02:00 IST
 
 ### Caption
 
@@ -818,7 +818,7 @@ A workflow runner executes submitted code. Log masking cannot stop a script from
 
 **Adaptation:** Related-topic scenario draft · pattern `gitops`
 
-**Publication:** 2029-01-28 02:00 IST
+**Publication:** 2027-11-20 02:00 IST
 
 ### Caption
 
@@ -863,7 +863,7 @@ Reconciliation compares live resources with declared desired state. Emergency ch
 
 **Adaptation:** Related-topic scenario draft · pattern `gitops`
 
-**Publication:** 2029-01-31 02:00 IST
+**Publication:** 2027-11-21 02:00 IST
 
 ### Caption
 
@@ -908,7 +908,7 @@ Reconciliation compares live resources with declared desired state. Emergency ch
 
 **Adaptation:** Related-topic scenario draft · pattern `gitops`
 
-**Publication:** 2029-02-03 02:00 IST
+**Publication:** 2027-11-22 02:00 IST
 
 ### Caption
 
@@ -953,7 +953,7 @@ Reconciliation compares live resources with declared desired state. Emergency ch
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2029-02-04 02:00 IST
+**Publication:** 2027-11-23 02:00 IST
 
 ### Caption
 
@@ -998,7 +998,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `gcp-foundation`
 
-**Publication:** 2029-02-07 02:00 IST
+**Publication:** 2027-11-24 02:00 IST
 
 ### Caption
 
@@ -1043,7 +1043,7 @@ Platform readiness requires a coherent operating model across access, delivery, 
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-security`
 
-**Publication:** 2029-02-10 02:00 IST
+**Publication:** 2027-11-25 02:00 IST
 
 ### Caption
 
@@ -1088,7 +1088,7 @@ A workflow runner executes submitted code. Log masking cannot stop a script from
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2029-02-11 02:00 IST
+**Publication:** 2027-11-26 02:00 IST
 
 ### Caption
 
@@ -1133,7 +1133,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `image-registry`
 
-**Publication:** 2029-02-14 02:00 IST
+**Publication:** 2027-11-27 02:00 IST
 
 ### Caption
 
@@ -1178,7 +1178,7 @@ A content digest identifies particular bytes; tags are references that may be mu
 
 **Adaptation:** Related-topic scenario draft · pattern `image-registry`
 
-**Publication:** 2029-02-17 02:00 IST
+**Publication:** 2027-11-28 02:00 IST
 
 ### Caption
 
@@ -1223,7 +1223,7 @@ A content digest identifies particular bytes; tags are references that may be mu
 
 **Adaptation:** Related-topic scenario draft · pattern `image-registry`
 
-**Publication:** 2029-02-18 02:00 IST
+**Publication:** 2027-11-29 02:00 IST
 
 ### Caption
 
@@ -1268,7 +1268,7 @@ A content digest identifies particular bytes; tags are references that may be mu
 
 **Adaptation:** Related-topic scenario draft · pattern `git-flow`
 
-**Publication:** 2029-02-21 02:00 IST
+**Publication:** 2027-11-30 02:00 IST
 
 ### Caption
 
@@ -1313,7 +1313,7 @@ Frequent integration reduces divergence and shortens feedback loops. Branching s
 
 **Adaptation:** Related-topic scenario draft · pattern `git-flow`
 
-**Publication:** 2029-02-24 02:00 IST
+**Publication:** 2027-12-01 02:00 IST
 
 ### Caption
 
@@ -1358,7 +1358,7 @@ Frequent integration reduces divergence and shortens feedback loops. Branching s
 
 **Adaptation:** Related-topic scenario draft · pattern `git-flow`
 
-**Publication:** 2029-02-25 02:00 IST
+**Publication:** 2027-12-02 02:00 IST
 
 ### Caption
 
@@ -1403,7 +1403,7 @@ Frequent integration reduces divergence and shortens feedback loops. Branching s
 
 **Adaptation:** Related-topic scenario draft · pattern `git-flow`
 
-**Publication:** 2029-02-28 02:00 IST
+**Publication:** 2027-12-03 02:00 IST
 
 ### Caption
 
@@ -1448,7 +1448,7 @@ Frequent integration reduces divergence and shortens feedback loops. Branching s
 
 **Adaptation:** Related-topic scenario draft · pattern `feature-parity`
 
-**Publication:** 2029-03-03 02:00 IST
+**Publication:** 2027-12-04 02:00 IST
 
 ### Caption
 
@@ -1493,7 +1493,7 @@ Training-serving skew can come from different transformations, time windows or d
 
 **Adaptation:** Related-topic scenario draft · pattern `git-flow`
 
-**Publication:** 2029-03-04 02:00 IST
+**Publication:** 2027-12-05 02:00 IST
 
 ### Caption
 
@@ -1538,7 +1538,7 @@ Frequent integration reduces divergence and shortens feedback loops. Branching s
 
 **Adaptation:** Related-topic scenario draft · pattern `git-flow`
 
-**Publication:** 2029-03-07 02:00 IST
+**Publication:** 2027-12-06 02:00 IST
 
 ### Caption
 
@@ -1583,7 +1583,7 @@ Frequent integration reduces divergence and shortens feedback loops. Branching s
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2029-03-10 02:00 IST
+**Publication:** 2027-12-07 02:00 IST
 
 ### Caption
 
@@ -1628,7 +1628,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2029-03-11 02:00 IST
+**Publication:** 2027-12-08 02:00 IST
 
 ### Caption
 
@@ -1673,7 +1673,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2029-03-14 02:00 IST
+**Publication:** 2027-12-09 02:00 IST
 
 ### Caption
 
@@ -1718,7 +1718,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2029-03-17 02:00 IST
+**Publication:** 2027-12-10 02:00 IST
 
 ### Caption
 
@@ -1763,7 +1763,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2029-03-18 02:00 IST
+**Publication:** 2027-12-11 02:00 IST
 
 ### Caption
 
@@ -1808,7 +1808,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2029-03-21 02:00 IST
+**Publication:** 2027-12-12 02:00 IST
 
 ### Caption
 
@@ -1853,7 +1853,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2029-03-24 02:00 IST
+**Publication:** 2027-12-13 02:00 IST
 
 ### Caption
 
@@ -1898,7 +1898,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2029-03-25 02:00 IST
+**Publication:** 2027-12-14 02:00 IST
 
 ### Caption
 
@@ -1943,7 +1943,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-security`
 
-**Publication:** 2029-03-28 02:00 IST
+**Publication:** 2027-12-15 02:00 IST
 
 ### Caption
 
@@ -1988,7 +1988,7 @@ A workflow runner executes submitted code. Log masking cannot stop a script from
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2029-03-31 02:00 IST
+**Publication:** 2027-12-16 02:00 IST
 
 ### Caption
 
@@ -2033,7 +2033,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2029-04-01 02:00 IST
+**Publication:** 2027-12-17 02:00 IST
 
 ### Caption
 
@@ -2078,7 +2078,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2029-04-04 02:00 IST
+**Publication:** 2027-12-18 02:00 IST
 
 ### Caption
 
@@ -2123,7 +2123,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-security`
 
-**Publication:** 2029-04-07 02:00 IST
+**Publication:** 2027-12-19 02:00 IST
 
 ### Caption
 
@@ -2168,7 +2168,7 @@ A workflow runner executes submitted code. Log masking cannot stop a script from
 
 **Adaptation:** Related-topic scenario draft · pattern `gitops`
 
-**Publication:** 2029-04-08 02:00 IST
+**Publication:** 2027-12-20 02:00 IST
 
 ### Caption
 
@@ -2213,7 +2213,7 @@ Reconciliation compares live resources with declared desired state. Emergency ch
 
 **Adaptation:** Related-topic scenario draft · pattern `gitops`
 
-**Publication:** 2029-04-11 02:00 IST
+**Publication:** 2027-12-21 02:00 IST
 
 ### Caption
 
@@ -2258,7 +2258,7 @@ Reconciliation compares live resources with declared desired state. Emergency ch
 
 **Adaptation:** Related-topic scenario draft · pattern `secrets`
 
-**Publication:** 2029-04-14 02:00 IST
+**Publication:** 2027-12-22 02:00 IST
 
 ### Caption
 
@@ -2303,7 +2303,7 @@ Rotation is an end-to-end process involving issuer, delivery, clients and revoca
 
 **Adaptation:** Related-topic scenario draft · pattern `secrets`
 
-**Publication:** 2029-04-15 02:00 IST
+**Publication:** 2027-12-23 02:00 IST
 
 ### Caption
 
@@ -2348,7 +2348,7 @@ Rotation is an end-to-end process involving issuer, delivery, clients and revoca
 
 **Adaptation:** Related-topic scenario draft · pattern `secrets`
 
-**Publication:** 2029-04-18 02:00 IST
+**Publication:** 2027-12-24 02:00 IST
 
 ### Caption
 
@@ -2393,7 +2393,7 @@ Rotation is an end-to-end process involving issuer, delivery, clients and revoca
 
 **Adaptation:** Related-topic scenario draft · pattern `secrets`
 
-**Publication:** 2029-04-21 02:00 IST
+**Publication:** 2027-12-25 02:00 IST
 
 ### Caption
 
@@ -2438,7 +2438,7 @@ Rotation is an end-to-end process involving issuer, delivery, clients and revoca
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2029-04-22 02:00 IST
+**Publication:** 2027-12-26 02:00 IST
 
 ### Caption
 
@@ -2483,7 +2483,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2029-04-25 02:00 IST
+**Publication:** 2027-12-27 02:00 IST
 
 ### Caption
 
@@ -2528,7 +2528,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2029-04-28 02:00 IST
+**Publication:** 2027-12-28 02:00 IST
 
 ### Caption
 
@@ -2573,7 +2573,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2029-04-29 02:00 IST
+**Publication:** 2027-12-29 02:00 IST
 
 ### Caption
 
@@ -2618,7 +2618,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2029-05-02 02:00 IST
+**Publication:** 2027-12-30 02:00 IST
 
 ### Caption
 
@@ -2663,7 +2663,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `workload-kind`
 
-**Publication:** 2029-05-05 02:00 IST
+**Publication:** 2027-12-31 02:00 IST
 
 ### Caption
 
@@ -2708,7 +2708,7 @@ A DaemonSet reconciles a pod on each eligible node. Deployments manage replicate
 
 **Adaptation:** Related-topic scenario draft · pattern `delivery-metrics`
 
-**Publication:** 2029-05-06 02:00 IST
+**Publication:** 2028-01-01 02:00 IST
 
 ### Caption
 
@@ -2753,7 +2753,7 @@ Delivery measures answer different questions: speed, throughput, failure impact 
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2029-05-09 02:00 IST
+**Publication:** 2028-01-02 02:00 IST
 
 ### Caption
 
@@ -2798,7 +2798,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `delivery-metrics`
 
-**Publication:** 2029-05-12 02:00 IST
+**Publication:** 2028-01-03 02:00 IST
 
 ### Caption
 
@@ -2843,7 +2843,7 @@ Delivery measures answer different questions: speed, throughput, failure impact 
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2029-05-13 02:00 IST
+**Publication:** 2028-01-04 02:00 IST
 
 ### Caption
 
@@ -2888,7 +2888,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `policy`
 
-**Publication:** 2029-05-16 02:00 IST
+**Publication:** 2028-01-05 02:00 IST
 
 ### Caption
 
@@ -2933,7 +2933,7 @@ Policy enforcement requires a decision that affects resource admission or promot
 
 **Adaptation:** Related-topic scenario draft · pattern `policy`
 
-**Publication:** 2029-05-19 02:00 IST
+**Publication:** 2028-01-06 02:00 IST
 
 ### Caption
 
@@ -2978,7 +2978,7 @@ Policy enforcement requires a decision that affects resource admission or promot
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2029-05-20 02:00 IST
+**Publication:** 2028-01-07 02:00 IST
 
 ### Caption
 
@@ -3023,7 +3023,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `git-flow`
 
-**Publication:** 2029-05-23 02:00 IST
+**Publication:** 2028-01-08 02:00 IST
 
 ### Caption
 
@@ -3068,7 +3068,7 @@ Frequent integration reduces divergence and shortens feedback loops. Branching s
 
 **Adaptation:** Related-topic scenario draft · pattern `git-flow`
 
-**Publication:** 2029-05-26 02:00 IST
+**Publication:** 2028-01-09 02:00 IST
 
 ### Caption
 
@@ -3113,7 +3113,7 @@ Frequent integration reduces divergence and shortens feedback loops. Branching s
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2029-05-27 02:00 IST
+**Publication:** 2028-01-10 02:00 IST
 
 ### Caption
 
@@ -3158,7 +3158,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `supply-chain`
 
-**Publication:** 2029-05-30 02:00 IST
+**Publication:** 2028-01-11 02:00 IST
 
 ### Caption
 
@@ -3203,7 +3203,7 @@ Component inventories and scans help identify potentially affected artifacts. Pr
 
 **Adaptation:** Related-topic scenario draft · pattern `supply-chain`
 
-**Publication:** 2029-06-02 02:00 IST
+**Publication:** 2028-01-12 02:00 IST
 
 ### Caption
 
@@ -3248,7 +3248,7 @@ Component inventories and scans help identify potentially affected artifacts. Pr
 
 **Adaptation:** Related-topic scenario draft · pattern `supply-chain`
 
-**Publication:** 2029-06-03 02:00 IST
+**Publication:** 2028-01-13 02:00 IST
 
 ### Caption
 
@@ -3293,7 +3293,7 @@ Component inventories and scans help identify potentially affected artifacts. Pr
 
 **Adaptation:** Related-topic scenario draft · pattern `supply-chain`
 
-**Publication:** 2029-06-06 02:00 IST
+**Publication:** 2028-01-14 02:00 IST
 
 ### Caption
 
@@ -3338,7 +3338,7 @@ Component inventories and scans help identify potentially affected artifacts. Pr
 
 **Adaptation:** Related-topic scenario draft · pattern `supply-chain`
 
-**Publication:** 2029-06-09 02:00 IST
+**Publication:** 2028-01-15 02:00 IST
 
 ### Caption
 
@@ -3383,7 +3383,7 @@ Component inventories and scans help identify potentially affected artifacts. Pr
 
 **Adaptation:** Related-topic scenario draft · pattern `supply-chain`
 
-**Publication:** 2029-06-10 02:00 IST
+**Publication:** 2028-01-16 02:00 IST
 
 ### Caption
 
@@ -3428,7 +3428,7 @@ Component inventories and scans help identify potentially affected artifacts. Pr
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2029-06-13 02:00 IST
+**Publication:** 2028-01-17 02:00 IST
 
 ### Caption
 
@@ -3473,7 +3473,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2029-06-16 02:00 IST
+**Publication:** 2028-01-18 02:00 IST
 
 ### Caption
 
@@ -3518,7 +3518,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `feature-flag`
 
-**Publication:** 2029-06-17 02:00 IST
+**Publication:** 2028-01-19 02:00 IST
 
 ### Caption
 
@@ -3563,7 +3563,7 @@ Feature flags separate some release decisions from deployment, but require owner
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2029-06-20 02:00 IST
+**Publication:** 2028-01-20 02:00 IST
 
 ### Caption
 
@@ -3608,7 +3608,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `feature-flag`
 
-**Publication:** 2029-06-23 02:00 IST
+**Publication:** 2028-01-21 02:00 IST
 
 ### Caption
 
@@ -3653,7 +3653,7 @@ Feature flags separate some release decisions from deployment, but require owner
 
 **Adaptation:** Related-topic scenario draft · pattern `feature-flag`
 
-**Publication:** 2029-06-24 02:00 IST
+**Publication:** 2028-01-22 02:00 IST
 
 ### Caption
 
@@ -3698,7 +3698,7 @@ Feature flags separate some release decisions from deployment, but require owner
 
 **Adaptation:** Related-topic scenario draft · pattern `feature-flag`
 
-**Publication:** 2029-06-27 02:00 IST
+**Publication:** 2028-01-23 02:00 IST
 
 ### Caption
 
@@ -3743,7 +3743,7 @@ Feature flags separate some release decisions from deployment, but require owner
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-security`
 
-**Publication:** 2029-06-30 02:00 IST
+**Publication:** 2028-01-24 02:00 IST
 
 ### Caption
 
@@ -3788,7 +3788,7 @@ A workflow runner executes submitted code. Log masking cannot stop a script from
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2029-07-01 02:00 IST
+**Publication:** 2028-01-25 02:00 IST
 
 ### Caption
 
@@ -3833,7 +3833,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2029-07-04 02:00 IST
+**Publication:** 2028-01-26 02:00 IST
 
 ### Caption
 
@@ -3878,7 +3878,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2029-07-07 02:00 IST
+**Publication:** 2028-01-27 02:00 IST
 
 ### Caption
 
@@ -3923,7 +3923,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2029-07-08 02:00 IST
+**Publication:** 2028-01-28 02:00 IST
 
 ### Caption
 
@@ -3968,7 +3968,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2029-07-11 02:00 IST
+**Publication:** 2028-01-29 02:00 IST
 
 ### Caption
 
@@ -4013,7 +4013,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2029-07-14 02:00 IST
+**Publication:** 2028-01-30 02:00 IST
 
 ### Caption
 
@@ -4058,7 +4058,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2029-07-15 02:00 IST
+**Publication:** 2028-01-31 02:00 IST
 
 ### Caption
 
@@ -4103,7 +4103,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `image-registry`
 
-**Publication:** 2029-07-18 02:00 IST
+**Publication:** 2028-02-01 02:00 IST
 
 ### Caption
 
@@ -4148,7 +4148,7 @@ A content digest identifies particular bytes; tags are references that may be mu
 
 **Adaptation:** Related-topic scenario draft · pattern `git-flow`
 
-**Publication:** 2029-07-21 02:00 IST
+**Publication:** 2028-02-02 02:00 IST
 
 ### Caption
 
@@ -4193,7 +4193,7 @@ Frequent integration reduces divergence and shortens feedback loops. Branching s
 
 **Adaptation:** Related-topic scenario draft · pattern `gitops`
 
-**Publication:** 2029-07-22 02:00 IST
+**Publication:** 2028-02-03 02:00 IST
 
 ### Caption
 
@@ -4238,7 +4238,7 @@ Reconciliation compares live resources with declared desired state. Emergency ch
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-plan`
 
-**Publication:** 2029-07-25 02:00 IST
+**Publication:** 2028-02-04 02:00 IST
 
 ### Caption
 
@@ -4283,7 +4283,7 @@ A plan describes proposed changes under current configuration and state; reviewe
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-security`
 
-**Publication:** 2029-07-28 02:00 IST
+**Publication:** 2028-02-05 02:00 IST
 
 ### Caption
 
@@ -4328,7 +4328,7 @@ A workflow runner executes submitted code. Log masking cannot stop a script from
 
 **Adaptation:** Related-topic scenario draft · pattern `git-flow`
 
-**Publication:** 2029-07-29 02:00 IST
+**Publication:** 2028-02-06 02:00 IST
 
 ### Caption
 
@@ -4373,7 +4373,7 @@ Frequent integration reduces divergence and shortens feedback loops. Branching s
 
 **Adaptation:** Related-topic scenario draft · pattern `git-flow`
 
-**Publication:** 2029-08-01 02:00 IST
+**Publication:** 2028-02-07 02:00 IST
 
 ### Caption
 
@@ -4418,7 +4418,7 @@ Frequent integration reduces divergence and shortens feedback loops. Branching s
 
 **Adaptation:** Related-topic scenario draft · pattern `gitops`
 
-**Publication:** 2029-08-04 02:00 IST
+**Publication:** 2028-02-08 02:00 IST
 
 ### Caption
 
@@ -4463,7 +4463,7 @@ Reconciliation compares live resources with declared desired state. Emergency ch
 
 **Adaptation:** Related-topic scenario draft · pattern `gitops`
 
-**Publication:** 2029-08-05 02:00 IST
+**Publication:** 2028-02-09 02:00 IST
 
 ### Caption
 

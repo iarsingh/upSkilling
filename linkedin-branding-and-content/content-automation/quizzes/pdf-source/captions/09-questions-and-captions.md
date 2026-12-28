@@ -8,7 +8,7 @@ Related-topic adaptations. Shared scenario patterns and scheduled dates are iden
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2032-02-28 02:00 IST
+**Publication:** 2029-03-16 02:00 IST
 
 ### Caption
 
@@ -53,7 +53,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `sharding`
 
-**Publication:** 2032-02-29 02:00 IST
+**Publication:** 2029-03-17 02:00 IST
 
 ### Caption
 
@@ -98,7 +98,7 @@ Horizontal capacity helps only when work can be distributed. Hot keys and indivi
 
 **Adaptation:** Related-topic scenario draft · pattern `sharding`
 
-**Publication:** 2032-03-03 02:00 IST
+**Publication:** 2029-03-18 02:00 IST
 
 ### Caption
 
@@ -143,7 +143,7 @@ Horizontal capacity helps only when work can be distributed. Hot keys and indivi
 
 **Adaptation:** Related-topic scenario draft · pattern `sharding`
 
-**Publication:** 2032-03-06 02:00 IST
+**Publication:** 2029-03-19 02:00 IST
 
 ### Caption
 
@@ -188,7 +188,7 @@ Horizontal capacity helps only when work can be distributed. Hot keys and indivi
 
 **Adaptation:** Related-topic scenario draft · pattern `dr`
 
-**Publication:** 2032-03-07 02:00 IST
+**Publication:** 2029-03-20 02:00 IST
 
 ### Caption
 
@@ -233,7 +233,7 @@ Replication can copy unwanted changes and does not replace all backup needs. Rec
 
 **Adaptation:** Related-topic scenario draft · pattern `dr`
 
-**Publication:** 2032-03-10 02:00 IST
+**Publication:** 2029-03-21 02:00 IST
 
 ### Caption
 
@@ -278,7 +278,7 @@ Replication can copy unwanted changes and does not replace all backup needs. Rec
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2032-03-13 02:00 IST
+**Publication:** 2029-03-22 02:00 IST
 
 ### Caption
 
@@ -323,7 +323,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-edge`
 
-**Publication:** 2032-03-14 02:00 IST
+**Publication:** 2029-03-23 02:00 IST
 
 ### Caption
 
@@ -368,7 +368,7 @@ Load balancing distributes traffic; filtering, caching, throttling and authoriza
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2032-03-17 02:00 IST
+**Publication:** 2029-03-24 02:00 IST
 
 ### Caption
 
@@ -413,7 +413,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `cap`
 
-**Publication:** 2032-03-20 02:00 IST
+**Publication:** 2029-03-25 02:00 IST
 
 ### Caption
 
@@ -458,7 +458,7 @@ CAP’s consistency and availability terms have specific meanings during partiti
 
 **Adaptation:** Related-topic scenario draft · pattern `cap`
 
-**Publication:** 2032-03-21 02:00 IST
+**Publication:** 2029-03-26 02:00 IST
 
 ### Caption
 
@@ -503,7 +503,7 @@ CAP’s consistency and availability terms have specific meanings during partiti
 
 **Adaptation:** Related-topic scenario draft · pattern `cap`
 
-**Publication:** 2032-03-24 02:00 IST
+**Publication:** 2029-03-27 02:00 IST
 
 ### Caption
 
@@ -548,7 +548,7 @@ CAP’s consistency and availability terms have specific meanings during partiti
 
 **Adaptation:** Related-topic scenario draft · pattern `pubsub`
 
-**Publication:** 2032-03-27 02:00 IST
+**Publication:** 2029-03-28 02:00 IST
 
 ### Caption
 
@@ -593,7 +593,7 @@ Many delivery configurations allow duplicates. Broker delivery guarantees do not
 
 **Adaptation:** Related-topic scenario draft · pattern `pubsub`
 
-**Publication:** 2032-03-28 02:00 IST
+**Publication:** 2029-03-29 02:00 IST
 
 ### Caption
 
@@ -638,7 +638,7 @@ Many delivery configurations allow duplicates. Broker delivery guarantees do not
 
 **Adaptation:** Related-topic scenario draft · pattern `pubsub`
 
-**Publication:** 2032-03-31 02:00 IST
+**Publication:** 2029-03-30 02:00 IST
 
 ### Caption
 
@@ -683,7 +683,7 @@ Many delivery configurations allow duplicates. Broker delivery guarantees do not
 
 **Adaptation:** Related-topic scenario draft · pattern `pubsub`
 
-**Publication:** 2032-04-03 02:00 IST
+**Publication:** 2029-03-31 02:00 IST
 
 ### Caption
 
@@ -728,7 +728,7 @@ Many delivery configurations allow duplicates. Broker delivery guarantees do not
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2032-04-04 02:00 IST
+**Publication:** 2029-04-01 02:00 IST
 
 ### Caption
 
@@ -773,7 +773,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2032-04-07 02:00 IST
+**Publication:** 2029-04-02 02:00 IST
 
 ### Caption
 
@@ -818,7 +818,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-edge`
 
-**Publication:** 2032-04-10 02:00 IST
+**Publication:** 2029-04-03 02:00 IST
 
 ### Caption
 
@@ -863,7 +863,7 @@ Load balancing distributes traffic; filtering, caching, throttling and authoriza
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-network`
 
-**Publication:** 2032-04-11 02:00 IST
+**Publication:** 2029-04-04 02:00 IST
 
 ### Caption
 
@@ -908,7 +908,7 @@ Traffic needs a consistent chain from Service selection to ready endpoints and l
 
 **Adaptation:** Related-topic scenario draft · pattern `circuit-retry`
 
-**Publication:** 2032-04-14 02:00 IST
+**Publication:** 2029-04-05 02:00 IST
 
 ### Caption
 
@@ -953,7 +953,7 @@ Retries consume capacity and can multiply across layers. Timeouts bound waiting;
 
 **Adaptation:** Related-topic scenario draft · pattern `circuit-retry`
 
-**Publication:** 2032-04-17 02:00 IST
+**Publication:** 2029-04-06 02:00 IST
 
 ### Caption
 
@@ -998,7 +998,7 @@ Retries consume capacity and can multiply across layers. Timeouts bound waiting;
 
 **Adaptation:** Related-topic scenario draft · pattern `rate-limit`
 
-**Publication:** 2032-04-18 02:00 IST
+**Publication:** 2029-04-07 02:00 IST
 
 ### Caption
 
@@ -1043,7 +1043,7 @@ Per-tenant limits isolate demand, while a global limit protects shared capacity.
 
 **Adaptation:** Related-topic scenario draft · pattern `cache`
 
-**Publication:** 2032-04-21 02:00 IST
+**Publication:** 2029-04-08 02:00 IST
 
 ### Caption
 
@@ -1088,7 +1088,7 @@ Expiration jitter reduces synchronized misses, while request coalescing limits d
 
 **Adaptation:** Related-topic scenario draft · pattern `cache`
 
-**Publication:** 2032-04-24 02:00 IST
+**Publication:** 2029-04-09 02:00 IST
 
 ### Caption
 
@@ -1133,7 +1133,7 @@ Expiration jitter reduces synchronized misses, while request coalescing limits d
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-edge`
 
-**Publication:** 2032-04-25 02:00 IST
+**Publication:** 2029-04-10 02:00 IST
 
 ### Caption
 
@@ -1178,7 +1178,7 @@ Load balancing distributes traffic; filtering, caching, throttling and authoriza
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-edge`
 
-**Publication:** 2032-04-28 02:00 IST
+**Publication:** 2029-04-11 02:00 IST
 
 ### Caption
 
@@ -1223,7 +1223,7 @@ Load balancing distributes traffic; filtering, caching, throttling and authoriza
 
 **Adaptation:** Related-topic scenario draft · pattern `dr`
 
-**Publication:** 2032-05-01 02:00 IST
+**Publication:** 2029-04-12 02:00 IST
 
 ### Caption
 
@@ -1268,7 +1268,7 @@ Replication can copy unwanted changes and does not replace all backup needs. Rec
 
 **Adaptation:** Related-topic scenario draft · pattern `dr`
 
-**Publication:** 2032-05-02 02:00 IST
+**Publication:** 2029-04-13 02:00 IST
 
 ### Caption
 
@@ -1313,7 +1313,7 @@ Replication can copy unwanted changes and does not replace all backup needs. Rec
 
 **Adaptation:** Related-topic scenario draft · pattern `dr`
 
-**Publication:** 2032-05-05 02:00 IST
+**Publication:** 2029-04-14 02:00 IST
 
 ### Caption
 
@@ -1358,7 +1358,7 @@ Replication can copy unwanted changes and does not replace all backup needs. Rec
 
 **Adaptation:** Related-topic scenario draft · pattern `dr`
 
-**Publication:** 2032-05-08 02:00 IST
+**Publication:** 2029-04-15 02:00 IST
 
 ### Caption
 
@@ -1403,7 +1403,7 @@ Replication can copy unwanted changes and does not replace all backup needs. Rec
 
 **Adaptation:** Related-topic scenario draft · pattern `sharding`
 
-**Publication:** 2032-05-09 02:00 IST
+**Publication:** 2029-04-16 02:00 IST
 
 ### Caption
 
@@ -1448,7 +1448,7 @@ Horizontal capacity helps only when work can be distributed. Hot keys and indivi
 
 **Adaptation:** Related-topic scenario draft · pattern `sharding`
 
-**Publication:** 2032-05-12 02:00 IST
+**Publication:** 2029-04-17 02:00 IST
 
 ### Caption
 
@@ -1493,7 +1493,7 @@ Horizontal capacity helps only when work can be distributed. Hot keys and indivi
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-data`
 
-**Publication:** 2032-05-15 02:00 IST
+**Publication:** 2029-04-18 02:00 IST
 
 ### Caption
 
@@ -1538,7 +1538,7 @@ Transactional databases, caches and object stores have different interfaces and 
 
 **Adaptation:** Related-topic scenario draft · pattern `etcd`
 
-**Publication:** 2032-05-16 02:00 IST
+**Publication:** 2029-04-19 02:00 IST
 
 ### Caption
 
@@ -1583,7 +1583,7 @@ Majority-based consensus avoids conflicting committed histories by requiring a q
 
 **Adaptation:** Related-topic scenario draft · pattern `etcd`
 
-**Publication:** 2032-05-19 02:00 IST
+**Publication:** 2029-04-20 02:00 IST
 
 ### Caption
 
@@ -1628,7 +1628,7 @@ Majority-based consensus avoids conflicting committed histories by requiring a q
 
 **Adaptation:** Related-topic scenario draft · pattern `etcd`
 
-**Publication:** 2032-05-22 02:00 IST
+**Publication:** 2029-04-21 02:00 IST
 
 ### Caption
 
@@ -1673,7 +1673,7 @@ Majority-based consensus avoids conflicting committed histories by requiring a q
 
 **Adaptation:** Related-topic scenario draft · pattern `idempotency`
 
-**Publication:** 2032-05-23 02:00 IST
+**Publication:** 2029-04-22 02:00 IST
 
 ### Caption
 
@@ -1718,7 +1718,7 @@ Idempotency needs a well-defined operation boundary and durable coordination. A 
 
 **Adaptation:** Related-topic scenario draft · pattern `idempotency`
 
-**Publication:** 2032-05-26 02:00 IST
+**Publication:** 2029-04-23 02:00 IST
 
 ### Caption
 
@@ -1763,7 +1763,7 @@ Idempotency needs a well-defined operation boundary and durable coordination. A 
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2032-05-29 02:00 IST
+**Publication:** 2029-04-24 02:00 IST
 
 ### Caption
 
@@ -1808,7 +1808,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2032-05-30 02:00 IST
+**Publication:** 2029-04-25 02:00 IST
 
 ### Caption
 
@@ -1853,7 +1853,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2032-06-02 02:00 IST
+**Publication:** 2029-04-26 02:00 IST
 
 ### Caption
 
@@ -1898,7 +1898,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-network`
 
-**Publication:** 2032-06-05 02:00 IST
+**Publication:** 2029-04-27 02:00 IST
 
 ### Caption
 
@@ -1943,7 +1943,7 @@ Traffic needs a consistent chain from Service selection to ready endpoints and l
 
 **Adaptation:** Related-topic scenario draft · pattern `platform`
 
-**Publication:** 2032-06-06 02:00 IST
+**Publication:** 2029-04-28 02:00 IST
 
 ### Caption
 
@@ -1988,7 +1988,7 @@ A platform is a product for its users. Golden paths should encode useful default
 
 **Adaptation:** Related-topic scenario draft · pattern `platform`
 
-**Publication:** 2032-06-09 02:00 IST
+**Publication:** 2029-04-29 02:00 IST
 
 ### Caption
 
@@ -2033,7 +2033,7 @@ A platform is a product for its users. Golden paths should encode useful default
 
 **Adaptation:** Related-topic scenario draft · pattern `platform`
 
-**Publication:** 2032-06-12 02:00 IST
+**Publication:** 2029-04-30 02:00 IST
 
 ### Caption
 
@@ -2078,7 +2078,7 @@ A platform is a product for its users. Golden paths should encode useful default
 
 **Adaptation:** Related-topic scenario draft · pattern `tenant-isolation`
 
-**Publication:** 2032-06-13 02:00 IST
+**Publication:** 2029-05-01 02:00 IST
 
 ### Caption
 
@@ -2123,7 +2123,7 @@ Tenant isolation requires consistent authorization and data scoping. It must cov
 
 **Adaptation:** Related-topic scenario draft · pattern `tenant-isolation`
 
-**Publication:** 2032-06-16 02:00 IST
+**Publication:** 2029-05-02 02:00 IST
 
 ### Caption
 
@@ -2168,7 +2168,7 @@ Tenant isolation requires consistent authorization and data scoping. It must cov
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2032-06-19 02:00 IST
+**Publication:** 2029-05-03 02:00 IST
 
 ### Caption
 
@@ -2213,7 +2213,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2032-06-20 02:00 IST
+**Publication:** 2029-05-04 02:00 IST
 
 ### Caption
 
@@ -2258,7 +2258,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2032-06-23 02:00 IST
+**Publication:** 2029-05-05 02:00 IST
 
 ### Caption
 
@@ -2303,7 +2303,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `pubsub`
 
-**Publication:** 2032-06-26 02:00 IST
+**Publication:** 2029-05-06 02:00 IST
 
 ### Caption
 
@@ -2348,7 +2348,7 @@ Many delivery configurations allow duplicates. Broker delivery guarantees do not
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-service-choice`
 
-**Publication:** 2032-06-27 02:00 IST
+**Publication:** 2029-05-07 02:00 IST
 
 ### Caption
 
@@ -2393,7 +2393,7 @@ A container format does not determine the required hosting platform. Managed ser
 
 **Adaptation:** Related-topic scenario draft · pattern `pubsub`
 
-**Publication:** 2032-06-30 02:00 IST
+**Publication:** 2029-05-08 02:00 IST
 
 ### Caption
 
@@ -2438,7 +2438,7 @@ Many delivery configurations allow duplicates. Broker delivery guarantees do not
 
 **Adaptation:** Related-topic scenario draft · pattern `hpa`
 
-**Publication:** 2032-07-03 02:00 IST
+**Publication:** 2029-05-09 02:00 IST
 
 ### Caption
 
@@ -2483,7 +2483,7 @@ HPA changes replica counts, VPA concerns resource sizing, and node autoscaling a
 
 **Adaptation:** Related-topic scenario draft · pattern `hpa`
 
-**Publication:** 2032-07-04 02:00 IST
+**Publication:** 2029-05-10 02:00 IST
 
 ### Caption
 
@@ -2528,7 +2528,7 @@ HPA changes replica counts, VPA concerns resource sizing, and node autoscaling a
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-service-choice`
 
-**Publication:** 2032-07-07 02:00 IST
+**Publication:** 2029-05-11 02:00 IST
 
 ### Caption
 
@@ -2573,7 +2573,7 @@ A container format does not determine the required hosting platform. Managed ser
 
 **Adaptation:** Related-topic scenario draft · pattern `rate-limit`
 
-**Publication:** 2032-07-10 02:00 IST
+**Publication:** 2029-05-12 02:00 IST
 
 ### Caption
 
@@ -2618,7 +2618,7 @@ Per-tenant limits isolate demand, while a global limit protects shared capacity.
 
 **Adaptation:** Related-topic scenario draft · pattern `chaos`
 
-**Publication:** 2032-07-11 02:00 IST
+**Publication:** 2029-05-13 02:00 IST
 
 ### Caption
 
@@ -2663,7 +2663,7 @@ Resilience experiments should produce evidence about a defined failure response.
 
 **Adaptation:** Related-topic scenario draft · pattern `chaos`
 
-**Publication:** 2032-07-14 02:00 IST
+**Publication:** 2029-05-14 02:00 IST
 
 ### Caption
 
@@ -2708,7 +2708,7 @@ Resilience experiments should produce evidence about a defined failure response.
 
 **Adaptation:** Related-topic scenario draft · pattern `circuit-retry`
 
-**Publication:** 2032-07-17 02:00 IST
+**Publication:** 2029-05-15 02:00 IST
 
 ### Caption
 
@@ -2753,7 +2753,7 @@ Retries consume capacity and can multiply across layers. Timeouts bound waiting;
 
 **Adaptation:** Related-topic scenario draft · pattern `circuit-retry`
 
-**Publication:** 2032-07-18 02:00 IST
+**Publication:** 2029-05-16 02:00 IST
 
 ### Caption
 
@@ -2798,7 +2798,7 @@ Retries consume capacity and can multiply across layers. Timeouts bound waiting;
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2032-07-21 02:00 IST
+**Publication:** 2029-05-17 02:00 IST
 
 ### Caption
 
@@ -2843,7 +2843,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2032-07-24 02:00 IST
+**Publication:** 2029-05-18 02:00 IST
 
 ### Caption
 
@@ -2888,7 +2888,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `circuit-retry`
 
-**Publication:** 2032-07-25 02:00 IST
+**Publication:** 2029-05-19 02:00 IST
 
 ### Caption
 
@@ -2933,7 +2933,7 @@ Retries consume capacity and can multiply across layers. Timeouts bound waiting;
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2032-07-28 02:00 IST
+**Publication:** 2029-05-20 02:00 IST
 
 ### Caption
 
@@ -2978,7 +2978,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `circuit-retry`
 
-**Publication:** 2032-07-31 02:00 IST
+**Publication:** 2029-05-21 02:00 IST
 
 ### Caption
 
@@ -3023,7 +3023,7 @@ Retries consume capacity and can multiply across layers. Timeouts bound waiting;
 
 **Adaptation:** Related-topic scenario draft · pattern `circuit-retry`
 
-**Publication:** 2032-08-01 02:00 IST
+**Publication:** 2029-05-22 02:00 IST
 
 ### Caption
 
@@ -3068,7 +3068,7 @@ Retries consume capacity and can multiply across layers. Timeouts bound waiting;
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2032-08-04 02:00 IST
+**Publication:** 2029-05-23 02:00 IST
 
 ### Caption
 
@@ -3113,7 +3113,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2032-08-07 02:00 IST
+**Publication:** 2029-05-24 02:00 IST
 
 ### Caption
 
@@ -3158,7 +3158,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2032-08-08 02:00 IST
+**Publication:** 2029-05-25 02:00 IST
 
 ### Caption
 
@@ -3203,7 +3203,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2032-08-11 02:00 IST
+**Publication:** 2029-05-26 02:00 IST
 
 ### Caption
 
@@ -3248,7 +3248,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `stakeholder`
 
-**Publication:** 2032-08-14 02:00 IST
+**Publication:** 2029-05-27 02:00 IST
 
 ### Caption
 
@@ -3293,7 +3293,7 @@ Stakeholder work requires translating constraints into choices. Separate non-neg
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2032-08-15 02:00 IST
+**Publication:** 2029-05-28 02:00 IST
 
 ### Caption
 
@@ -3338,7 +3338,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `sharding`
 
-**Publication:** 2032-08-18 02:00 IST
+**Publication:** 2029-05-29 02:00 IST
 
 ### Caption
 
@@ -3383,7 +3383,7 @@ Horizontal capacity helps only when work can be distributed. Hot keys and indivi
 
 **Adaptation:** Related-topic scenario draft · pattern `bigquery`
 
-**Publication:** 2032-08-21 02:00 IST
+**Publication:** 2029-05-30 02:00 IST
 
 ### Caption
 
@@ -3428,7 +3428,7 @@ Managed compute and orchestration do not remove responsibility for data semantic
 
 **Adaptation:** Related-topic scenario draft · pattern `bigquery`
 
-**Publication:** 2032-08-22 02:00 IST
+**Publication:** 2029-05-31 02:00 IST
 
 ### Caption
 
@@ -3473,7 +3473,7 @@ Managed compute and orchestration do not remove responsibility for data semantic
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2032-08-25 02:00 IST
+**Publication:** 2029-06-01 02:00 IST
 
 ### Caption
 
@@ -3518,7 +3518,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `feature-parity`
 
-**Publication:** 2032-08-28 02:00 IST
+**Publication:** 2029-06-02 02:00 IST
 
 ### Caption
 
@@ -3563,7 +3563,7 @@ Training-serving skew can come from different transformations, time windows or d
 
 **Adaptation:** Related-topic scenario draft · pattern `inference`
 
-**Publication:** 2032-08-29 02:00 IST
+**Publication:** 2029-06-03 02:00 IST
 
 ### Caption
 
@@ -3608,7 +3608,7 @@ End-to-end latency includes more than model execution. Batching, concurrency and
 
 **Adaptation:** Related-topic scenario draft · pattern `inference`
 
-**Publication:** 2032-09-01 02:00 IST
+**Publication:** 2029-06-04 02:00 IST
 
 ### Caption
 
@@ -3653,7 +3653,7 @@ End-to-end latency includes more than model execution. Batching, concurrency and
 
 **Adaptation:** Related-topic scenario draft · pattern `training`
 
-**Publication:** 2032-09-04 02:00 IST
+**Publication:** 2029-06-05 02:00 IST
 
 ### Caption
 
@@ -3698,7 +3698,7 @@ Changing splits confounds comparisons, and repeated test-set tuning leaks evalua
 
 **Adaptation:** Related-topic scenario draft · pattern `inference`
 
-**Publication:** 2032-09-05 02:00 IST
+**Publication:** 2029-06-06 02:00 IST
 
 ### Caption
 
@@ -3743,7 +3743,7 @@ End-to-end latency includes more than model execution. Batching, concurrency and
 
 **Adaptation:** Related-topic scenario draft · pattern `affinity`
 
-**Publication:** 2032-09-08 02:00 IST
+**Publication:** 2029-06-07 02:00 IST
 
 ### Caption
 
@@ -3788,7 +3788,7 @@ Taints repel pods unless tolerated. A toleration is permission, not a placement 
 
 **Adaptation:** Related-topic scenario draft · pattern `inference`
 
-**Publication:** 2032-09-11 02:00 IST
+**Publication:** 2029-06-08 02:00 IST
 
 ### Caption
 
@@ -3833,7 +3833,7 @@ End-to-end latency includes more than model execution. Batching, concurrency and
 
 **Adaptation:** Related-topic scenario draft · pattern `vpc`
 
-**Publication:** 2032-09-12 02:00 IST
+**Publication:** 2029-06-09 02:00 IST
 
 ### Caption
 
@@ -3878,7 +3878,7 @@ Private addressing, NAT, routing, DNS, firewalls and identity address different 
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2032-09-15 02:00 IST
+**Publication:** 2029-06-10 02:00 IST
 
 ### Caption
 
@@ -3923,7 +3923,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `workflow`
 
-**Publication:** 2032-09-18 02:00 IST
+**Publication:** 2029-06-11 02:00 IST
 
 ### Caption
 
@@ -3968,7 +3968,7 @@ Orchestration coordinates dependencies and retries, but safe side effects still 
 
 **Adaptation:** Related-topic scenario draft · pattern `tracing`
 
-**Publication:** 2032-09-19 02:00 IST
+**Publication:** 2029-06-12 02:00 IST
 
 ### Caption
 
@@ -4013,7 +4013,7 @@ Distributed traces link spans through context propagation. Instrumentation needs
 
 **Adaptation:** Related-topic scenario draft · pattern `logging`
 
-**Publication:** 2032-09-22 02:00 IST
+**Publication:** 2029-06-13 02:00 IST
 
 ### Caption
 
@@ -4058,7 +4058,7 @@ Useful logging records actor, operation, time, outcome and correlation where app
 
 **Adaptation:** Related-topic scenario draft · pattern `chaos`
 
-**Publication:** 2032-09-25 02:00 IST
+**Publication:** 2029-06-14 02:00 IST
 
 ### Caption
 
@@ -4103,7 +4103,7 @@ Resilience experiments should produce evidence about a defined failure response.
 
 **Adaptation:** Related-topic scenario draft · pattern `sharding`
 
-**Publication:** 2032-09-26 02:00 IST
+**Publication:** 2029-06-15 02:00 IST
 
 ### Caption
 
@@ -4148,7 +4148,7 @@ Horizontal capacity helps only when work can be distributed. Hot keys and indivi
 
 **Adaptation:** Related-topic scenario draft · pattern `rate-limit`
 
-**Publication:** 2032-09-29 02:00 IST
+**Publication:** 2029-06-16 02:00 IST
 
 ### Caption
 
@@ -4193,7 +4193,7 @@ Per-tenant limits isolate demand, while a global limit protects shared capacity.
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2032-10-02 02:00 IST
+**Publication:** 2029-06-17 02:00 IST
 
 ### Caption
 
@@ -4238,7 +4238,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2032-10-03 02:00 IST
+**Publication:** 2029-06-18 02:00 IST
 
 ### Caption
 
@@ -4283,7 +4283,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2032-10-06 02:00 IST
+**Publication:** 2029-06-19 02:00 IST
 
 ### Caption
 
@@ -4328,7 +4328,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2032-10-09 02:00 IST
+**Publication:** 2029-06-20 02:00 IST
 
 ### Caption
 
@@ -4373,7 +4373,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `multi-cluster`
 
-**Publication:** 2032-10-10 02:00 IST
+**Publication:** 2029-06-21 02:00 IST
 
 ### Caption
 
@@ -4418,7 +4418,7 @@ Availability depends on the complete dependency graph, not just workload replica
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2032-10-13 02:00 IST
+**Publication:** 2029-06-22 02:00 IST
 
 ### Caption
 
@@ -4463,7 +4463,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `multi-cluster`
 
-**Publication:** 2032-10-16 02:00 IST
+**Publication:** 2029-06-23 02:00 IST
 
 ### Caption
 

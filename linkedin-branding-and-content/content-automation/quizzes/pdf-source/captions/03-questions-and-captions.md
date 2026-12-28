@@ -8,7 +8,7 @@ Related-topic adaptations. Shared scenario patterns and scheduled dates are iden
 
 **Adaptation:** Related-topic scenario draft · pattern `container-basics`
 
-**Publication:** 2028-07-30 02:00 IST
+**Publication:** 2027-09-03 02:00 IST
 
 ### Caption
 
@@ -53,7 +53,7 @@ Operating-system containers share a kernel boundary, whereas virtual machines ge
 
 **Adaptation:** Related-topic scenario draft · pattern `container-basics`
 
-**Publication:** 2028-08-02 02:00 IST
+**Publication:** 2027-09-04 02:00 IST
 
 ### Caption
 
@@ -98,7 +98,7 @@ Operating-system containers share a kernel boundary, whereas virtual machines ge
 
 **Adaptation:** Related-topic scenario draft · pattern `container-basics`
 
-**Publication:** 2028-08-05 02:00 IST
+**Publication:** 2027-09-05 02:00 IST
 
 ### Caption
 
@@ -143,7 +143,7 @@ Operating-system containers share a kernel boundary, whereas virtual machines ge
 
 **Adaptation:** Related-topic scenario draft · pattern `container-basics`
 
-**Publication:** 2028-08-06 02:00 IST
+**Publication:** 2027-09-06 02:00 IST
 
 ### Caption
 
@@ -188,7 +188,7 @@ Operating-system containers share a kernel boundary, whereas virtual machines ge
 
 **Adaptation:** Related-topic scenario draft · pattern `container-basics`
 
-**Publication:** 2028-08-09 02:00 IST
+**Publication:** 2027-09-07 02:00 IST
 
 ### Caption
 
@@ -233,7 +233,7 @@ Operating-system containers share a kernel boundary, whereas virtual machines ge
 
 **Adaptation:** Related-topic scenario draft · pattern `container-basics`
 
-**Publication:** 2028-08-12 02:00 IST
+**Publication:** 2027-09-08 02:00 IST
 
 ### Caption
 
@@ -278,7 +278,7 @@ Operating-system containers share a kernel boundary, whereas virtual machines ge
 
 **Adaptation:** Related-topic scenario draft · pattern `image-build`
 
-**Publication:** 2028-08-13 02:00 IST
+**Publication:** 2027-09-09 02:00 IST
 
 ### Caption
 
@@ -323,7 +323,7 @@ Multi-stage builds separate build tooling from the runtime artifact. Layer histo
 
 **Adaptation:** Related-topic scenario draft · pattern `image-build`
 
-**Publication:** 2028-08-16 02:00 IST
+**Publication:** 2027-09-10 02:00 IST
 
 ### Caption
 
@@ -368,7 +368,7 @@ Multi-stage builds separate build tooling from the runtime artifact. Layer histo
 
 **Adaptation:** Related-topic scenario draft · pattern `compose`
 
-**Publication:** 2028-08-19 02:00 IST
+**Publication:** 2027-09-11 02:00 IST
 
 ### Caption
 
@@ -413,7 +413,7 @@ Multi-container configuration can coordinate services, but startup order and dep
 
 **Adaptation:** Related-topic scenario draft · pattern `container-basics`
 
-**Publication:** 2028-08-20 02:00 IST
+**Publication:** 2027-09-12 02:00 IST
 
 ### Caption
 
@@ -458,7 +458,7 @@ Operating-system containers share a kernel boundary, whereas virtual machines ge
 
 **Adaptation:** Related-topic scenario draft · pattern `image-registry`
 
-**Publication:** 2028-08-23 02:00 IST
+**Publication:** 2027-09-13 02:00 IST
 
 ### Caption
 
@@ -503,7 +503,7 @@ A content digest identifies particular bytes; tags are references that may be mu
 
 **Adaptation:** Related-topic scenario draft · pattern `image-registry`
 
-**Publication:** 2028-08-26 02:00 IST
+**Publication:** 2027-09-14 02:00 IST
 
 ### Caption
 
@@ -548,7 +548,7 @@ A content digest identifies particular bytes; tags are references that may be mu
 
 **Adaptation:** Related-topic scenario draft · pattern `image-registry`
 
-**Publication:** 2028-08-27 02:00 IST
+**Publication:** 2027-09-15 02:00 IST
 
 ### Caption
 
@@ -593,7 +593,7 @@ A content digest identifies particular bytes; tags are references that may be mu
 
 **Adaptation:** Related-topic scenario draft · pattern `container-basics`
 
-**Publication:** 2028-08-30 02:00 IST
+**Publication:** 2027-09-16 02:00 IST
 
 ### Caption
 
@@ -638,7 +638,7 @@ Operating-system containers share a kernel boundary, whereas virtual machines ge
 
 **Adaptation:** Related-topic scenario draft · pattern `routing`
 
-**Publication:** 2028-09-02 02:00 IST
+**Publication:** 2027-09-17 02:00 IST
 
 ### Caption
 
@@ -683,7 +683,7 @@ Name resolution, routing, transport reachability and application responses are s
 
 **Adaptation:** Related-topic scenario draft · pattern `container-logging`
 
-**Publication:** 2028-09-03 02:00 IST
+**Publication:** 2027-09-18 02:00 IST
 
 ### Caption
 
@@ -728,7 +728,7 @@ Network namespaces can have distinct interfaces, loopback and routes. Bridge, ho
 
 **Adaptation:** Related-topic scenario draft · pattern `container-logging`
 
-**Publication:** 2028-09-06 02:00 IST
+**Publication:** 2027-09-19 02:00 IST
 
 ### Caption
 
@@ -773,7 +773,7 @@ Network namespaces can have distinct interfaces, loopback and routes. Bridge, ho
 
 **Adaptation:** Related-topic scenario draft · pattern `routing`
 
-**Publication:** 2028-09-09 02:00 IST
+**Publication:** 2027-09-20 02:00 IST
 
 ### Caption
 
@@ -818,7 +818,7 @@ Name resolution, routing, transport reachability and application responses are s
 
 **Adaptation:** Related-topic scenario draft · pattern `storage`
 
-**Publication:** 2028-09-10 02:00 IST
+**Publication:** 2027-09-21 02:00 IST
 
 ### Caption
 
@@ -863,7 +863,7 @@ Container writable layers are not a durable data strategy. Persistent volumes, m
 
 **Adaptation:** Related-topic scenario draft · pattern `storage`
 
-**Publication:** 2028-09-13 02:00 IST
+**Publication:** 2027-09-22 02:00 IST
 
 ### Caption
 
@@ -908,7 +908,7 @@ Container writable layers are not a durable data strategy. Persistent volumes, m
 
 **Adaptation:** Related-topic scenario draft · pattern `storage`
 
-**Publication:** 2028-09-16 02:00 IST
+**Publication:** 2027-09-23 02:00 IST
 
 ### Caption
 
@@ -953,7 +953,7 @@ Container writable layers are not a durable data strategy. Persistent volumes, m
 
 **Adaptation:** Related-topic scenario draft · pattern `container-runtime-security`
 
-**Publication:** 2028-09-17 02:00 IST
+**Publication:** 2027-09-24 02:00 IST
 
 ### Caption
 
@@ -998,7 +998,7 @@ Namespaces and cgroups provide isolation and resource accounting, but privileged
 
 **Adaptation:** Related-topic scenario draft · pattern `container-runtime-security`
 
-**Publication:** 2028-09-20 02:00 IST
+**Publication:** 2027-09-25 02:00 IST
 
 ### Caption
 
@@ -1043,7 +1043,7 @@ Namespaces and cgroups provide isolation and resource accounting, but privileged
 
 **Adaptation:** Related-topic scenario draft · pattern `container-runtime-security`
 
-**Publication:** 2028-09-23 02:00 IST
+**Publication:** 2027-09-26 02:00 IST
 
 ### Caption
 
@@ -1088,7 +1088,7 @@ Namespaces and cgroups provide isolation and resource accounting, but privileged
 
 **Adaptation:** Related-topic scenario draft · pattern `container-runtime-security`
 
-**Publication:** 2028-09-24 02:00 IST
+**Publication:** 2027-09-27 02:00 IST
 
 ### Caption
 
@@ -1133,7 +1133,7 @@ Namespaces and cgroups provide isolation and resource accounting, but privileged
 
 **Adaptation:** Related-topic scenario draft · pattern `container-basics`
 
-**Publication:** 2028-09-27 02:00 IST
+**Publication:** 2027-09-28 02:00 IST
 
 ### Caption
 
@@ -1178,7 +1178,7 @@ Operating-system containers share a kernel boundary, whereas virtual machines ge
 
 **Adaptation:** Related-topic scenario draft · pattern `supply-chain`
 
-**Publication:** 2028-09-30 02:00 IST
+**Publication:** 2027-09-29 02:00 IST
 
 ### Caption
 
@@ -1223,7 +1223,7 @@ Component inventories and scans help identify potentially affected artifacts. Pr
 
 **Adaptation:** Related-topic scenario draft · pattern `supply-chain`
 
-**Publication:** 2028-10-01 02:00 IST
+**Publication:** 2027-09-30 02:00 IST
 
 ### Caption
 
@@ -1268,7 +1268,7 @@ Component inventories and scans help identify potentially affected artifacts. Pr
 
 **Adaptation:** Related-topic scenario draft · pattern `container-basics`
 
-**Publication:** 2028-10-04 02:00 IST
+**Publication:** 2027-10-01 02:00 IST
 
 ### Caption
 
@@ -1313,7 +1313,7 @@ Operating-system containers share a kernel boundary, whereas virtual machines ge
 
 **Adaptation:** Related-topic scenario draft · pattern `container-basics`
 
-**Publication:** 2028-10-07 02:00 IST
+**Publication:** 2027-10-02 02:00 IST
 
 ### Caption
 
@@ -1358,7 +1358,7 @@ Operating-system containers share a kernel boundary, whereas virtual machines ge
 
 **Adaptation:** Related-topic scenario draft · pattern `container-basics`
 
-**Publication:** 2028-10-08 02:00 IST
+**Publication:** 2027-10-03 02:00 IST
 
 ### Caption
 
@@ -1403,7 +1403,7 @@ Operating-system containers share a kernel boundary, whereas virtual machines ge
 
 **Adaptation:** Related-topic scenario draft · pattern `image-registry`
 
-**Publication:** 2028-10-11 02:00 IST
+**Publication:** 2027-10-04 02:00 IST
 
 ### Caption
 
@@ -1448,7 +1448,7 @@ A content digest identifies particular bytes; tags are references that may be mu
 
 **Adaptation:** Related-topic scenario draft · pattern `image-build`
 
-**Publication:** 2028-10-14 02:00 IST
+**Publication:** 2027-10-05 02:00 IST
 
 ### Caption
 
@@ -1493,7 +1493,7 @@ Multi-stage builds separate build tooling from the runtime artifact. Layer histo
 
 **Adaptation:** Related-topic scenario draft · pattern `image-build`
 
-**Publication:** 2028-10-15 02:00 IST
+**Publication:** 2027-10-06 02:00 IST
 
 ### Caption
 
@@ -1538,7 +1538,7 @@ Multi-stage builds separate build tooling from the runtime artifact. Layer histo
 
 **Adaptation:** Related-topic scenario draft · pattern `image-build`
 
-**Publication:** 2028-10-18 02:00 IST
+**Publication:** 2027-10-07 02:00 IST
 
 ### Caption
 
@@ -1583,7 +1583,7 @@ Multi-stage builds separate build tooling from the runtime artifact. Layer histo
 
 **Adaptation:** Related-topic scenario draft · pattern `image-build`
 
-**Publication:** 2028-10-21 02:00 IST
+**Publication:** 2027-10-08 02:00 IST
 
 ### Caption
 
@@ -1628,7 +1628,7 @@ Multi-stage builds separate build tooling from the runtime artifact. Layer histo
 
 **Adaptation:** Related-topic scenario draft · pattern `image-build`
 
-**Publication:** 2028-10-22 02:00 IST
+**Publication:** 2027-10-09 02:00 IST
 
 ### Caption
 
@@ -1673,7 +1673,7 @@ Multi-stage builds separate build tooling from the runtime artifact. Layer histo
 
 **Adaptation:** Related-topic scenario draft · pattern `image-build`
 
-**Publication:** 2028-10-25 02:00 IST
+**Publication:** 2027-10-10 02:00 IST
 
 ### Caption
 
@@ -1718,7 +1718,7 @@ Multi-stage builds separate build tooling from the runtime artifact. Layer histo
 
 **Adaptation:** Related-topic scenario draft · pattern `image-build`
 
-**Publication:** 2028-10-28 02:00 IST
+**Publication:** 2027-10-11 02:00 IST
 
 ### Caption
 
@@ -1763,7 +1763,7 @@ Multi-stage builds separate build tooling from the runtime artifact. Layer histo
 
 **Adaptation:** Related-topic scenario draft · pattern `image-build`
 
-**Publication:** 2028-10-29 02:00 IST
+**Publication:** 2027-10-12 02:00 IST
 
 ### Caption
 
@@ -1808,7 +1808,7 @@ Multi-stage builds separate build tooling from the runtime artifact. Layer histo
 
 **Adaptation:** Related-topic scenario draft · pattern `image-build`
 
-**Publication:** 2028-11-01 02:00 IST
+**Publication:** 2027-10-13 02:00 IST
 
 ### Caption
 
@@ -1853,7 +1853,7 @@ Multi-stage builds separate build tooling from the runtime artifact. Layer histo
 
 **Adaptation:** Related-topic scenario draft · pattern `container-basics`
 
-**Publication:** 2028-11-04 02:00 IST
+**Publication:** 2027-10-14 02:00 IST
 
 ### Caption
 
@@ -1898,7 +1898,7 @@ Operating-system containers share a kernel boundary, whereas virtual machines ge
 
 **Adaptation:** Related-topic scenario draft · pattern `container-logging`
 
-**Publication:** 2028-11-05 02:00 IST
+**Publication:** 2027-10-15 02:00 IST
 
 ### Caption
 
@@ -1943,7 +1943,7 @@ Network namespaces can have distinct interfaces, loopback and routes. Bridge, ho
 
 **Adaptation:** Related-topic scenario draft · pattern `container-logging`
 
-**Publication:** 2028-11-08 02:00 IST
+**Publication:** 2027-10-16 02:00 IST
 
 ### Caption
 
@@ -1988,7 +1988,7 @@ Network namespaces can have distinct interfaces, loopback and routes. Bridge, ho
 
 **Adaptation:** Related-topic scenario draft · pattern `container-logging`
 
-**Publication:** 2028-11-11 02:00 IST
+**Publication:** 2027-10-17 02:00 IST
 
 ### Caption
 
@@ -2033,7 +2033,7 @@ Network namespaces can have distinct interfaces, loopback and routes. Bridge, ho
 
 **Adaptation:** Related-topic scenario draft · pattern `container-logging`
 
-**Publication:** 2028-11-12 02:00 IST
+**Publication:** 2027-10-18 02:00 IST
 
 ### Caption
 
@@ -2078,7 +2078,7 @@ Network namespaces can have distinct interfaces, loopback and routes. Bridge, ho
 
 **Adaptation:** Related-topic scenario draft · pattern `probes`
 
-**Publication:** 2028-11-15 02:00 IST
+**Publication:** 2027-10-19 02:00 IST
 
 ### Caption
 
@@ -2123,7 +2123,7 @@ Liveness failure can restart a container; readiness controls endpoint eligibilit
 
 **Adaptation:** Related-topic scenario draft · pattern `container-basics`
 
-**Publication:** 2028-11-18 02:00 IST
+**Publication:** 2027-10-20 02:00 IST
 
 ### Caption
 
@@ -2168,7 +2168,7 @@ Operating-system containers share a kernel boundary, whereas virtual machines ge
 
 **Adaptation:** Related-topic scenario draft · pattern `container-runtime-security`
 
-**Publication:** 2028-11-19 02:00 IST
+**Publication:** 2027-10-21 02:00 IST
 
 ### Caption
 
@@ -2213,7 +2213,7 @@ Namespaces and cgroups provide isolation and resource accounting, but privileged
 
 **Adaptation:** Related-topic scenario draft · pattern `container-runtime-security`
 
-**Publication:** 2028-11-22 02:00 IST
+**Publication:** 2027-10-22 02:00 IST
 
 ### Caption
 
@@ -2258,7 +2258,7 @@ Namespaces and cgroups provide isolation and resource accounting, but privileged
 
 **Adaptation:** Related-topic scenario draft · pattern `container-runtime-security`
 
-**Publication:** 2028-11-25 02:00 IST
+**Publication:** 2027-10-23 02:00 IST
 
 ### Caption
 
@@ -2303,7 +2303,7 @@ Namespaces and cgroups provide isolation and resource accounting, but privileged
 
 **Adaptation:** Related-topic scenario draft · pattern `container-runtime-security`
 
-**Publication:** 2028-11-26 02:00 IST
+**Publication:** 2027-10-24 02:00 IST
 
 ### Caption
 
@@ -2348,7 +2348,7 @@ Namespaces and cgroups provide isolation and resource accounting, but privileged
 
 **Adaptation:** Related-topic scenario draft · pattern `image-registry`
 
-**Publication:** 2028-11-29 02:00 IST
+**Publication:** 2027-10-25 02:00 IST
 
 ### Caption
 
@@ -2393,7 +2393,7 @@ A content digest identifies particular bytes; tags are references that may be mu
 
 **Adaptation:** Related-topic scenario draft · pattern `image-registry`
 
-**Publication:** 2028-12-02 02:00 IST
+**Publication:** 2027-10-26 02:00 IST
 
 ### Caption
 
@@ -2438,7 +2438,7 @@ A content digest identifies particular bytes; tags are references that may be mu
 
 **Adaptation:** Related-topic scenario draft · pattern `supply-chain`
 
-**Publication:** 2028-12-03 02:00 IST
+**Publication:** 2027-10-27 02:00 IST
 
 ### Caption
 
@@ -2483,7 +2483,7 @@ Component inventories and scans help identify potentially affected artifacts. Pr
 
 **Adaptation:** Related-topic scenario draft · pattern `image-build`
 
-**Publication:** 2028-12-06 02:00 IST
+**Publication:** 2027-10-28 02:00 IST
 
 ### Caption
 
@@ -2528,7 +2528,7 @@ Multi-stage builds separate build tooling from the runtime artifact. Layer histo
 
 **Adaptation:** Related-topic scenario draft · pattern `container-logging`
 
-**Publication:** 2028-12-09 02:00 IST
+**Publication:** 2027-10-29 02:00 IST
 
 ### Caption
 
@@ -2573,7 +2573,7 @@ Network namespaces can have distinct interfaces, loopback and routes. Bridge, ho
 
 **Adaptation:** Related-topic scenario draft · pattern `container-logging`
 
-**Publication:** 2028-12-10 02:00 IST
+**Publication:** 2027-10-30 02:00 IST
 
 ### Caption
 
@@ -2618,7 +2618,7 @@ Network namespaces can have distinct interfaces, loopback and routes. Bridge, ho
 
 **Adaptation:** Related-topic scenario draft · pattern `image-build`
 
-**Publication:** 2028-12-13 02:00 IST
+**Publication:** 2027-10-31 02:00 IST
 
 ### Caption
 
@@ -2663,7 +2663,7 @@ Multi-stage builds separate build tooling from the runtime artifact. Layer histo
 
 **Adaptation:** Related-topic scenario draft · pattern `container-basics`
 
-**Publication:** 2028-12-16 02:00 IST
+**Publication:** 2027-11-01 02:00 IST
 
 ### Caption
 

@@ -1,6 +1,6 @@
 # PDF interview practice library
 
-This separate library preserves all 1,000 numbered questions from the user-provided **1000 DevOps + MLOps + Kubernetes + GCP Interview Questions.pdf**. Its 1,000 quizzes are scheduled after the original 48 quizzes: Wednesday, Saturday and Sunday at 02:00 IST, from 21 April 2027 through 7 September 2033. The original 48 quiz dates are unchanged.
+This separate library preserves all 1,000 numbered questions from the user-provided **1000 DevOps + MLOps + Kubernetes + GCP Interview Questions.pdf**. Its 1,000 quizzes are scheduled after the original 48 quizzes: every day at 02:00 IST, from 15 February 2027 through 10 November 2029. The original 48 quizzes run daily from 29 December 2026 through 14 February 2027.
 
 ## Open the library
 

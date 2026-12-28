@@ -8,7 +8,7 @@ Related-topic adaptations. Shared scenario patterns and scheduled dates are iden
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-core`
 
-**Publication:** 2027-12-11 02:00 IST
+**Publication:** 2027-05-26 02:00 IST
 
 ### Caption
 
@@ -53,7 +53,7 @@ Kubernetes uses API-mediated desired state and reconciliation loops. Scheduling,
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-core`
 
-**Publication:** 2027-12-12 02:00 IST
+**Publication:** 2027-05-27 02:00 IST
 
 ### Caption
 
@@ -98,7 +98,7 @@ Kubernetes uses API-mediated desired state and reconciliation loops. Scheduling,
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-pod`
 
-**Publication:** 2027-12-15 02:00 IST
+**Publication:** 2027-05-28 02:00 IST
 
 ### Caption
 
@@ -143,7 +143,7 @@ Pod fits this requirement because its role is one or more tightly coupled contai
 
 **Adaptation:** Related-topic scenario draft · pattern `workload-kind`
 
-**Publication:** 2027-12-18 02:00 IST
+**Publication:** 2027-05-29 02:00 IST
 
 ### Caption
 
@@ -188,7 +188,7 @@ A DaemonSet reconciles a pod on each eligible node. Deployments manage replicate
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-deployment`
 
-**Publication:** 2027-12-19 02:00 IST
+**Publication:** 2027-05-30 02:00 IST
 
 ### Caption
 
@@ -233,7 +233,7 @@ Deployment fits this requirement because its role is declarative rollout and rep
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-replicaset`
 
-**Publication:** 2027-12-22 02:00 IST
+**Publication:** 2027-05-31 02:00 IST
 
 ### Caption
 
@@ -278,7 +278,7 @@ ReplicaSet fits this requirement because its role is a controller that maintains
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-statefulset`
 
-**Publication:** 2027-12-25 02:00 IST
+**Publication:** 2027-06-01 02:00 IST
 
 ### Caption
 
@@ -323,7 +323,7 @@ StatefulSet fits this requirement because its role is pods with stable identitie
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-daemonset`
 
-**Publication:** 2027-12-26 02:00 IST
+**Publication:** 2027-06-02 02:00 IST
 
 ### Caption
 
@@ -368,7 +368,7 @@ DaemonSet fits this requirement because its role is a node-local agent on every 
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-job`
 
-**Publication:** 2027-12-29 02:00 IST
+**Publication:** 2027-06-03 02:00 IST
 
 ### Caption
 
@@ -413,7 +413,7 @@ Job fits this requirement because its role is a finite task whose successful com
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-cronjob`
 
-**Publication:** 2028-01-01 02:00 IST
+**Publication:** 2027-06-04 02:00 IST
 
 ### Caption
 
@@ -458,7 +458,7 @@ CronJob fits this requirement because its role is scheduled creation of finite K
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-kube-apiserver`
 
-**Publication:** 2028-01-02 02:00 IST
+**Publication:** 2027-06-05 02:00 IST
 
 ### Caption
 
@@ -503,7 +503,7 @@ kube-apiserver fits this requirement because its role is the Kubernetes control-
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-etcd`
 
-**Publication:** 2028-01-05 02:00 IST
+**Publication:** 2027-06-06 02:00 IST
 
 ### Caption
 
@@ -548,7 +548,7 @@ etcd fits this requirement because its role is a consistent datastore for Kubern
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-kube-scheduler`
 
-**Publication:** 2028-01-08 02:00 IST
+**Publication:** 2027-06-07 02:00 IST
 
 ### Caption
 
@@ -593,7 +593,7 @@ kube-scheduler fits this requirement because its role is assignment of eligible 
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-kube-controller-manager`
 
-**Publication:** 2028-01-09 02:00 IST
+**Publication:** 2027-06-08 02:00 IST
 
 ### Caption
 
@@ -638,7 +638,7 @@ kube-controller-manager fits this requirement because its role is control loops 
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-kubelet`
 
-**Publication:** 2028-01-12 02:00 IST
+**Publication:** 2027-06-09 02:00 IST
 
 ### Caption
 
@@ -683,7 +683,7 @@ kubelet fits this requirement because its role is a node agent that works to run
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-network`
 
-**Publication:** 2028-01-15 02:00 IST
+**Publication:** 2027-06-10 02:00 IST
 
 ### Caption
 
@@ -728,7 +728,7 @@ Traffic needs a consistent chain from Service selection to ready endpoints and l
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-network`
 
-**Publication:** 2028-01-16 02:00 IST
+**Publication:** 2027-06-11 02:00 IST
 
 ### Caption
 
@@ -773,7 +773,7 @@ Traffic needs a consistent chain from Service selection to ready endpoints and l
 
 **Adaptation:** Related-topic scenario draft · pattern `storage`
 
-**Publication:** 2028-01-19 02:00 IST
+**Publication:** 2027-06-12 02:00 IST
 
 ### Caption
 
@@ -818,7 +818,7 @@ Container writable layers are not a durable data strategy. Persistent volumes, m
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-coredns`
 
-**Publication:** 2028-01-22 02:00 IST
+**Publication:** 2027-06-13 02:00 IST
 
 ### Caption
 
@@ -863,7 +863,7 @@ CoreDNS fits this requirement because its role is DNS-based name resolution for 
 
 **Adaptation:** Related-topic scenario draft · pattern `affinity`
 
-**Publication:** 2028-01-23 02:00 IST
+**Publication:** 2027-06-14 02:00 IST
 
 ### Caption
 
@@ -908,7 +908,7 @@ Taints repel pods unless tolerated. A toleration is permission, not a placement 
 
 **Adaptation:** Related-topic scenario draft · pattern `affinity`
 
-**Publication:** 2028-01-26 02:00 IST
+**Publication:** 2027-06-15 02:00 IST
 
 ### Caption
 
@@ -953,7 +953,7 @@ Taints repel pods unless tolerated. A toleration is permission, not a placement 
 
 **Adaptation:** Related-topic scenario draft · pattern `affinity`
 
-**Publication:** 2028-01-29 02:00 IST
+**Publication:** 2027-06-16 02:00 IST
 
 ### Caption
 
@@ -998,7 +998,7 @@ Taints repel pods unless tolerated. A toleration is permission, not a placement 
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-identity`
 
-**Publication:** 2028-01-30 02:00 IST
+**Publication:** 2027-06-17 02:00 IST
 
 ### Caption
 
@@ -1043,7 +1043,7 @@ Namespaces organize resources but do not automatically provide every security bo
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-configmap`
 
-**Publication:** 2028-02-02 02:00 IST
+**Publication:** 2027-06-18 02:00 IST
 
 ### Caption
 
@@ -1088,7 +1088,7 @@ ConfigMap fits this requirement because its role is a Kubernetes API object for 
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-secret`
 
-**Publication:** 2028-02-05 02:00 IST
+**Publication:** 2027-06-19 02:00 IST
 
 ### Caption
 
@@ -1133,7 +1133,7 @@ Secret fits this requirement because its role is a Kubernetes API object for dat
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2028-02-06 02:00 IST
+**Publication:** 2027-06-20 02:00 IST
 
 ### Caption
 
@@ -1178,7 +1178,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-identity`
 
-**Publication:** 2028-02-09 02:00 IST
+**Publication:** 2027-06-21 02:00 IST
 
 ### Caption
 
@@ -1223,7 +1223,7 @@ Namespaces organize resources but do not automatically provide every security bo
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-clusterrole`
 
-**Publication:** 2028-02-12 02:00 IST
+**Publication:** 2027-06-22 02:00 IST
 
 ### Caption
 
@@ -1268,7 +1268,7 @@ ClusterRole fits this requirement because its role is a cluster-scoped role defi
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-rolebinding`
 
-**Publication:** 2028-02-13 02:00 IST
+**Publication:** 2027-06-23 02:00 IST
 
 ### Caption
 
@@ -1313,7 +1313,7 @@ RoleBinding fits this requirement because its role is binding a role to subjects
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-network`
 
-**Publication:** 2028-02-16 02:00 IST
+**Publication:** 2027-06-24 02:00 IST
 
 ### Caption
 
@@ -1358,7 +1358,7 @@ Traffic needs a consistent chain from Service selection to ready endpoints and l
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-network`
 
-**Publication:** 2028-02-19 02:00 IST
+**Publication:** 2027-06-25 02:00 IST
 
 ### Caption
 
@@ -1403,7 +1403,7 @@ Traffic needs a consistent chain from Service selection to ready endpoints and l
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-network`
 
-**Publication:** 2028-02-20 02:00 IST
+**Publication:** 2027-06-26 02:00 IST
 
 ### Caption
 
@@ -1448,7 +1448,7 @@ Traffic needs a consistent chain from Service selection to ready endpoints and l
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-network`
 
-**Publication:** 2028-02-23 02:00 IST
+**Publication:** 2027-06-27 02:00 IST
 
 ### Caption
 
@@ -1493,7 +1493,7 @@ Traffic needs a consistent chain from Service selection to ready endpoints and l
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-network`
 
-**Publication:** 2028-02-26 02:00 IST
+**Publication:** 2027-06-28 02:00 IST
 
 ### Caption
 
@@ -1538,7 +1538,7 @@ Traffic needs a consistent chain from Service selection to ready endpoints and l
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-horizontalpodautoscaler`
 
-**Publication:** 2028-02-27 02:00 IST
+**Publication:** 2027-06-29 02:00 IST
 
 ### Caption
 
@@ -1583,7 +1583,7 @@ HorizontalPodAutoscaler fits this requirement because its role is adjustment of 
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-verticalpodautoscaler`
 
-**Publication:** 2028-03-01 02:00 IST
+**Publication:** 2027-06-30 02:00 IST
 
 ### Caption
 
@@ -1628,7 +1628,7 @@ VerticalPodAutoscaler fits this requirement because its role is recommendation o
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-cluster-autoscaler`
 
-**Publication:** 2028-03-04 02:00 IST
+**Publication:** 2027-07-01 02:00 IST
 
 ### Caption
 
@@ -1673,7 +1673,7 @@ Cluster Autoscaler fits this requirement because its role is node-group capacity
 
 **Adaptation:** Related-topic scenario draft · pattern `probes`
 
-**Publication:** 2028-03-05 02:00 IST
+**Publication:** 2027-07-02 02:00 IST
 
 ### Caption
 
@@ -1718,7 +1718,7 @@ Liveness failure can restart a container; readiness controls endpoint eligibilit
 
 **Adaptation:** Related-topic scenario draft · pattern `probes`
 
-**Publication:** 2028-03-08 02:00 IST
+**Publication:** 2027-07-03 02:00 IST
 
 ### Caption
 
@@ -1763,7 +1763,7 @@ Liveness failure can restart a container; readiness controls endpoint eligibilit
 
 **Adaptation:** Related-topic scenario draft · pattern `probes`
 
-**Publication:** 2028-03-11 02:00 IST
+**Publication:** 2027-07-04 02:00 IST
 
 ### Caption
 
@@ -1808,7 +1808,7 @@ Liveness failure can restart a container; readiness controls endpoint eligibilit
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-persistentvolume`
 
-**Publication:** 2028-03-12 02:00 IST
+**Publication:** 2027-07-05 02:00 IST
 
 ### Caption
 
@@ -1853,7 +1853,7 @@ PersistentVolume fits this requirement because its role is a cluster API represe
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-persistentvolumeclaim`
 
-**Publication:** 2028-03-15 02:00 IST
+**Publication:** 2027-07-06 02:00 IST
 
 ### Caption
 
@@ -1898,7 +1898,7 @@ PersistentVolumeClaim fits this requirement because its role is a namespaced req
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-storageclass`
 
-**Publication:** 2028-03-18 02:00 IST
+**Publication:** 2027-07-07 02:00 IST
 
 ### Caption
 
@@ -1943,7 +1943,7 @@ StorageClass fits this requirement because its role is a policy describing dynam
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-init-container`
 
-**Publication:** 2028-03-19 02:00 IST
+**Publication:** 2027-07-08 02:00 IST
 
 ### Caption
 
@@ -1988,7 +1988,7 @@ Init container fits this requirement because its role is setup work that must co
 
 **Adaptation:** Related-topic scenario draft · pattern `workload-kind`
 
-**Publication:** 2028-03-22 02:00 IST
+**Publication:** 2027-07-09 02:00 IST
 
 ### Caption
 
@@ -2033,7 +2033,7 @@ A DaemonSet reconciles a pod on each eligible node. Deployments manage replicate
 
 **Adaptation:** Related-topic scenario draft · pattern `workload-kind`
 
-**Publication:** 2028-03-25 02:00 IST
+**Publication:** 2027-07-10 02:00 IST
 
 ### Caption
 
@@ -2078,7 +2078,7 @@ A DaemonSet reconciles a pod on each eligible node. Deployments manage replicate
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2028-03-26 02:00 IST
+**Publication:** 2027-07-11 02:00 IST
 
 ### Caption
 
@@ -2123,7 +2123,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2028-03-29 02:00 IST
+**Publication:** 2027-07-12 02:00 IST
 
 ### Caption
 
@@ -2168,7 +2168,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-debug`
 
-**Publication:** 2028-04-01 02:00 IST
+**Publication:** 2027-07-13 02:00 IST
 
 ### Caption
 
@@ -2213,7 +2213,7 @@ Crash loops can come from configuration errors, application exits, failed probes
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-kubeconfig`
 
-**Publication:** 2028-04-02 02:00 IST
+**Publication:** 2027-07-14 02:00 IST
 
 ### Caption
 
@@ -2258,7 +2258,7 @@ kubeconfig fits this requirement because its role is client configuration identi
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-network`
 
-**Publication:** 2028-04-05 02:00 IST
+**Publication:** 2027-07-15 02:00 IST
 
 ### Caption
 
@@ -2303,7 +2303,7 @@ Traffic needs a consistent chain from Service selection to ready endpoints and l
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-network`
 
-**Publication:** 2028-04-08 02:00 IST
+**Publication:** 2027-07-16 02:00 IST
 
 ### Caption
 
@@ -2348,7 +2348,7 @@ Traffic needs a consistent chain from Service selection to ready endpoints and l
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-network`
 
-**Publication:** 2028-04-09 02:00 IST
+**Publication:** 2027-07-17 02:00 IST
 
 ### Caption
 
@@ -2393,7 +2393,7 @@ Traffic needs a consistent chain from Service selection to ready endpoints and l
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-network`
 
-**Publication:** 2028-04-12 02:00 IST
+**Publication:** 2027-07-18 02:00 IST
 
 ### Caption
 
@@ -2438,7 +2438,7 @@ Traffic needs a consistent chain from Service selection to ready endpoints and l
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-helm`
 
-**Publication:** 2028-04-15 02:00 IST
+**Publication:** 2027-07-19 02:00 IST
 
 ### Caption
 
@@ -2483,7 +2483,7 @@ Helm fits this requirement because its role is packaging and templating Kubernet
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-packaging`
 
-**Publication:** 2028-04-16 02:00 IST
+**Publication:** 2027-07-20 02:00 IST
 
 ### Caption
 
@@ -2528,7 +2528,7 @@ Templating and reconciliation help produce or manage resources, but admission va
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-customresourcedefinition`
 
-**Publication:** 2028-04-19 02:00 IST
+**Publication:** 2027-07-21 02:00 IST
 
 ### Caption
 
@@ -2573,7 +2573,7 @@ CustomResourceDefinition fits this requirement because its role is extension of 
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-operator`
 
-**Publication:** 2028-04-22 02:00 IST
+**Publication:** 2027-07-22 02:00 IST
 
 ### Caption
 
@@ -2618,7 +2618,7 @@ Operator fits this requirement because its role is a controller that encodes app
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-kustomize`
 
-**Publication:** 2028-04-23 02:00 IST
+**Publication:** 2027-07-23 02:00 IST
 
 ### Caption
 
@@ -2663,7 +2663,7 @@ Kustomize fits this requirement because its role is declarative customization of
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-networkpolicy`
 
-**Publication:** 2028-04-26 02:00 IST
+**Publication:** 2027-07-24 02:00 IST
 
 ### Caption
 
@@ -2708,7 +2708,7 @@ NetworkPolicy fits this requirement because its role is declarative pod-traffic 
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-poddisruptionbudget`
 
-**Publication:** 2028-04-29 02:00 IST
+**Publication:** 2027-07-25 02:00 IST
 
 ### Caption
 
@@ -2753,7 +2753,7 @@ PodDisruptionBudget fits this requirement because its role is constraints on sup
 
 **Adaptation:** Related-topic scenario draft · pattern `disruption`
 
-**Publication:** 2028-04-30 02:00 IST
+**Publication:** 2027-07-26 02:00 IST
 
 ### Caption
 
@@ -2798,7 +2798,7 @@ PDBs constrain supported voluntary evictions; they do not prevent involuntary fa
 
 **Adaptation:** Related-topic scenario draft · pattern `disruption`
 
-**Publication:** 2028-05-03 02:00 IST
+**Publication:** 2027-07-27 02:00 IST
 
 ### Caption
 
@@ -2843,7 +2843,7 @@ PDBs constrain supported voluntary evictions; they do not prevent involuntary fa
 
 **Adaptation:** Related-topic scenario draft · pattern `disruption`
 
-**Publication:** 2028-05-06 02:00 IST
+**Publication:** 2027-07-28 02:00 IST
 
 ### Caption
 
@@ -2888,7 +2888,7 @@ PDBs constrain supported voluntary evictions; they do not prevent involuntary fa
 
 **Adaptation:** Related-topic scenario draft · pattern `disruption`
 
-**Publication:** 2028-05-07 02:00 IST
+**Publication:** 2027-07-29 02:00 IST
 
 ### Caption
 
@@ -2933,7 +2933,7 @@ PDBs constrain supported voluntary evictions; they do not prevent involuntary fa
 
 **Adaptation:** Related-topic scenario draft · pattern `affinity`
 
-**Publication:** 2028-05-10 02:00 IST
+**Publication:** 2027-07-30 02:00 IST
 
 ### Caption
 
@@ -2978,7 +2978,7 @@ Taints repel pods unless tolerated. A toleration is permission, not a placement 
 
 **Adaptation:** Related-topic scenario draft · pattern `disruption`
 
-**Publication:** 2028-05-13 02:00 IST
+**Publication:** 2027-07-31 02:00 IST
 
 ### Caption
 
@@ -3023,7 +3023,7 @@ PDBs constrain supported voluntary evictions; they do not prevent involuntary fa
 
 **Adaptation:** Related-topic scenario draft · pattern `multi-cluster`
 
-**Publication:** 2028-05-14 02:00 IST
+**Publication:** 2027-08-01 02:00 IST
 
 ### Caption
 
@@ -3068,7 +3068,7 @@ Availability depends on the complete dependency graph, not just workload replica
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-kubeadm`
 
-**Publication:** 2028-05-17 02:00 IST
+**Publication:** 2027-08-02 02:00 IST
 
 ### Caption
 
@@ -3113,7 +3113,7 @@ kubeadm fits this requirement because its role is bootstrapping tasks for a Kube
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-google-kubernetes-engine`
 
-**Publication:** 2028-05-20 02:00 IST
+**Publication:** 2027-08-03 02:00 IST
 
 ### Caption
 
@@ -3158,7 +3158,7 @@ Google Kubernetes Engine fits this requirement because its role is managed Kuber
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-service-choice`
 
-**Publication:** 2028-05-21 02:00 IST
+**Publication:** 2027-08-04 02:00 IST
 
 ### Caption
 
@@ -3203,7 +3203,7 @@ A container format does not determine the required hosting platform. Managed ser
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-service-choice`
 
-**Publication:** 2028-05-24 02:00 IST
+**Publication:** 2027-08-05 02:00 IST
 
 ### Caption
 
@@ -3248,7 +3248,7 @@ A container format does not determine the required hosting platform. Managed ser
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-core`
 
-**Publication:** 2028-05-27 02:00 IST
+**Publication:** 2027-08-06 02:00 IST
 
 ### Caption
 
@@ -3293,7 +3293,7 @@ Kubernetes uses API-mediated desired state and reconciliation loops. Scheduling,
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-core`
 
-**Publication:** 2028-05-28 02:00 IST
+**Publication:** 2027-08-07 02:00 IST
 
 ### Caption
 
@@ -3338,7 +3338,7 @@ Kubernetes uses API-mediated desired state and reconciliation loops. Scheduling,
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-core`
 
-**Publication:** 2028-05-31 02:00 IST
+**Publication:** 2027-08-08 02:00 IST
 
 ### Caption
 
@@ -3383,7 +3383,7 @@ Kubernetes uses API-mediated desired state and reconciliation loops. Scheduling,
 
 **Adaptation:** Related-topic scenario draft · pattern `container-runtime-security`
 
-**Publication:** 2028-06-03 02:00 IST
+**Publication:** 2027-08-09 02:00 IST
 
 ### Caption
 
@@ -3428,7 +3428,7 @@ Namespaces and cgroups provide isolation and resource accounting, but privileged
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-packaging`
 
-**Publication:** 2028-06-04 02:00 IST
+**Publication:** 2027-08-10 02:00 IST
 
 ### Caption
 
@@ -3473,7 +3473,7 @@ Templating and reconciliation help produce or manage resources, but admission va
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-packaging`
 
-**Publication:** 2028-06-07 02:00 IST
+**Publication:** 2027-08-11 02:00 IST
 
 ### Caption
 
@@ -3518,7 +3518,7 @@ Templating and reconciliation help produce or manage resources, but admission va
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-packaging`
 
-**Publication:** 2028-06-10 02:00 IST
+**Publication:** 2027-08-12 02:00 IST
 
 ### Caption
 
@@ -3563,7 +3563,7 @@ Templating and reconciliation help produce or manage resources, but admission va
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-packaging`
 
-**Publication:** 2028-06-11 02:00 IST
+**Publication:** 2027-08-13 02:00 IST
 
 ### Caption
 
@@ -3608,7 +3608,7 @@ Templating and reconciliation help produce or manage resources, but admission va
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-packaging`
 
-**Publication:** 2028-06-14 02:00 IST
+**Publication:** 2027-08-14 02:00 IST
 
 ### Caption
 
@@ -3653,7 +3653,7 @@ Templating and reconciliation help produce or manage resources, but admission va
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-core`
 
-**Publication:** 2028-06-17 02:00 IST
+**Publication:** 2027-08-15 02:00 IST
 
 ### Caption
 
@@ -3698,7 +3698,7 @@ Kubernetes uses API-mediated desired state and reconciliation loops. Scheduling,
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-kube-state-metrics`
 
-**Publication:** 2028-06-18 02:00 IST
+**Publication:** 2027-08-16 02:00 IST
 
 ### Caption
 
@@ -3743,7 +3743,7 @@ kube-state-metrics fits this requirement because its role is metrics representin
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-metrics-server`
 
-**Publication:** 2028-06-21 02:00 IST
+**Publication:** 2027-08-17 02:00 IST
 
 ### Caption
 
@@ -3788,7 +3788,7 @@ metrics-server fits this requirement because its role is collection of Kubernete
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-debug`
 
-**Publication:** 2028-06-24 02:00 IST
+**Publication:** 2027-08-18 02:00 IST
 
 ### Caption
 
@@ -3833,7 +3833,7 @@ Crash loops can come from configuration errors, application exits, failed probes
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-debug`
 
-**Publication:** 2028-06-25 02:00 IST
+**Publication:** 2027-08-19 02:00 IST
 
 ### Caption
 
@@ -3878,7 +3878,7 @@ Crash loops can come from configuration errors, application exits, failed probes
 
 **Adaptation:** Related-topic scenario draft · pattern `affinity`
 
-**Publication:** 2028-06-28 02:00 IST
+**Publication:** 2027-08-20 02:00 IST
 
 ### Caption
 
@@ -3923,7 +3923,7 @@ Taints repel pods unless tolerated. A toleration is permission, not a placement 
 
 **Adaptation:** Related-topic scenario draft · pattern `multi-cluster`
 
-**Publication:** 2028-07-01 02:00 IST
+**Publication:** 2027-08-21 02:00 IST
 
 ### Caption
 
@@ -3968,7 +3968,7 @@ Availability depends on the complete dependency graph, not just workload replica
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-debug`
 
-**Publication:** 2028-07-02 02:00 IST
+**Publication:** 2027-08-22 02:00 IST
 
 ### Caption
 
@@ -4013,7 +4013,7 @@ Crash loops can come from configuration errors, application exits, failed probes
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-debug`
 
-**Publication:** 2028-07-05 02:00 IST
+**Publication:** 2027-08-23 02:00 IST
 
 ### Caption
 
@@ -4058,7 +4058,7 @@ Crash loops can come from configuration errors, application exits, failed probes
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-debug`
 
-**Publication:** 2028-07-08 02:00 IST
+**Publication:** 2027-08-24 02:00 IST
 
 ### Caption
 
@@ -4103,7 +4103,7 @@ Crash loops can come from configuration errors, application exits, failed probes
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-debug`
 
-**Publication:** 2028-07-09 02:00 IST
+**Publication:** 2027-08-25 02:00 IST
 
 ### Caption
 
@@ -4148,7 +4148,7 @@ Crash loops can come from configuration errors, application exits, failed probes
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-network`
 
-**Publication:** 2028-07-12 02:00 IST
+**Publication:** 2027-08-26 02:00 IST
 
 ### Caption
 
@@ -4193,7 +4193,7 @@ Traffic needs a consistent chain from Service selection to ready endpoints and l
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-network`
 
-**Publication:** 2028-07-15 02:00 IST
+**Publication:** 2027-08-27 02:00 IST
 
 ### Caption
 
@@ -4238,7 +4238,7 @@ Traffic needs a consistent chain from Service selection to ready endpoints and l
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-network`
 
-**Publication:** 2028-07-16 02:00 IST
+**Publication:** 2027-08-28 02:00 IST
 
 ### Caption
 
@@ -4283,7 +4283,7 @@ Traffic needs a consistent chain from Service selection to ready endpoints and l
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-network`
 
-**Publication:** 2028-07-19 02:00 IST
+**Publication:** 2027-08-29 02:00 IST
 
 ### Caption
 
@@ -4328,7 +4328,7 @@ Traffic needs a consistent chain from Service selection to ready endpoints and l
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-network`
 
-**Publication:** 2028-07-22 02:00 IST
+**Publication:** 2027-08-30 02:00 IST
 
 ### Caption
 
@@ -4373,7 +4373,7 @@ Traffic needs a consistent chain from Service selection to ready endpoints and l
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-network`
 
-**Publication:** 2028-07-23 02:00 IST
+**Publication:** 2027-08-31 02:00 IST
 
 ### Caption
 
@@ -4418,7 +4418,7 @@ Traffic needs a consistent chain from Service selection to ready endpoints and l
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-debug`
 
-**Publication:** 2028-07-26 02:00 IST
+**Publication:** 2027-09-01 02:00 IST
 
 ### Caption
 
@@ -4463,7 +4463,7 @@ Crash loops can come from configuration errors, application exits, failed probes
 
 **Adaptation:** Related-topic scenario draft · pattern `multi-cluster`
 
-**Publication:** 2028-07-29 02:00 IST
+**Publication:** 2027-09-02 02:00 IST
 
 ### Caption
 

@@ -4,7 +4,7 @@
 
 ## devsecops-01 — DevSecOps
 
-Scheduled: 2026-12-30, 02:00 IST
+Scheduled: 2026-12-29, 02:00 IST
 
 ### Caption
 
@@ -33,7 +33,7 @@ Federated workload identity avoids storing a permanent cloud key. Scope the trus
 
 ## system-design-01 — System Design
 
-Scheduled: 2027-01-02, 02:00 IST
+Scheduled: 2026-12-30, 02:00 IST
 
 ### Caption
 
@@ -71,7 +71,7 @@ The server must atomically associate a scoped idempotency key with the operation
 
 ## fde-01 — FDE
 
-Scheduled: 2027-01-03, 02:00 IST
+Scheduled: 2026-12-31, 02:00 IST
 
 ### Caption
 
@@ -109,7 +109,7 @@ Observe operators, identify the actual bottleneck and measure the current proces
 
 ## dsa-01 — DSA
 
-Scheduled: 2027-01-06, 02:00 IST
+Scheduled: 2027-01-01, 02:00 IST
 
 ### Caption
 
@@ -147,7 +147,7 @@ Each comparison removes about half of the remaining search interval. After k ste
 
 ## devsecops-02 — DevSecOps
 
-Scheduled: 2027-01-09, 02:00 IST
+Scheduled: 2027-01-02, 02:00 IST
 
 ### Caption
 
@@ -185,7 +185,7 @@ A digest identifies immutable image content. A trusted signature or provenance p
 
 ## system-design-02 — System Design
 
-Scheduled: 2027-01-10, 02:00 IST
+Scheduled: 2027-01-03, 02:00 IST
 
 ### Caption
 
@@ -223,7 +223,7 @@ Jitter spreads expiration times. Request coalescing limits duplicate database wo
 
 ## fde-02 — FDE
 
-Scheduled: 2027-01-13, 02:00 IST
+Scheduled: 2027-01-04, 02:00 IST
 
 ### Caption
 
@@ -261,7 +261,7 @@ Treat the security boundary as a design constraint. Test value with a read-only 
 
 ## dsa-02 — DSA
 
-Scheduled: 2027-01-16, 02:00 IST
+Scheduled: 2027-01-05, 02:00 IST
 
 ### Caption
 
@@ -299,7 +299,7 @@ BFS explores vertices in increasing number of edges from the source. With adjace
 
 ## devsecops-03 — DevSecOps
 
-Scheduled: 2027-01-17, 02:00 IST
+Scheduled: 2027-01-06, 02:00 IST
 
 ### Caption
 
@@ -337,7 +337,7 @@ Deleting the current file does not revoke the credential or remove existing copi
 
 ## system-design-03 — System Design
 
-Scheduled: 2027-01-20, 02:00 IST
+Scheduled: 2027-01-07, 02:00 IST
 
 ### Caption
 
@@ -375,7 +375,7 @@ At-least-once delivery permits duplicates. Make side effects idempotent or dedup
 
 ## fde-03 — FDE
 
-Scheduled: 2027-01-23, 02:00 IST
+Scheduled: 2027-01-08, 02:00 IST
 
 ### Caption
 
@@ -413,7 +413,7 @@ Disagreements may expose missing context, changed policy, model errors or operat
 
 ## dsa-03 — DSA
 
-Scheduled: 2027-01-24, 02:00 IST
+Scheduled: 2027-01-09, 02:00 IST
 
 ### Caption
 
@@ -451,7 +451,7 @@ The hash map locates each list node. The doubly linked list supports constant-ti
 
 ## devsecops-04 — DevSecOps
 
-Scheduled: 2027-01-27, 02:00 IST
+Scheduled: 2027-01-10, 02:00 IST
 
 ### Caption
 
@@ -489,7 +489,7 @@ A software bill of materials records components and dependencies. It supports vu
 
 ## system-design-04 — System Design
 
-Scheduled: 2027-01-30, 02:00 IST
+Scheduled: 2027-01-11, 02:00 IST
 
 ### Caption
 
@@ -527,7 +527,7 @@ An open circuit fails calls quickly rather than repeatedly waiting on an unhealt
 
 ## fde-04 — FDE
 
-Scheduled: 2027-01-31, 02:00 IST
+Scheduled: 2027-01-12, 02:00 IST
 
 ### Caption
 
@@ -565,7 +565,7 @@ A bounded pilot needs a shared decision rule and a measurable result. Agree the 
 
 ## dsa-04 — DSA
 
-Scheduled: 2027-02-03, 02:00 IST
+Scheduled: 2027-01-13, 02:00 IST
 
 ### Caption
 
@@ -603,7 +603,7 @@ Track the best sum ending at each index and the best sum seen overall. Initializ
 
 ## devsecops-05 — DevSecOps
 
-Scheduled: 2027-02-06, 02:00 IST
+Scheduled: 2027-01-14, 02:00 IST
 
 ### Caption
 
@@ -641,7 +641,7 @@ Apply least privilege to actions, resources and trust conditions. Separate envir
 
 ## system-design-05 — System Design
 
-Scheduled: 2027-02-07, 02:00 IST
+Scheduled: 2027-01-15, 02:00 IST
 
 ### Caption
 
@@ -679,7 +679,7 @@ Asynchronous replication can expose stale reads. If the product needs read-your-
 
 ## fde-05 — FDE
 
-Scheduled: 2027-02-10, 02:00 IST
+Scheduled: 2027-01-16, 02:00 IST
 
 ### Caption
 
@@ -717,7 +717,7 @@ Measure the same workflow and units under comparable conditions. Include human r
 
 ## dsa-05 — DSA
 
-Scheduled: 2027-02-13, 02:00 IST
+Scheduled: 2027-01-17, 02:00 IST
 
 ### Caption
 
@@ -755,7 +755,7 @@ Keep the current k largest elements in a min-heap. Each qualifying value replace
 
 ## devsecops-06 — DevSecOps
 
-Scheduled: 2027-02-14, 02:00 IST
+Scheduled: 2027-01-18, 02:00 IST
 
 ### Caption
 
@@ -793,7 +793,7 @@ An enforced guardrail blocks noncompliant promotion and makes the reason actiona
 
 ## system-design-06 — System Design
 
-Scheduled: 2027-02-17, 02:00 IST
+Scheduled: 2027-01-19, 02:00 IST
 
 ### Caption
 
@@ -831,7 +831,7 @@ Backoff reduces retry frequency; jitter spreads retries across time. Also bound 
 
 ## fde-06 — FDE
 
-Scheduled: 2027-02-20, 02:00 IST
+Scheduled: 2027-01-20, 02:00 IST
 
 ### Caption
 
@@ -869,7 +869,7 @@ Operational readiness includes ownership, usable monitoring, access boundaries, 
 
 ## dsa-06 — DSA
 
-Scheduled: 2027-02-21, 02:00 IST
+Scheduled: 2027-01-21, 02:00 IST
 
 ### Caption
 
@@ -907,7 +907,7 @@ Advance one pointer by one link and the other by two. If a cycle exists they mee
 
 ## devsecops-07 — DevSecOps
 
-Scheduled: 2027-02-24, 02:00 IST
+Scheduled: 2027-01-22, 02:00 IST
 
 ### Caption
 
@@ -945,7 +945,7 @@ A dedicated identity creates a clear access boundary. Grant only required verbs 
 
 ## system-design-07 — System Design
 
-Scheduled: 2027-02-27, 02:00 IST
+Scheduled: 2027-01-23, 02:00 IST
 
 ### Caption
 
@@ -983,7 +983,7 @@ The transactional outbox commits the business state and an event record atomical
 
 ## fde-07 — FDE
 
-Scheduled: 2027-02-28, 02:00 IST
+Scheduled: 2027-01-24, 02:00 IST
 
 ### Caption
 
@@ -1021,7 +1021,7 @@ Define task categories, expected outputs, refusal cases and business consequence
 
 ## dsa-07 — DSA
 
-Scheduled: 2027-03-03, 02:00 IST
+Scheduled: 2027-01-25, 02:00 IST
 
 ### Caption
 
@@ -1059,7 +1059,7 @@ Track a left boundary and each character’s last index. When a repeated charact
 
 ## devsecops-08 — DevSecOps
 
-Scheduled: 2027-03-06, 02:00 IST
+Scheduled: 2027-01-26, 02:00 IST
 
 ### Caption
 
@@ -1097,7 +1097,7 @@ Separate untrusted validation from trusted release jobs. Do not expose secrets o
 
 ## system-design-08 — System Design
 
-Scheduled: 2027-03-07, 02:00 IST
+Scheduled: 2027-01-27, 02:00 IST
 
 ### Caption
 
@@ -1135,7 +1135,7 @@ Bound the number of in-flight operations and how long callers can wait. A pool l
 
 ## fde-08 — FDE
 
-Scheduled: 2027-03-10, 02:00 IST
+Scheduled: 2027-01-28, 02:00 IST
 
 ### Caption
 
@@ -1173,7 +1173,7 @@ Confirm field meaning, ownership and join assumptions before evaluating a model.
 
 ## dsa-08 — DSA
 
-Scheduled: 2027-03-13, 02:00 IST
+Scheduled: 2027-01-29, 02:00 IST
 
 ### Caption
 
@@ -1211,7 +1211,7 @@ Sorting places potentially overlapping intervals next to each other. During the 
 
 ## devsecops-09 — DevSecOps
 
-Scheduled: 2027-03-14, 02:00 IST
+Scheduled: 2027-01-30, 02:00 IST
 
 ### Caption
 
@@ -1249,7 +1249,7 @@ A reviewed exception should describe exposure and business need, identify an acc
 
 ## system-design-09 — System Design
 
-Scheduled: 2027-03-17, 02:00 IST
+Scheduled: 2027-01-31, 02:00 IST
 
 ### Caption
 
@@ -1287,7 +1287,7 @@ Per-tenant limits isolate consumption while a global limit protects total capaci
 
 ## fde-09 — FDE
 
-Scheduled: 2027-03-20, 02:00 IST
+Scheduled: 2027-02-01, 02:00 IST
 
 ### Caption
 
@@ -1325,7 +1325,7 @@ Authorization belongs in the retrieval and tool boundary, using the caller’s p
 
 ## dsa-09 — DSA
 
-Scheduled: 2027-03-21, 02:00 IST
+Scheduled: 2027-02-02, 02:00 IST
 
 ### Caption
 
@@ -1363,7 +1363,7 @@ Compute in-degrees, enqueue zero-in-degree tasks and remove their outgoing edges
 
 ## devsecops-10 — DevSecOps
 
-Scheduled: 2027-03-24, 02:00 IST
+Scheduled: 2027-02-03, 02:00 IST
 
 ### Caption
 
@@ -1401,7 +1401,7 @@ Scheduled plans compare managed configuration and current state to surface unexp
 
 ## system-design-10 — System Design
 
-Scheduled: 2027-03-27, 02:00 IST
+Scheduled: 2027-02-04, 02:00 IST
 
 ### Caption
 
@@ -1439,7 +1439,7 @@ Introduce a compatible schema change, deploy code that tolerates the transition,
 
 ## fde-10 — FDE
 
-Scheduled: 2027-03-28, 02:00 IST
+Scheduled: 2027-02-05, 02:00 IST
 
 ### Caption
 
@@ -1477,7 +1477,7 @@ A timeout leaves the outcome uncertain. Establish idempotency or deduplication w
 
 ## dsa-10 — DSA
 
-Scheduled: 2027-03-31, 02:00 IST
+Scheduled: 2027-02-06, 02:00 IST
 
 ### Caption
 
@@ -1515,7 +1515,7 @@ DSU tracks connected components. If find(u) equals find(v), adding an undirected
 
 ## devsecops-11 — DevSecOps
 
-Scheduled: 2027-04-03, 02:00 IST
+Scheduled: 2027-02-07, 02:00 IST
 
 ### Caption
 
@@ -1553,7 +1553,7 @@ An emergency path should be designed and tested before an incident. Use named id
 
 ## system-design-11 — System Design
 
-Scheduled: 2027-04-04, 02:00 IST
+Scheduled: 2027-02-08, 02:00 IST
 
 ### Caption
 
@@ -1591,7 +1591,7 @@ Use the caller’s remaining time budget to bound downstream calls, queues and r
 
 ## fde-11 — FDE
 
-Scheduled: 2027-04-07, 02:00 IST
+Scheduled: 2027-02-09, 02:00 IST
 
 ### Caption
 
@@ -1629,7 +1629,7 @@ Technical quality is only one condition for value. Observe real usage, identify 
 
 ## dsa-11 — DSA
 
-Scheduled: 2027-04-10, 02:00 IST
+Scheduled: 2027-02-10, 02:00 IST
 
 ### Caption
 
@@ -1667,7 +1667,7 @@ For each prefix sum S, count earlier prefixes equal to S minus target. Seed the 
 
 ## devsecops-12 — DevSecOps
 
-Scheduled: 2027-04-11, 02:00 IST
+Scheduled: 2027-02-11, 02:00 IST
 
 ### Caption
 
@@ -1705,7 +1705,7 @@ Design logs around the evidence required: actor, action, resource, time and outc
 
 ## system-design-12 — System Design
 
-Scheduled: 2027-04-14, 02:00 IST
+Scheduled: 2027-02-12, 02:00 IST
 
 ### Caption
 
@@ -1743,7 +1743,7 @@ Capacity is limited by the busiest partition, not just total cluster size. Consi
 
 ## fde-12 — FDE
 
-Scheduled: 2027-04-17, 02:00 IST
+Scheduled: 2027-02-13, 02:00 IST
 
 ### Caption
 
@@ -1781,7 +1781,7 @@ Scale through observable stages. Define which metrics permit expansion, which co
 
 ## dsa-12 — DSA
 
-Scheduled: 2027-04-18, 02:00 IST
+Scheduled: 2027-02-14, 02:00 IST
 
 ### Caption
 

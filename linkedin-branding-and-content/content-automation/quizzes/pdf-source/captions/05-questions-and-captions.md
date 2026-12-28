@@ -8,7 +8,7 @@ Related-topic adaptations. Shared scenario patterns and scheduled dates are iden
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-08-08 02:00 IST
+**Publication:** 2028-02-10 02:00 IST
 
 ### Caption
 
@@ -53,7 +53,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-08-11 02:00 IST
+**Publication:** 2028-02-11 02:00 IST
 
 ### Caption
 
@@ -98,7 +98,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-08-12 02:00 IST
+**Publication:** 2028-02-12 02:00 IST
 
 ### Caption
 
@@ -143,7 +143,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-state`
 
-**Publication:** 2029-08-15 02:00 IST
+**Publication:** 2028-02-13 02:00 IST
 
 ### Caption
 
@@ -188,7 +188,7 @@ State maps configuration addresses to managed objects and can contain sensitive 
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-plan`
 
-**Publication:** 2029-08-18 02:00 IST
+**Publication:** 2028-02-14 02:00 IST
 
 ### Caption
 
@@ -233,7 +233,7 @@ A plan describes proposed changes under current configuration and state; reviewe
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-plan`
 
-**Publication:** 2029-08-19 02:00 IST
+**Publication:** 2028-02-15 02:00 IST
 
 ### Caption
 
@@ -278,7 +278,7 @@ A plan describes proposed changes under current configuration and state; reviewe
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-plan`
 
-**Publication:** 2029-08-22 02:00 IST
+**Publication:** 2028-02-16 02:00 IST
 
 ### Caption
 
@@ -323,7 +323,7 @@ A plan describes proposed changes under current configuration and state; reviewe
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-plan`
 
-**Publication:** 2029-08-25 02:00 IST
+**Publication:** 2028-02-17 02:00 IST
 
 ### Caption
 
@@ -368,7 +368,7 @@ A plan describes proposed changes under current configuration and state; reviewe
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-08-26 02:00 IST
+**Publication:** 2028-02-18 02:00 IST
 
 ### Caption
 
@@ -413,7 +413,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-08-29 02:00 IST
+**Publication:** 2028-02-19 02:00 IST
 
 ### Caption
 
@@ -458,7 +458,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-state`
 
-**Publication:** 2029-09-01 02:00 IST
+**Publication:** 2028-02-20 02:00 IST
 
 ### Caption
 
@@ -503,7 +503,7 @@ State maps configuration addresses to managed objects and can contain sensitive 
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-state`
 
-**Publication:** 2029-09-02 02:00 IST
+**Publication:** 2028-02-21 02:00 IST
 
 ### Caption
 
@@ -548,7 +548,7 @@ State maps configuration addresses to managed objects and can contain sensitive 
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-state`
 
-**Publication:** 2029-09-05 02:00 IST
+**Publication:** 2028-02-22 02:00 IST
 
 ### Caption
 
@@ -593,7 +593,7 @@ State maps configuration addresses to managed objects and can contain sensitive 
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-09-08 02:00 IST
+**Publication:** 2028-02-23 02:00 IST
 
 ### Caption
 
@@ -638,7 +638,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-09-09 02:00 IST
+**Publication:** 2028-02-24 02:00 IST
 
 ### Caption
 
@@ -683,7 +683,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-09-12 02:00 IST
+**Publication:** 2028-02-25 02:00 IST
 
 ### Caption
 
@@ -728,7 +728,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-09-15 02:00 IST
+**Publication:** 2028-02-26 02:00 IST
 
 ### Caption
 
@@ -773,7 +773,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-09-16 02:00 IST
+**Publication:** 2028-02-27 02:00 IST
 
 ### Caption
 
@@ -818,7 +818,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-plan`
 
-**Publication:** 2029-09-19 02:00 IST
+**Publication:** 2028-02-28 02:00 IST
 
 ### Caption
 
@@ -863,7 +863,7 @@ A plan describes proposed changes under current configuration and state; reviewe
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-09-22 02:00 IST
+**Publication:** 2028-02-29 02:00 IST
 
 ### Caption
 
@@ -908,7 +908,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-plan`
 
-**Publication:** 2029-09-23 02:00 IST
+**Publication:** 2028-03-01 02:00 IST
 
 ### Caption
 
@@ -953,7 +953,7 @@ A plan describes proposed changes under current configuration and state; reviewe
 
 **Adaptation:** Related-topic scenario draft · pattern `testing-infra`
 
-**Publication:** 2029-09-26 02:00 IST
+**Publication:** 2028-03-02 02:00 IST
 
 ### Caption
 
@@ -998,7 +998,7 @@ Syntax and static checks cannot establish every runtime property. Combine review
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-09-29 02:00 IST
+**Publication:** 2028-03-03 02:00 IST
 
 ### Caption
 
@@ -1043,7 +1043,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-09-30 02:00 IST
+**Publication:** 2028-03-04 02:00 IST
 
 ### Caption
 
@@ -1088,7 +1088,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-10-03 02:00 IST
+**Publication:** 2028-03-05 02:00 IST
 
 ### Caption
 
@@ -1133,7 +1133,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-10-06 02:00 IST
+**Publication:** 2028-03-06 02:00 IST
 
 ### Caption
 
@@ -1178,7 +1178,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-state`
 
-**Publication:** 2029-10-07 02:00 IST
+**Publication:** 2028-03-07 02:00 IST
 
 ### Caption
 
@@ -1223,7 +1223,7 @@ State maps configuration addresses to managed objects and can contain sensitive 
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-plan`
 
-**Publication:** 2029-10-10 02:00 IST
+**Publication:** 2028-03-08 02:00 IST
 
 ### Caption
 
@@ -1268,7 +1268,7 @@ A plan describes proposed changes under current configuration and state; reviewe
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-plan`
 
-**Publication:** 2029-10-13 02:00 IST
+**Publication:** 2028-03-09 02:00 IST
 
 ### Caption
 
@@ -1313,7 +1313,7 @@ A plan describes proposed changes under current configuration and state; reviewe
 
 **Adaptation:** Related-topic scenario draft · pattern `policy`
 
-**Publication:** 2029-10-14 02:00 IST
+**Publication:** 2028-03-10 02:00 IST
 
 ### Caption
 
@@ -1358,7 +1358,7 @@ Policy enforcement requires a decision that affects resource admission or promot
 
 **Adaptation:** Related-topic scenario draft · pattern `policy`
 
-**Publication:** 2029-10-17 02:00 IST
+**Publication:** 2028-03-11 02:00 IST
 
 ### Caption
 
@@ -1403,7 +1403,7 @@ Policy enforcement requires a decision that affects resource admission or promot
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-10-20 02:00 IST
+**Publication:** 2028-03-12 02:00 IST
 
 ### Caption
 
@@ -1448,7 +1448,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-plan`
 
-**Publication:** 2029-10-21 02:00 IST
+**Publication:** 2028-03-13 02:00 IST
 
 ### Caption
 
@@ -1493,7 +1493,7 @@ A plan describes proposed changes under current configuration and state; reviewe
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-10-24 02:00 IST
+**Publication:** 2028-03-14 02:00 IST
 
 ### Caption
 
@@ -1538,7 +1538,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `testing-infra`
 
-**Publication:** 2029-10-27 02:00 IST
+**Publication:** 2028-03-15 02:00 IST
 
 ### Caption
 
@@ -1583,7 +1583,7 @@ Syntax and static checks cannot establish every runtime property. Combine review
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-10-28 02:00 IST
+**Publication:** 2028-03-16 02:00 IST
 
 ### Caption
 
@@ -1628,7 +1628,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `secrets`
 
-**Publication:** 2029-10-31 02:00 IST
+**Publication:** 2028-03-17 02:00 IST
 
 ### Caption
 
@@ -1673,7 +1673,7 @@ Rotation is an end-to-end process involving issuer, delivery, clients and revoca
 
 **Adaptation:** Related-topic scenario draft · pattern `secrets`
 
-**Publication:** 2029-11-03 02:00 IST
+**Publication:** 2028-03-18 02:00 IST
 
 ### Caption
 
@@ -1718,7 +1718,7 @@ Rotation is an end-to-end process involving issuer, delivery, clients and revoca
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-11-04 02:00 IST
+**Publication:** 2028-03-19 02:00 IST
 
 ### Caption
 
@@ -1763,7 +1763,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `testing-infra`
 
-**Publication:** 2029-11-07 02:00 IST
+**Publication:** 2028-03-20 02:00 IST
 
 ### Caption
 
@@ -1808,7 +1808,7 @@ Syntax and static checks cannot establish every runtime property. Combine review
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-11-10 02:00 IST
+**Publication:** 2028-03-21 02:00 IST
 
 ### Caption
 
@@ -1853,7 +1853,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-state`
 
-**Publication:** 2029-11-11 02:00 IST
+**Publication:** 2028-03-22 02:00 IST
 
 ### Caption
 
@@ -1898,7 +1898,7 @@ State maps configuration addresses to managed objects and can contain sensitive 
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-state`
 
-**Publication:** 2029-11-14 02:00 IST
+**Publication:** 2028-03-23 02:00 IST
 
 ### Caption
 
@@ -1943,7 +1943,7 @@ State maps configuration addresses to managed objects and can contain sensitive 
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2029-11-17 02:00 IST
+**Publication:** 2028-03-24 02:00 IST
 
 ### Caption
 
@@ -1988,7 +1988,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-state`
 
-**Publication:** 2029-11-18 02:00 IST
+**Publication:** 2028-03-25 02:00 IST
 
 ### Caption
 
@@ -2033,7 +2033,7 @@ State maps configuration addresses to managed objects and can contain sensitive 
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-plan`
 
-**Publication:** 2029-11-21 02:00 IST
+**Publication:** 2028-03-26 02:00 IST
 
 ### Caption
 
@@ -2078,7 +2078,7 @@ A plan describes proposed changes under current configuration and state; reviewe
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-plan`
 
-**Publication:** 2029-11-24 02:00 IST
+**Publication:** 2028-03-27 02:00 IST
 
 ### Caption
 
@@ -2123,7 +2123,7 @@ A plan describes proposed changes under current configuration and state; reviewe
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-plan`
 
-**Publication:** 2029-11-25 02:00 IST
+**Publication:** 2028-03-28 02:00 IST
 
 ### Caption
 
@@ -2168,7 +2168,7 @@ A plan describes proposed changes under current configuration and state; reviewe
 
 **Adaptation:** Related-topic scenario draft · pattern `testing-infra`
 
-**Publication:** 2029-11-28 02:00 IST
+**Publication:** 2028-03-29 02:00 IST
 
 ### Caption
 
@@ -2213,7 +2213,7 @@ Syntax and static checks cannot establish every runtime property. Combine review
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-12-01 02:00 IST
+**Publication:** 2028-03-30 02:00 IST
 
 ### Caption
 
@@ -2258,7 +2258,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-12-02 02:00 IST
+**Publication:** 2028-03-31 02:00 IST
 
 ### Caption
 
@@ -2303,7 +2303,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-12-05 02:00 IST
+**Publication:** 2028-04-01 02:00 IST
 
 ### Caption
 
@@ -2348,7 +2348,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-12-08 02:00 IST
+**Publication:** 2028-04-02 02:00 IST
 
 ### Caption
 
@@ -2393,7 +2393,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-12-09 02:00 IST
+**Publication:** 2028-04-03 02:00 IST
 
 ### Caption
 
@@ -2438,7 +2438,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `testing-infra`
 
-**Publication:** 2029-12-12 02:00 IST
+**Publication:** 2028-04-04 02:00 IST
 
 ### Caption
 
@@ -2483,7 +2483,7 @@ Syntax and static checks cannot establish every runtime property. Combine review
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-12-15 02:00 IST
+**Publication:** 2028-04-05 02:00 IST
 
 ### Caption
 
@@ -2528,7 +2528,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `supply-chain`
 
-**Publication:** 2029-12-16 02:00 IST
+**Publication:** 2028-04-06 02:00 IST
 
 ### Caption
 
@@ -2573,7 +2573,7 @@ Component inventories and scans help identify potentially affected artifacts. Pr
 
 **Adaptation:** Related-topic scenario draft · pattern `supply-chain`
 
-**Publication:** 2029-12-19 02:00 IST
+**Publication:** 2028-04-07 02:00 IST
 
 ### Caption
 
@@ -2618,7 +2618,7 @@ Component inventories and scans help identify potentially affected artifacts. Pr
 
 **Adaptation:** Related-topic scenario draft · pattern `supply-chain`
 
-**Publication:** 2029-12-22 02:00 IST
+**Publication:** 2028-04-08 02:00 IST
 
 ### Caption
 
@@ -2663,7 +2663,7 @@ Component inventories and scans help identify potentially affected artifacts. Pr
 
 **Adaptation:** Related-topic scenario draft · pattern `policy`
 
-**Publication:** 2029-12-23 02:00 IST
+**Publication:** 2028-04-09 02:00 IST
 
 ### Caption
 
@@ -2708,7 +2708,7 @@ Policy enforcement requires a decision that affects resource admission or promot
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-12-26 02:00 IST
+**Publication:** 2028-04-10 02:00 IST
 
 ### Caption
 
@@ -2753,7 +2753,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2029-12-29 02:00 IST
+**Publication:** 2028-04-11 02:00 IST
 
 ### Caption
 
@@ -2798,7 +2798,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `dr`
 
-**Publication:** 2029-12-30 02:00 IST
+**Publication:** 2028-04-12 02:00 IST
 
 ### Caption
 
@@ -2843,7 +2843,7 @@ Replication can copy unwanted changes and does not replace all backup needs. Rec
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-plan`
 
-**Publication:** 2030-01-02 02:00 IST
+**Publication:** 2028-04-13 02:00 IST
 
 ### Caption
 
@@ -2888,7 +2888,7 @@ A plan describes proposed changes under current configuration and state; reviewe
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2030-01-05 02:00 IST
+**Publication:** 2028-04-14 02:00 IST
 
 ### Caption
 
@@ -2933,7 +2933,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-plan`
 
-**Publication:** 2030-01-06 02:00 IST
+**Publication:** 2028-04-15 02:00 IST
 
 ### Caption
 
@@ -2978,7 +2978,7 @@ A plan describes proposed changes under current configuration and state; reviewe
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-plan`
 
-**Publication:** 2030-01-09 02:00 IST
+**Publication:** 2028-04-16 02:00 IST
 
 ### Caption
 
@@ -3023,7 +3023,7 @@ A plan describes proposed changes under current configuration and state; reviewe
 
 **Adaptation:** Related-topic scenario draft · pattern `compression`
 
-**Publication:** 2030-01-12 02:00 IST
+**Publication:** 2028-04-17 02:00 IST
 
 ### Caption
 
@@ -3068,7 +3068,7 @@ Quantization reduces numerical precision, while pruning removes selected weights
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-plan`
 
-**Publication:** 2030-01-13 02:00 IST
+**Publication:** 2028-04-18 02:00 IST
 
 ### Caption
 
@@ -3113,7 +3113,7 @@ A plan describes proposed changes under current configuration and state; reviewe
 
 **Adaptation:** Related-topic scenario draft · pattern `compression`
 
-**Publication:** 2030-01-16 02:00 IST
+**Publication:** 2028-04-19 02:00 IST
 
 ### Caption
 
@@ -3158,7 +3158,7 @@ Quantization reduces numerical precision, while pruning removes selected weights
 
 **Adaptation:** Related-topic scenario draft · pattern `finops`
 
-**Publication:** 2030-01-19 02:00 IST
+**Publication:** 2028-04-20 02:00 IST
 
 ### Caption
 
@@ -3203,7 +3203,7 @@ Cost reduction starts with allocation and measurement. Commitments suit predicta
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2030-01-20 02:00 IST
+**Publication:** 2028-04-21 02:00 IST
 
 ### Caption
 
@@ -3248,7 +3248,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2030-01-23 02:00 IST
+**Publication:** 2028-04-22 02:00 IST
 
 ### Caption
 
@@ -3293,7 +3293,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2030-01-26 02:00 IST
+**Publication:** 2028-04-23 02:00 IST
 
 ### Caption
 
@@ -3338,7 +3338,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2030-01-27 02:00 IST
+**Publication:** 2028-04-24 02:00 IST
 
 ### Caption
 
@@ -3383,7 +3383,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2030-01-30 02:00 IST
+**Publication:** 2028-04-25 02:00 IST
 
 ### Caption
 
@@ -3428,7 +3428,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2030-02-02 02:00 IST
+**Publication:** 2028-04-26 02:00 IST
 
 ### Caption
 
@@ -3473,7 +3473,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2030-02-03 02:00 IST
+**Publication:** 2028-04-27 02:00 IST
 
 ### Caption
 
@@ -3518,7 +3518,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2030-02-06 02:00 IST
+**Publication:** 2028-04-28 02:00 IST
 
 ### Caption
 
@@ -3563,7 +3563,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2030-02-09 02:00 IST
+**Publication:** 2028-04-29 02:00 IST
 
 ### Caption
 
@@ -3608,7 +3608,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-state`
 
-**Publication:** 2030-02-10 02:00 IST
+**Publication:** 2028-04-30 02:00 IST
 
 ### Caption
 
@@ -3653,7 +3653,7 @@ State maps configuration addresses to managed objects and can contain sensitive 
 
 **Adaptation:** Related-topic scenario draft · pattern `migration`
 
-**Publication:** 2030-02-13 02:00 IST
+**Publication:** 2028-05-01 02:00 IST
 
 ### Caption
 
@@ -3698,7 +3698,7 @@ Migrations change more than hosting. Validate data, networking, identity, depend
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2030-02-16 02:00 IST
+**Publication:** 2028-05-02 02:00 IST
 
 ### Caption
 
@@ -3743,7 +3743,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-state`
 
-**Publication:** 2030-02-17 02:00 IST
+**Publication:** 2028-05-03 02:00 IST
 
 ### Caption
 
@@ -3788,7 +3788,7 @@ State maps configuration addresses to managed objects and can contain sensitive 
 
 **Adaptation:** Related-topic scenario draft · pattern `policy`
 
-**Publication:** 2030-02-20 02:00 IST
+**Publication:** 2028-05-04 02:00 IST
 
 ### Caption
 
@@ -3833,7 +3833,7 @@ Policy enforcement requires a decision that affects resource admission or promot
 
 **Adaptation:** Related-topic scenario draft · pattern `policy`
 
-**Publication:** 2030-02-23 02:00 IST
+**Publication:** 2028-05-05 02:00 IST
 
 ### Caption
 
@@ -3878,7 +3878,7 @@ Policy enforcement requires a decision that affects resource admission or promot
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2030-02-24 02:00 IST
+**Publication:** 2028-05-06 02:00 IST
 
 ### Caption
 
@@ -3923,7 +3923,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-state`
 
-**Publication:** 2030-02-27 02:00 IST
+**Publication:** 2028-05-07 02:00 IST
 
 ### Caption
 
@@ -3968,7 +3968,7 @@ State maps configuration addresses to managed objects and can contain sensitive 
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2030-03-02 02:00 IST
+**Publication:** 2028-05-08 02:00 IST
 
 ### Caption
 
@@ -4013,7 +4013,7 @@ Modules enable reuse, but isolation also requires state, credentials and operati
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-structure`
 
-**Publication:** 2030-03-03 02:00 IST
+**Publication:** 2028-05-09 02:00 IST
 
 ### Caption
 

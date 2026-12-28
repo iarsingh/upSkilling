@@ -8,7 +8,7 @@ Related-topic adaptations. Shared scenario patterns and scheduled dates are iden
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-03-06 02:00 IST
+**Publication:** 2028-05-10 02:00 IST
 
 ### Caption
 
@@ -53,7 +53,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-03-09 02:00 IST
+**Publication:** 2028-05-11 02:00 IST
 
 ### Caption
 
@@ -98,7 +98,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-03-10 02:00 IST
+**Publication:** 2028-05-12 02:00 IST
 
 ### Caption
 
@@ -143,7 +143,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-prometheus`
 
-**Publication:** 2030-03-13 02:00 IST
+**Publication:** 2028-05-13 02:00 IST
 
 ### Caption
 
@@ -188,7 +188,7 @@ Prometheus fits this requirement because its role is collection and querying of 
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-grafana`
 
-**Publication:** 2030-03-16 02:00 IST
+**Publication:** 2028-05-14 02:00 IST
 
 ### Caption
 
@@ -233,7 +233,7 @@ Grafana fits this requirement because its role is visual exploration and dashboa
 
 **Adaptation:** Related-topic scenario draft · pattern `logging`
 
-**Publication:** 2030-03-17 02:00 IST
+**Publication:** 2028-05-15 02:00 IST
 
 ### Caption
 
@@ -278,7 +278,7 @@ Useful logging records actor, operation, time, outcome and correlation where app
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-loki`
 
-**Publication:** 2030-03-20 02:00 IST
+**Publication:** 2028-05-16 02:00 IST
 
 ### Caption
 
@@ -323,7 +323,7 @@ Loki fits this requirement because its role is log aggregation and querying with
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-opentelemetry`
 
-**Publication:** 2030-03-23 02:00 IST
+**Publication:** 2028-05-17 02:00 IST
 
 ### Caption
 
@@ -368,7 +368,7 @@ OpenTelemetry fits this requirement because its role is vendor-neutral APIs and 
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-jaeger`
 
-**Publication:** 2030-03-24 02:00 IST
+**Publication:** 2028-05-18 02:00 IST
 
 ### Caption
 
@@ -413,7 +413,7 @@ Jaeger fits this requirement because its role is analysis of distributed traces 
 
 **Adaptation:** Related-topic scenario draft · pattern `tracing`
 
-**Publication:** 2030-03-27 02:00 IST
+**Publication:** 2028-05-19 02:00 IST
 
 ### Caption
 
@@ -458,7 +458,7 @@ Distributed traces link spans through context propagation. Instrumentation needs
 
 **Adaptation:** Related-topic scenario draft · pattern `cardinality`
 
-**Publication:** 2030-03-30 02:00 IST
+**Publication:** 2028-05-20 02:00 IST
 
 ### Caption
 
@@ -503,7 +503,7 @@ Each distinct label combination creates a time series. Request identifiers can p
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-03-31 02:00 IST
+**Publication:** 2028-05-21 02:00 IST
 
 ### Caption
 
@@ -548,7 +548,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-node-exporter`
 
-**Publication:** 2030-04-03 02:00 IST
+**Publication:** 2028-05-22 02:00 IST
 
 ### Caption
 
@@ -593,7 +593,7 @@ node_exporter fits this requirement because its role is export of host operating
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-kube-state-metrics`
 
-**Publication:** 2030-04-06 02:00 IST
+**Publication:** 2028-05-23 02:00 IST
 
 ### Caption
 
@@ -638,7 +638,7 @@ kube-state-metrics fits this requirement because its role is metrics representin
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-alertmanager`
 
-**Publication:** 2030-04-07 02:00 IST
+**Publication:** 2028-05-24 02:00 IST
 
 ### Caption
 
@@ -683,7 +683,7 @@ Alertmanager fits this requirement because its role is routing, grouping and man
 
 **Adaptation:** Related-topic scenario draft · pattern `routing`
 
-**Publication:** 2030-04-10 02:00 IST
+**Publication:** 2028-05-25 02:00 IST
 
 ### Caption
 
@@ -728,7 +728,7 @@ Name resolution, routing, transport reachability and application responses are s
 
 **Adaptation:** Related-topic scenario draft · pattern `latency-debug`
 
-**Publication:** 2030-04-13 02:00 IST
+**Publication:** 2028-05-26 02:00 IST
 
 ### Caption
 
@@ -773,7 +773,7 @@ Temporal correlation helps form hypotheses but is not proof of causation. Trace 
 
 **Adaptation:** Related-topic scenario draft · pattern `logging`
 
-**Publication:** 2030-04-14 02:00 IST
+**Publication:** 2028-05-27 02:00 IST
 
 ### Caption
 
@@ -818,7 +818,7 @@ Useful logging records actor, operation, time, outcome and correlation where app
 
 **Adaptation:** Related-topic scenario draft · pattern `tracing`
 
-**Publication:** 2030-04-17 02:00 IST
+**Publication:** 2028-05-28 02:00 IST
 
 ### Caption
 
@@ -863,7 +863,7 @@ Distributed traces link spans through context propagation. Instrumentation needs
 
 **Adaptation:** Related-topic scenario draft · pattern `slo`
 
-**Publication:** 2030-04-20 02:00 IST
+**Publication:** 2028-05-29 02:00 IST
 
 ### Caption
 
@@ -908,7 +908,7 @@ An SLI measures a defined aspect of service behavior; an SLO sets a target over 
 
 **Adaptation:** Related-topic scenario draft · pattern `slo`
 
-**Publication:** 2030-04-21 02:00 IST
+**Publication:** 2028-05-30 02:00 IST
 
 ### Caption
 
@@ -953,7 +953,7 @@ An SLI measures a defined aspect of service behavior; an SLO sets a target over 
 
 **Adaptation:** Related-topic scenario draft · pattern `slo`
 
-**Publication:** 2030-04-24 02:00 IST
+**Publication:** 2028-05-31 02:00 IST
 
 ### Caption
 
@@ -998,7 +998,7 @@ An SLI measures a defined aspect of service behavior; an SLO sets a target over 
 
 **Adaptation:** Related-topic scenario draft · pattern `slo`
 
-**Publication:** 2030-04-27 02:00 IST
+**Publication:** 2028-06-01 02:00 IST
 
 ### Caption
 
@@ -1043,7 +1043,7 @@ An SLI measures a defined aspect of service behavior; an SLO sets a target over 
 
 **Adaptation:** Related-topic scenario draft · pattern `slo`
 
-**Publication:** 2030-04-28 02:00 IST
+**Publication:** 2028-06-02 02:00 IST
 
 ### Caption
 
@@ -1088,7 +1088,7 @@ An SLI measures a defined aspect of service behavior; an SLO sets a target over 
 
 **Adaptation:** Related-topic scenario draft · pattern `slo`
 
-**Publication:** 2030-05-01 02:00 IST
+**Publication:** 2028-06-03 02:00 IST
 
 ### Caption
 
@@ -1133,7 +1133,7 @@ An SLI measures a defined aspect of service behavior; an SLO sets a target over 
 
 **Adaptation:** Related-topic scenario draft · pattern `slo`
 
-**Publication:** 2030-05-04 02:00 IST
+**Publication:** 2028-06-04 02:00 IST
 
 ### Caption
 
@@ -1178,7 +1178,7 @@ An SLI measures a defined aspect of service behavior; an SLO sets a target over 
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-05-05 02:00 IST
+**Publication:** 2028-06-05 02:00 IST
 
 ### Caption
 
@@ -1223,7 +1223,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-05-08 02:00 IST
+**Publication:** 2028-06-06 02:00 IST
 
 ### Caption
 
@@ -1268,7 +1268,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-05-11 02:00 IST
+**Publication:** 2028-06-07 02:00 IST
 
 ### Caption
 
@@ -1313,7 +1313,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `tracing`
 
-**Publication:** 2030-05-12 02:00 IST
+**Publication:** 2028-06-08 02:00 IST
 
 ### Caption
 
@@ -1358,7 +1358,7 @@ Distributed traces link spans through context propagation. Instrumentation needs
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-fluentd`
 
-**Publication:** 2030-05-15 02:00 IST
+**Publication:** 2028-06-09 02:00 IST
 
 ### Caption
 
@@ -1403,7 +1403,7 @@ Fluentd fits this requirement because its role is collection, transformation and
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-fluent-bit`
 
-**Publication:** 2030-05-18 02:00 IST
+**Publication:** 2028-06-10 02:00 IST
 
 ### Caption
 
@@ -1448,7 +1448,7 @@ Fluent Bit fits this requirement because its role is lightweight telemetry colle
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-filebeat`
 
-**Publication:** 2030-05-19 02:00 IST
+**Publication:** 2028-06-11 02:00 IST
 
 ### Caption
 
@@ -1493,7 +1493,7 @@ Filebeat fits this requirement because its role is shipping log events from conf
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-logstash`
 
-**Publication:** 2030-05-22 02:00 IST
+**Publication:** 2028-06-12 02:00 IST
 
 ### Caption
 
@@ -1538,7 +1538,7 @@ Logstash fits this requirement because its role is server-side event processing 
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-kibana`
 
-**Publication:** 2030-05-25 02:00 IST
+**Publication:** 2028-06-13 02:00 IST
 
 ### Caption
 
@@ -1583,7 +1583,7 @@ Kibana fits this requirement because its role is exploration and visualization o
 
 **Adaptation:** Related-topic scenario draft · pattern `logging`
 
-**Publication:** 2030-05-26 02:00 IST
+**Publication:** 2028-06-14 02:00 IST
 
 ### Caption
 
@@ -1628,7 +1628,7 @@ Useful logging records actor, operation, time, outcome and correlation where app
 
 **Adaptation:** Related-topic scenario draft · pattern `latency-debug`
 
-**Publication:** 2030-05-29 02:00 IST
+**Publication:** 2028-06-15 02:00 IST
 
 ### Caption
 
@@ -1673,7 +1673,7 @@ Temporal correlation helps form hypotheses but is not proof of causation. Trace 
 
 **Adaptation:** Related-topic scenario draft · pattern `cardinality`
 
-**Publication:** 2030-06-01 02:00 IST
+**Publication:** 2028-06-16 02:00 IST
 
 ### Caption
 
@@ -1718,7 +1718,7 @@ Each distinct label combination creates a time series. Request identifiers can p
 
 **Adaptation:** Related-topic scenario draft · pattern `percentile`
 
-**Publication:** 2030-06-02 02:00 IST
+**Publication:** 2028-06-17 02:00 IST
 
 ### Caption
 
@@ -1763,7 +1763,7 @@ Quantiles generally cannot be averaged to obtain an aggregate quantile. Compatib
 
 **Adaptation:** Related-topic scenario draft · pattern `percentile`
 
-**Publication:** 2030-06-05 02:00 IST
+**Publication:** 2028-06-18 02:00 IST
 
 ### Caption
 
@@ -1808,7 +1808,7 @@ Quantiles generally cannot be averaged to obtain an aggregate quantile. Compatib
 
 **Adaptation:** Related-topic scenario draft · pattern `percentile`
 
-**Publication:** 2030-06-08 02:00 IST
+**Publication:** 2028-06-19 02:00 IST
 
 ### Caption
 
@@ -1853,7 +1853,7 @@ Quantiles generally cannot be averaged to obtain an aggregate quantile. Compatib
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-06-09 02:00 IST
+**Publication:** 2028-06-20 02:00 IST
 
 ### Caption
 
@@ -1898,7 +1898,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `alerts`
 
-**Publication:** 2030-06-12 02:00 IST
+**Publication:** 2028-06-21 02:00 IST
 
 ### Caption
 
@@ -1943,7 +1943,7 @@ Alerts should drive a concrete action. Duration, grouping, suppression and sever
 
 **Adaptation:** Related-topic scenario draft · pattern `alerts`
 
-**Publication:** 2030-06-15 02:00 IST
+**Publication:** 2028-06-22 02:00 IST
 
 ### Caption
 
@@ -1988,7 +1988,7 @@ Alerts should drive a concrete action. Duration, grouping, suppression and sever
 
 **Adaptation:** Related-topic scenario draft · pattern `latency-debug`
 
-**Publication:** 2030-06-16 02:00 IST
+**Publication:** 2028-06-23 02:00 IST
 
 ### Caption
 
@@ -2033,7 +2033,7 @@ Temporal correlation helps form hypotheses but is not proof of causation. Trace 
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-06-19 02:00 IST
+**Publication:** 2028-06-24 02:00 IST
 
 ### Caption
 
@@ -2078,7 +2078,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-06-22 02:00 IST
+**Publication:** 2028-06-25 02:00 IST
 
 ### Caption
 
@@ -2123,7 +2123,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `tracing`
 
-**Publication:** 2030-06-23 02:00 IST
+**Publication:** 2028-06-26 02:00 IST
 
 ### Caption
 
@@ -2168,7 +2168,7 @@ Distributed traces link spans through context propagation. Instrumentation needs
 
 **Adaptation:** Related-topic scenario draft · pattern `tracing`
 
-**Publication:** 2030-06-26 02:00 IST
+**Publication:** 2028-06-27 02:00 IST
 
 ### Caption
 
@@ -2213,7 +2213,7 @@ Distributed traces link spans through context propagation. Instrumentation needs
 
 **Adaptation:** Related-topic scenario draft · pattern `tracing`
 
-**Publication:** 2030-06-29 02:00 IST
+**Publication:** 2028-06-28 02:00 IST
 
 ### Caption
 
@@ -2258,7 +2258,7 @@ Distributed traces link spans through context propagation. Instrumentation needs
 
 **Adaptation:** Related-topic scenario draft · pattern `logging`
 
-**Publication:** 2030-06-30 02:00 IST
+**Publication:** 2028-06-29 02:00 IST
 
 ### Caption
 
@@ -2303,7 +2303,7 @@ Useful logging records actor, operation, time, outcome and correlation where app
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2030-07-03 02:00 IST
+**Publication:** 2028-06-30 02:00 IST
 
 ### Caption
 
@@ -2348,7 +2348,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `tracing`
 
-**Publication:** 2030-07-06 02:00 IST
+**Publication:** 2028-07-01 02:00 IST
 
 ### Caption
 
@@ -2393,7 +2393,7 @@ Distributed traces link spans through context propagation. Instrumentation needs
 
 **Adaptation:** Related-topic scenario draft · pattern `tracing`
 
-**Publication:** 2030-07-07 02:00 IST
+**Publication:** 2028-07-02 02:00 IST
 
 ### Caption
 
@@ -2438,7 +2438,7 @@ Distributed traces link spans through context propagation. Instrumentation needs
 
 **Adaptation:** Related-topic scenario draft · pattern `alerts`
 
-**Publication:** 2030-07-10 02:00 IST
+**Publication:** 2028-07-03 02:00 IST
 
 ### Caption
 
@@ -2483,7 +2483,7 @@ Alerts should drive a concrete action. Duration, grouping, suppression and sever
 
 **Adaptation:** Related-topic scenario draft · pattern `logging`
 
-**Publication:** 2030-07-13 02:00 IST
+**Publication:** 2028-07-04 02:00 IST
 
 ### Caption
 
@@ -2528,7 +2528,7 @@ Useful logging records actor, operation, time, outcome and correlation where app
 
 **Adaptation:** Related-topic scenario draft · pattern `logging`
 
-**Publication:** 2030-07-14 02:00 IST
+**Publication:** 2028-07-05 02:00 IST
 
 ### Caption
 
@@ -2573,7 +2573,7 @@ Useful logging records actor, operation, time, outcome and correlation where app
 
 **Adaptation:** Related-topic scenario draft · pattern `logging`
 
-**Publication:** 2030-07-17 02:00 IST
+**Publication:** 2028-07-06 02:00 IST
 
 ### Caption
 
@@ -2618,7 +2618,7 @@ Useful logging records actor, operation, time, outcome and correlation where app
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-07-20 02:00 IST
+**Publication:** 2028-07-07 02:00 IST
 
 ### Caption
 
@@ -2663,7 +2663,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-07-21 02:00 IST
+**Publication:** 2028-07-08 02:00 IST
 
 ### Caption
 
@@ -2708,7 +2708,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-07-24 02:00 IST
+**Publication:** 2028-07-09 02:00 IST
 
 ### Caption
 
@@ -2753,7 +2753,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `slo`
 
-**Publication:** 2030-07-27 02:00 IST
+**Publication:** 2028-07-10 02:00 IST
 
 ### Caption
 
@@ -2798,7 +2798,7 @@ An SLI measures a defined aspect of service behavior; an SLO sets a target over 
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2030-07-28 02:00 IST
+**Publication:** 2028-07-11 02:00 IST
 
 ### Caption
 
@@ -2843,7 +2843,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `alerts`
 
-**Publication:** 2030-07-31 02:00 IST
+**Publication:** 2028-07-12 02:00 IST
 
 ### Caption
 
@@ -2888,7 +2888,7 @@ Alerts should drive a concrete action. Duration, grouping, suppression and sever
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2030-08-03 02:00 IST
+**Publication:** 2028-07-13 02:00 IST
 
 ### Caption
 
@@ -2933,7 +2933,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-08-04 02:00 IST
+**Publication:** 2028-07-14 02:00 IST
 
 ### Caption
 
@@ -2978,7 +2978,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `alerts`
 
-**Publication:** 2030-08-07 02:00 IST
+**Publication:** 2028-07-15 02:00 IST
 
 ### Caption
 
@@ -3023,7 +3023,7 @@ Alerts should drive a concrete action. Duration, grouping, suppression and sever
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-08-10 02:00 IST
+**Publication:** 2028-07-16 02:00 IST
 
 ### Caption
 
@@ -3068,7 +3068,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-monitor`
 
-**Publication:** 2030-08-11 02:00 IST
+**Publication:** 2028-07-17 02:00 IST
 
 ### Caption
 
@@ -3113,7 +3113,7 @@ System health and predictive quality are different dimensions. Join predictions 
 
 **Adaptation:** Related-topic scenario draft · pattern `alerts`
 
-**Publication:** 2030-08-14 02:00 IST
+**Publication:** 2028-07-18 02:00 IST
 
 ### Caption
 
@@ -3158,7 +3158,7 @@ Alerts should drive a concrete action. Duration, grouping, suppression and sever
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-08-17 02:00 IST
+**Publication:** 2028-07-19 02:00 IST
 
 ### Caption
 
@@ -3203,7 +3203,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-08-18 02:00 IST
+**Publication:** 2028-07-20 02:00 IST
 
 ### Caption
 
@@ -3248,7 +3248,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-08-21 02:00 IST
+**Publication:** 2028-07-21 02:00 IST
 
 ### Caption
 
@@ -3293,7 +3293,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `percentile`
 
-**Publication:** 2030-08-24 02:00 IST
+**Publication:** 2028-07-22 02:00 IST
 
 ### Caption
 
@@ -3338,7 +3338,7 @@ Quantiles generally cannot be averaged to obtain an aggregate quantile. Compatib
 
 **Adaptation:** Related-topic scenario draft · pattern `percentile`
 
-**Publication:** 2030-08-25 02:00 IST
+**Publication:** 2028-07-23 02:00 IST
 
 ### Caption
 
@@ -3383,7 +3383,7 @@ Quantiles generally cannot be averaged to obtain an aggregate quantile. Compatib
 
 **Adaptation:** Related-topic scenario draft · pattern `logging`
 
-**Publication:** 2030-08-28 02:00 IST
+**Publication:** 2028-07-24 02:00 IST
 
 ### Caption
 
@@ -3428,7 +3428,7 @@ Useful logging records actor, operation, time, outcome and correlation where app
 
 **Adaptation:** Related-topic scenario draft · pattern `logging`
 
-**Publication:** 2030-08-31 02:00 IST
+**Publication:** 2028-07-25 02:00 IST
 
 ### Caption
 
@@ -3473,7 +3473,7 @@ Useful logging records actor, operation, time, outcome and correlation where app
 
 **Adaptation:** Related-topic scenario draft · pattern `latency-debug`
 
-**Publication:** 2030-09-01 02:00 IST
+**Publication:** 2028-07-26 02:00 IST
 
 ### Caption
 
@@ -3518,7 +3518,7 @@ Temporal correlation helps form hypotheses but is not proof of causation. Trace 
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-09-04 02:00 IST
+**Publication:** 2028-07-27 02:00 IST
 
 ### Caption
 
@@ -3563,7 +3563,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `tracing`
 
-**Publication:** 2030-09-07 02:00 IST
+**Publication:** 2028-07-28 02:00 IST
 
 ### Caption
 
@@ -3608,7 +3608,7 @@ Distributed traces link spans through context propagation. Instrumentation needs
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-09-08 02:00 IST
+**Publication:** 2028-07-29 02:00 IST
 
 ### Caption
 
@@ -3653,7 +3653,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-09-11 02:00 IST
+**Publication:** 2028-07-30 02:00 IST
 
 ### Caption
 
@@ -3698,7 +3698,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-09-14 02:00 IST
+**Publication:** 2028-07-31 02:00 IST
 
 ### Caption
 
@@ -3743,7 +3743,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-09-15 02:00 IST
+**Publication:** 2028-08-01 02:00 IST
 
 ### Caption
 
@@ -3788,7 +3788,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-09-18 02:00 IST
+**Publication:** 2028-08-02 02:00 IST
 
 ### Caption
 
@@ -3833,7 +3833,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-09-21 02:00 IST
+**Publication:** 2028-08-03 02:00 IST
 
 ### Caption
 
@@ -3878,7 +3878,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `alerts`
 
-**Publication:** 2030-09-22 02:00 IST
+**Publication:** 2028-08-04 02:00 IST
 
 ### Caption
 
@@ -3923,7 +3923,7 @@ Alerts should drive a concrete action. Duration, grouping, suppression and sever
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-09-25 02:00 IST
+**Publication:** 2028-08-05 02:00 IST
 
 ### Caption
 
@@ -3968,7 +3968,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `alerts`
 
-**Publication:** 2030-09-28 02:00 IST
+**Publication:** 2028-08-06 02:00 IST
 
 ### Caption
 
@@ -4013,7 +4013,7 @@ Alerts should drive a concrete action. Duration, grouping, suppression and sever
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2030-09-29 02:00 IST
+**Publication:** 2028-08-07 02:00 IST
 
 ### Caption
 

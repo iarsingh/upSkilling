@@ -8,7 +8,7 @@ Related-topic adaptations. Shared scenario patterns and scheduled dates are iden
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-process`
 
-**Publication:** 2031-06-15 02:00 IST
+**Publication:** 2028-11-26 02:00 IST
 
 ### Caption
 
@@ -53,7 +53,7 @@ System state, process status and logs help distinguish startup configuration, pe
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-process`
 
-**Publication:** 2031-06-18 02:00 IST
+**Publication:** 2028-11-27 02:00 IST
 
 ### Caption
 
@@ -98,7 +98,7 @@ System state, process status and logs help distinguish startup configuration, pe
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-systemd`
 
-**Publication:** 2031-06-21 02:00 IST
+**Publication:** 2028-11-28 02:00 IST
 
 ### Caption
 
@@ -143,7 +143,7 @@ systemd fits this requirement because its role is service and system management 
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-journald`
 
-**Publication:** 2031-06-22 02:00 IST
+**Publication:** 2028-11-29 02:00 IST
 
 ### Caption
 
@@ -188,7 +188,7 @@ journald fits this requirement because its role is collection and querying of sy
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-cron`
 
-**Publication:** 2031-06-25 02:00 IST
+**Publication:** 2028-11-30 02:00 IST
 
 ### Caption
 
@@ -233,7 +233,7 @@ cron fits this requirement because its role is execution of scheduled commands i
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-access`
 
-**Publication:** 2031-06-28 02:00 IST
+**Publication:** 2028-12-01 02:00 IST
 
 ### Caption
 
@@ -278,7 +278,7 @@ Unix permissions depend on the accessing identity, file mode, directory traversa
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-chmod`
 
-**Publication:** 2031-06-29 02:00 IST
+**Publication:** 2028-12-02 02:00 IST
 
 ### Caption
 
@@ -323,7 +323,7 @@ chmod fits this requirement because its role is changes to Unix file mode permis
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-chown`
 
-**Publication:** 2031-07-02 02:00 IST
+**Publication:** 2028-12-03 02:00 IST
 
 ### Caption
 
@@ -368,7 +368,7 @@ chown fits this requirement because its role is changes to file owner or group o
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-sudo`
 
-**Publication:** 2031-07-05 02:00 IST
+**Publication:** 2028-12-04 02:00 IST
 
 ### Caption
 
@@ -413,7 +413,7 @@ sudo fits this requirement because its role is controlled execution of commands 
 
 **Adaptation:** Related-topic scenario draft · pattern `tls`
 
-**Publication:** 2031-07-06 02:00 IST
+**Publication:** 2028-12-05 02:00 IST
 
 ### Caption
 
@@ -458,7 +458,7 @@ Encrypted transport and peer authentication are related but distinct. Certificat
 
 **Adaptation:** Related-topic scenario draft · pattern `tls`
 
-**Publication:** 2031-07-09 02:00 IST
+**Publication:** 2028-12-06 02:00 IST
 
 ### Caption
 
@@ -503,7 +503,7 @@ Encrypted transport and peer authentication are related but distinct. Certificat
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-rsync`
 
-**Publication:** 2031-07-12 02:00 IST
+**Publication:** 2028-12-07 02:00 IST
 
 ### Caption
 
@@ -548,7 +548,7 @@ rsync fits this requirement because its role is synchronizing files with support
 
 **Adaptation:** Related-topic scenario draft · pattern `dns`
 
-**Publication:** 2031-07-13 02:00 IST
+**Publication:** 2028-12-08 02:00 IST
 
 ### Caption
 
@@ -593,7 +593,7 @@ Split-horizon DNS can intentionally return different answers by network context.
 
 **Adaptation:** Related-topic scenario draft · pattern `routing`
 
-**Publication:** 2031-07-16 02:00 IST
+**Publication:** 2028-12-09 02:00 IST
 
 ### Caption
 
@@ -638,7 +638,7 @@ Name resolution, routing, transport reachability and application responses are s
 
 **Adaptation:** Related-topic scenario draft · pattern `routing`
 
-**Publication:** 2031-07-19 02:00 IST
+**Publication:** 2028-12-10 02:00 IST
 
 ### Caption
 
@@ -683,7 +683,7 @@ Name resolution, routing, transport reachability and application responses are s
 
 **Adaptation:** Related-topic scenario draft · pattern `tls`
 
-**Publication:** 2031-07-20 02:00 IST
+**Publication:** 2028-12-11 02:00 IST
 
 ### Caption
 
@@ -728,7 +728,7 @@ Encrypted transport and peer authentication are related but distinct. Certificat
 
 **Adaptation:** Related-topic scenario draft · pattern `tls`
 
-**Publication:** 2031-07-23 02:00 IST
+**Publication:** 2028-12-12 02:00 IST
 
 ### Caption
 
@@ -773,7 +773,7 @@ Encrypted transport and peer authentication are related but distinct. Certificat
 
 **Adaptation:** Related-topic scenario draft · pattern `tls`
 
-**Publication:** 2031-07-26 02:00 IST
+**Publication:** 2028-12-13 02:00 IST
 
 ### Caption
 
@@ -818,7 +818,7 @@ Encrypted transport and peer authentication are related but distinct. Certificat
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-edge`
 
-**Publication:** 2031-07-27 02:00 IST
+**Publication:** 2028-12-14 02:00 IST
 
 ### Caption
 
@@ -863,7 +863,7 @@ Load balancing distributes traffic; filtering, caching, throttling and authoriza
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-edge`
 
-**Publication:** 2031-07-30 02:00 IST
+**Publication:** 2028-12-15 02:00 IST
 
 ### Caption
 
@@ -908,7 +908,7 @@ Load balancing distributes traffic; filtering, caching, throttling and authoriza
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-edge`
 
-**Publication:** 2031-08-02 02:00 IST
+**Publication:** 2028-12-16 02:00 IST
 
 ### Caption
 
@@ -953,7 +953,7 @@ Load balancing distributes traffic; filtering, caching, throttling and authoriza
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-edge`
 
-**Publication:** 2031-08-03 02:00 IST
+**Publication:** 2028-12-17 02:00 IST
 
 ### Caption
 
@@ -998,7 +998,7 @@ Load balancing distributes traffic; filtering, caching, throttling and authoriza
 
 **Adaptation:** Related-topic scenario draft · pattern `routing`
 
-**Publication:** 2031-08-06 02:00 IST
+**Publication:** 2028-12-18 02:00 IST
 
 ### Caption
 
@@ -1043,7 +1043,7 @@ Name resolution, routing, transport reachability and application responses are s
 
 **Adaptation:** Related-topic scenario draft · pattern `routing`
 
-**Publication:** 2031-08-09 02:00 IST
+**Publication:** 2028-12-19 02:00 IST
 
 ### Caption
 
@@ -1088,7 +1088,7 @@ Name resolution, routing, transport reachability and application responses are s
 
 **Adaptation:** Related-topic scenario draft · pattern `routing`
 
-**Publication:** 2031-08-10 02:00 IST
+**Publication:** 2028-12-20 02:00 IST
 
 ### Caption
 
@@ -1133,7 +1133,7 @@ Name resolution, routing, transport reachability and application responses are s
 
 **Adaptation:** Related-topic scenario draft · pattern `container-runtime-security`
 
-**Publication:** 2031-08-13 02:00 IST
+**Publication:** 2028-12-21 02:00 IST
 
 ### Caption
 
@@ -1178,7 +1178,7 @@ Namespaces and cgroups provide isolation and resource accounting, but privileged
 
 **Adaptation:** Related-topic scenario draft · pattern `container-runtime-security`
 
-**Publication:** 2031-08-16 02:00 IST
+**Publication:** 2028-12-22 02:00 IST
 
 ### Caption
 
@@ -1223,7 +1223,7 @@ Namespaces and cgroups provide isolation and resource accounting, but privileged
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2031-08-17 02:00 IST
+**Publication:** 2028-12-23 02:00 IST
 
 ### Caption
 
@@ -1268,7 +1268,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2031-08-20 02:00 IST
+**Publication:** 2028-12-24 02:00 IST
 
 ### Caption
 
@@ -1313,7 +1313,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2031-08-23 02:00 IST
+**Publication:** 2028-12-25 02:00 IST
 
 ### Caption
 
@@ -1358,7 +1358,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2031-08-24 02:00 IST
+**Publication:** 2028-12-26 02:00 IST
 
 ### Caption
 
@@ -1403,7 +1403,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2031-08-27 02:00 IST
+**Publication:** 2028-12-27 02:00 IST
 
 ### Caption
 
@@ -1448,7 +1448,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2031-08-30 02:00 IST
+**Publication:** 2028-12-28 02:00 IST
 
 ### Caption
 
@@ -1493,7 +1493,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Related-topic scenario draft · pattern `tls`
 
-**Publication:** 2031-08-31 02:00 IST
+**Publication:** 2028-12-29 02:00 IST
 
 ### Caption
 
@@ -1538,7 +1538,7 @@ Encrypted transport and peer authentication are related but distinct. Certificat
 
 **Adaptation:** Related-topic scenario draft · pattern `routing`
 
-**Publication:** 2031-09-03 02:00 IST
+**Publication:** 2028-12-30 02:00 IST
 
 ### Caption
 
@@ -1583,7 +1583,7 @@ Name resolution, routing, transport reachability and application responses are s
 
 **Adaptation:** Related-topic scenario draft · pattern `routing`
 
-**Publication:** 2031-09-06 02:00 IST
+**Publication:** 2028-12-31 02:00 IST
 
 ### Caption
 
@@ -1628,7 +1628,7 @@ Name resolution, routing, transport reachability and application responses are s
 
 **Adaptation:** Related-topic scenario draft · pattern `routing`
 
-**Publication:** 2031-09-07 02:00 IST
+**Publication:** 2029-01-01 02:00 IST
 
 ### Caption
 
@@ -1673,7 +1673,7 @@ Name resolution, routing, transport reachability and application responses are s
 
 **Adaptation:** Related-topic scenario draft · pattern `routing`
 
-**Publication:** 2031-09-10 02:00 IST
+**Publication:** 2029-01-02 02:00 IST
 
 ### Caption
 
@@ -1718,7 +1718,7 @@ Name resolution, routing, transport reachability and application responses are s
 
 **Adaptation:** Related-topic scenario draft · pattern `routing`
 
-**Publication:** 2031-09-13 02:00 IST
+**Publication:** 2029-01-03 02:00 IST
 
 ### Caption
 
@@ -1763,7 +1763,7 @@ Name resolution, routing, transport reachability and application responses are s
 
 **Adaptation:** Related-topic scenario draft · pattern `routing`
 
-**Publication:** 2031-09-14 02:00 IST
+**Publication:** 2029-01-04 02:00 IST
 
 ### Caption
 
@@ -1808,7 +1808,7 @@ Name resolution, routing, transport reachability and application responses are s
 
 **Adaptation:** Related-topic scenario draft · pattern `routing`
 
-**Publication:** 2031-09-17 02:00 IST
+**Publication:** 2029-01-05 02:00 IST
 
 ### Caption
 
@@ -1853,7 +1853,7 @@ Name resolution, routing, transport reachability and application responses are s
 
 **Adaptation:** Related-topic scenario draft · pattern `routing`
 
-**Publication:** 2031-09-20 02:00 IST
+**Publication:** 2029-01-06 02:00 IST
 
 ### Caption
 
@@ -1898,7 +1898,7 @@ Name resolution, routing, transport reachability and application responses are s
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-tcpdump`
 
-**Publication:** 2031-09-21 02:00 IST
+**Publication:** 2029-01-07 02:00 IST
 
 ### Caption
 
@@ -1943,7 +1943,7 @@ tcpdump fits this requirement because its role is command-line capture and inspe
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-wireshark`
 
-**Publication:** 2031-09-24 02:00 IST
+**Publication:** 2029-01-08 02:00 IST
 
 ### Caption
 
@@ -1988,7 +1988,7 @@ Wireshark fits this requirement because its role is interactive protocol analysi
 
 **Adaptation:** Related-topic scenario draft · pattern `routing`
 
-**Publication:** 2031-09-27 02:00 IST
+**Publication:** 2029-01-09 02:00 IST
 
 ### Caption
 
@@ -2033,7 +2033,7 @@ Name resolution, routing, transport reachability and application responses are s
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-ss`
 
-**Publication:** 2031-09-28 02:00 IST
+**Publication:** 2029-01-10 02:00 IST
 
 ### Caption
 
@@ -2078,7 +2078,7 @@ ss fits this requirement because its role is inspection of sockets and connectio
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-traceroute`
 
-**Publication:** 2031-10-01 02:00 IST
+**Publication:** 2029-01-11 02:00 IST
 
 ### Caption
 
@@ -2123,7 +2123,7 @@ traceroute fits this requirement because its role is probing visible network-hop
 
 **Adaptation:** Related-topic scenario draft · pattern `routing`
 
-**Publication:** 2031-10-04 02:00 IST
+**Publication:** 2029-01-12 02:00 IST
 
 ### Caption
 
@@ -2168,7 +2168,7 @@ Name resolution, routing, transport reachability and application responses are s
 
 **Adaptation:** Related-topic scenario draft · pattern `dns`
 
-**Publication:** 2031-10-05 02:00 IST
+**Publication:** 2029-01-13 02:00 IST
 
 ### Caption
 
@@ -2213,7 +2213,7 @@ Split-horizon DNS can intentionally return different answers by network context.
 
 **Adaptation:** Related-topic scenario draft · pattern `dns`
 
-**Publication:** 2031-10-08 02:00 IST
+**Publication:** 2029-01-14 02:00 IST
 
 ### Caption
 
@@ -2258,7 +2258,7 @@ Split-horizon DNS can intentionally return different answers by network context.
 
 **Adaptation:** Related-topic scenario draft · pattern `tls`
 
-**Publication:** 2031-10-11 02:00 IST
+**Publication:** 2029-01-15 02:00 IST
 
 ### Caption
 
@@ -2303,7 +2303,7 @@ Encrypted transport and peer authentication are related but distinct. Certificat
 
 **Adaptation:** Related-topic scenario draft · pattern `tls`
 
-**Publication:** 2031-10-12 02:00 IST
+**Publication:** 2029-01-16 02:00 IST
 
 ### Caption
 
@@ -2348,7 +2348,7 @@ Encrypted transport and peer authentication are related but distinct. Certificat
 
 **Adaptation:** Related-topic scenario draft · pattern `tls`
 
-**Publication:** 2031-10-15 02:00 IST
+**Publication:** 2029-01-17 02:00 IST
 
 ### Caption
 
@@ -2393,7 +2393,7 @@ Encrypted transport and peer authentication are related but distinct. Certificat
 
 **Adaptation:** Related-topic scenario draft · pattern `secrets`
 
-**Publication:** 2031-10-18 02:00 IST
+**Publication:** 2029-01-18 02:00 IST
 
 ### Caption
 
@@ -2438,7 +2438,7 @@ Rotation is an end-to-end process involving issuer, delivery, clients and revoca
 
 **Adaptation:** Related-topic scenario draft · pattern `secrets`
 
-**Publication:** 2031-10-19 02:00 IST
+**Publication:** 2029-01-19 02:00 IST
 
 ### Caption
 
@@ -2483,7 +2483,7 @@ Rotation is an end-to-end process involving issuer, delivery, clients and revoca
 
 **Adaptation:** Related-topic scenario draft · pattern `tls`
 
-**Publication:** 2031-10-22 02:00 IST
+**Publication:** 2029-01-20 02:00 IST
 
 ### Caption
 
@@ -2528,7 +2528,7 @@ Encrypted transport and peer authentication are related but distinct. Certificat
 
 **Adaptation:** Related-topic scenario draft · pattern `tls`
 
-**Publication:** 2031-10-25 02:00 IST
+**Publication:** 2029-01-21 02:00 IST
 
 ### Caption
 
@@ -2573,7 +2573,7 @@ Encrypted transport and peer authentication are related but distinct. Certificat
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2031-10-26 02:00 IST
+**Publication:** 2029-01-22 02:00 IST
 
 ### Caption
 
@@ -2618,7 +2618,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2031-10-29 02:00 IST
+**Publication:** 2029-01-23 02:00 IST
 
 ### Caption
 
@@ -2663,7 +2663,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2031-11-01 02:00 IST
+**Publication:** 2029-01-24 02:00 IST
 
 ### Caption
 
@@ -2708,7 +2708,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Related-topic scenario draft · pattern `security-incident`
 
-**Publication:** 2031-11-02 02:00 IST
+**Publication:** 2029-01-25 02:00 IST
 
 ### Caption
 
@@ -2753,7 +2753,7 @@ Credential exposure requires containment and investigation, not merely file dele
 
 **Adaptation:** Related-topic scenario draft · pattern `security-incident`
 
-**Publication:** 2031-11-05 02:00 IST
+**Publication:** 2029-01-26 02:00 IST
 
 ### Caption
 
@@ -2798,7 +2798,7 @@ Credential exposure requires containment and investigation, not merely file dele
 
 **Adaptation:** Related-topic scenario draft · pattern `security-incident`
 
-**Publication:** 2031-11-08 02:00 IST
+**Publication:** 2029-01-27 02:00 IST
 
 ### Caption
 
@@ -2843,7 +2843,7 @@ Credential exposure requires containment and investigation, not merely file dele
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-edge`
 
-**Publication:** 2031-11-09 02:00 IST
+**Publication:** 2029-01-28 02:00 IST
 
 ### Caption
 
@@ -2888,7 +2888,7 @@ Load balancing distributes traffic; filtering, caching, throttling and authoriza
 
 **Adaptation:** Related-topic scenario draft · pattern `security-incident`
 
-**Publication:** 2031-11-12 02:00 IST
+**Publication:** 2029-01-29 02:00 IST
 
 ### Caption
 
@@ -2933,7 +2933,7 @@ Credential exposure requires containment and investigation, not merely file dele
 
 **Adaptation:** Related-topic scenario draft · pattern `security-incident`
 
-**Publication:** 2031-11-15 02:00 IST
+**Publication:** 2029-01-30 02:00 IST
 
 ### Caption
 
@@ -2978,7 +2978,7 @@ Credential exposure requires containment and investigation, not merely file dele
 
 **Adaptation:** Related-topic scenario draft · pattern `security-incident`
 
-**Publication:** 2031-11-16 02:00 IST
+**Publication:** 2029-01-31 02:00 IST
 
 ### Caption
 
@@ -3023,7 +3023,7 @@ Credential exposure requires containment and investigation, not merely file dele
 
 **Adaptation:** Related-topic scenario draft · pattern `security-incident`
 
-**Publication:** 2031-11-19 02:00 IST
+**Publication:** 2029-02-01 02:00 IST
 
 ### Caption
 
@@ -3068,7 +3068,7 @@ Credential exposure requires containment and investigation, not merely file dele
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-identity`
 
-**Publication:** 2031-11-22 02:00 IST
+**Publication:** 2029-02-02 02:00 IST
 
 ### Caption
 
@@ -3113,7 +3113,7 @@ Namespaces organize resources but do not automatically provide every security bo
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2031-11-23 02:00 IST
+**Publication:** 2029-02-03 02:00 IST
 
 ### Caption
 
@@ -3158,7 +3158,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Related-topic scenario draft · pattern `vpc`
 
-**Publication:** 2031-11-26 02:00 IST
+**Publication:** 2029-02-04 02:00 IST
 
 ### Caption
 
@@ -3203,7 +3203,7 @@ Private addressing, NAT, routing, DNS, firewalls and identity address different 
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-access`
 
-**Publication:** 2031-11-29 02:00 IST
+**Publication:** 2029-02-05 02:00 IST
 
 ### Caption
 
@@ -3248,7 +3248,7 @@ Unix permissions depend on the accessing identity, file mode, directory traversa
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-access`
 
-**Publication:** 2031-11-30 02:00 IST
+**Publication:** 2029-02-06 02:00 IST
 
 ### Caption
 
@@ -3293,7 +3293,7 @@ Unix permissions depend on the accessing identity, file mode, directory traversa
 
 **Adaptation:** Related-topic scenario draft · pattern `secrets`
 
-**Publication:** 2031-12-03 02:00 IST
+**Publication:** 2029-02-07 02:00 IST
 
 ### Caption
 
@@ -3338,7 +3338,7 @@ Rotation is an end-to-end process involving issuer, delivery, clients and revoca
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-process`
 
-**Publication:** 2031-12-06 02:00 IST
+**Publication:** 2029-02-08 02:00 IST
 
 ### Caption
 
@@ -3383,7 +3383,7 @@ System state, process status and logs help distinguish startup configuration, pe
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-resources`
 
-**Publication:** 2031-12-07 02:00 IST
+**Publication:** 2029-02-09 02:00 IST
 
 ### Caption
 
@@ -3428,7 +3428,7 @@ Memory, CPU scheduling, I/O and resource limits can create different symptoms. A
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-resources`
 
-**Publication:** 2031-12-10 02:00 IST
+**Publication:** 2029-02-10 02:00 IST
 
 ### Caption
 
@@ -3473,7 +3473,7 @@ Memory, CPU scheduling, I/O and resource limits can create different symptoms. A
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-resources`
 
-**Publication:** 2031-12-13 02:00 IST
+**Publication:** 2029-02-11 02:00 IST
 
 ### Caption
 
@@ -3518,7 +3518,7 @@ Memory, CPU scheduling, I/O and resource limits can create different symptoms. A
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-resources`
 
-**Publication:** 2031-12-14 02:00 IST
+**Publication:** 2029-02-12 02:00 IST
 
 ### Caption
 
@@ -3563,7 +3563,7 @@ Memory, CPU scheduling, I/O and resource limits can create different symptoms. A
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-process`
 
-**Publication:** 2031-12-17 02:00 IST
+**Publication:** 2029-02-13 02:00 IST
 
 ### Caption
 
@@ -3608,7 +3608,7 @@ System state, process status and logs help distinguish startup configuration, pe
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-process`
 
-**Publication:** 2031-12-20 02:00 IST
+**Publication:** 2029-02-14 02:00 IST
 
 ### Caption
 
@@ -3653,7 +3653,7 @@ System state, process status and logs help distinguish startup configuration, pe
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-process`
 
-**Publication:** 2031-12-21 02:00 IST
+**Publication:** 2029-02-15 02:00 IST
 
 ### Caption
 
@@ -3698,7 +3698,7 @@ System state, process status and logs help distinguish startup configuration, pe
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-vmstat`
 
-**Publication:** 2031-12-24 02:00 IST
+**Publication:** 2029-02-16 02:00 IST
 
 ### Caption
 
@@ -3743,7 +3743,7 @@ vmstat fits this requirement because its role is inspection of virtual memory, s
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-iostat`
 
-**Publication:** 2031-12-27 02:00 IST
+**Publication:** 2029-02-17 02:00 IST
 
 ### Caption
 
@@ -3788,7 +3788,7 @@ iostat fits this requirement because its role is inspection of CPU and device I/
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-sar`
 
-**Publication:** 2031-12-28 02:00 IST
+**Publication:** 2029-02-18 02:00 IST
 
 ### Caption
 
@@ -3833,7 +3833,7 @@ sar fits this requirement because its role is collection and reporting of histor
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-process`
 
-**Publication:** 2031-12-31 02:00 IST
+**Publication:** 2029-02-19 02:00 IST
 
 ### Caption
 
@@ -3878,7 +3878,7 @@ System state, process status and logs help distinguish startup configuration, pe
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-resources`
 
-**Publication:** 2032-01-03 02:00 IST
+**Publication:** 2029-02-20 02:00 IST
 
 ### Caption
 
@@ -3923,7 +3923,7 @@ Memory, CPU scheduling, I/O and resource limits can create different symptoms. A
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-resources`
 
-**Publication:** 2032-01-04 02:00 IST
+**Publication:** 2029-02-21 02:00 IST
 
 ### Caption
 
@@ -3968,7 +3968,7 @@ Memory, CPU scheduling, I/O and resource limits can create different symptoms. A
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-process`
 
-**Publication:** 2032-01-07 02:00 IST
+**Publication:** 2029-02-22 02:00 IST
 
 ### Caption
 
@@ -4013,7 +4013,7 @@ System state, process status and logs help distinguish startup configuration, pe
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-process`
 
-**Publication:** 2032-01-10 02:00 IST
+**Publication:** 2029-02-23 02:00 IST
 
 ### Caption
 
@@ -4058,7 +4058,7 @@ System state, process status and logs help distinguish startup configuration, pe
 
 **Adaptation:** Related-topic scenario draft · pattern `shell`
 
-**Publication:** 2032-01-11 02:00 IST
+**Publication:** 2029-02-24 02:00 IST
 
 ### Caption
 
@@ -4103,7 +4103,7 @@ Command success and business success are not always equivalent. Validate the exp
 
 **Adaptation:** Related-topic scenario draft · pattern `shell`
 
-**Publication:** 2032-01-14 02:00 IST
+**Publication:** 2029-02-25 02:00 IST
 
 ### Caption
 
@@ -4148,7 +4148,7 @@ Command success and business success are not always equivalent. Validate the exp
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-awk`
 
-**Publication:** 2032-01-17 02:00 IST
+**Publication:** 2029-02-26 02:00 IST
 
 ### Caption
 
@@ -4193,7 +4193,7 @@ awk fits this requirement because its role is record- and field-oriented text pr
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-sed`
 
-**Publication:** 2032-01-18 02:00 IST
+**Publication:** 2029-02-27 02:00 IST
 
 ### Caption
 
@@ -4238,7 +4238,7 @@ sed fits this requirement because its role is stream-oriented text transformatio
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-grep`
 
-**Publication:** 2032-01-21 02:00 IST
+**Publication:** 2029-02-28 02:00 IST
 
 ### Caption
 
@@ -4283,7 +4283,7 @@ grep fits this requirement because its role is selection of text lines matching 
 
 **Adaptation:** Related-topic scenario draft · pattern `shell`
 
-**Publication:** 2032-01-24 02:00 IST
+**Publication:** 2029-03-01 02:00 IST
 
 ### Caption
 
@@ -4328,7 +4328,7 @@ Command success and business success are not always equivalent. Validate the exp
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-curl`
 
-**Publication:** 2032-01-25 02:00 IST
+**Publication:** 2029-03-02 02:00 IST
 
 ### Caption
 
@@ -4373,7 +4373,7 @@ curl fits this requirement because its role is command-line requests using suppo
 
 **Adaptation:** Related-topic scenario draft · pattern `shell`
 
-**Publication:** 2032-01-28 02:00 IST
+**Publication:** 2029-03-03 02:00 IST
 
 ### Caption
 
@@ -4418,7 +4418,7 @@ Command success and business success are not always equivalent. Validate the exp
 
 **Adaptation:** Related-topic scenario draft · pattern `shell`
 
-**Publication:** 2032-01-31 02:00 IST
+**Publication:** 2029-03-04 02:00 IST
 
 ### Caption
 
@@ -4463,7 +4463,7 @@ Command success and business success are not always equivalent. Validate the exp
 
 **Adaptation:** Related-topic scenario draft · pattern `shell`
 
-**Publication:** 2032-02-01 02:00 IST
+**Publication:** 2029-03-05 02:00 IST
 
 ### Caption
 
@@ -4508,7 +4508,7 @@ Command success and business success are not always equivalent. Validate the exp
 
 **Adaptation:** Related-topic scenario draft · pattern `container-runtime-security`
 
-**Publication:** 2032-02-04 02:00 IST
+**Publication:** 2029-03-06 02:00 IST
 
 ### Caption
 
@@ -4553,7 +4553,7 @@ Namespaces and cgroups provide isolation and resource accounting, but privileged
 
 **Adaptation:** Related-topic scenario draft · pattern `container-runtime-security`
 
-**Publication:** 2032-02-07 02:00 IST
+**Publication:** 2029-03-07 02:00 IST
 
 ### Caption
 
@@ -4598,7 +4598,7 @@ Namespaces and cgroups provide isolation and resource accounting, but privileged
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-process`
 
-**Publication:** 2032-02-08 02:00 IST
+**Publication:** 2029-03-08 02:00 IST
 
 ### Caption
 
@@ -4643,7 +4643,7 @@ System state, process status and logs help distinguish startup configuration, pe
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-process`
 
-**Publication:** 2032-02-11 02:00 IST
+**Publication:** 2029-03-09 02:00 IST
 
 ### Caption
 
@@ -4688,7 +4688,7 @@ System state, process status and logs help distinguish startup configuration, pe
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-process`
 
-**Publication:** 2032-02-14 02:00 IST
+**Publication:** 2029-03-10 02:00 IST
 
 ### Caption
 
@@ -4733,7 +4733,7 @@ System state, process status and logs help distinguish startup configuration, pe
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-process`
 
-**Publication:** 2032-02-15 02:00 IST
+**Publication:** 2029-03-11 02:00 IST
 
 ### Caption
 
@@ -4778,7 +4778,7 @@ System state, process status and logs help distinguish startup configuration, pe
 
 **Adaptation:** Related-topic scenario draft · pattern `routing`
 
-**Publication:** 2032-02-18 02:00 IST
+**Publication:** 2029-03-12 02:00 IST
 
 ### Caption
 
@@ -4823,7 +4823,7 @@ Name resolution, routing, transport reachability and application responses are s
 
 **Adaptation:** Related-topic scenario draft · pattern `security-incident`
 
-**Publication:** 2032-02-21 02:00 IST
+**Publication:** 2029-03-13 02:00 IST
 
 ### Caption
 
@@ -4868,7 +4868,7 @@ Credential exposure requires containment and investigation, not merely file dele
 
 **Adaptation:** Related-topic scenario draft · pattern `security-incident`
 
-**Publication:** 2032-02-22 02:00 IST
+**Publication:** 2029-03-14 02:00 IST
 
 ### Caption
 
@@ -4913,7 +4913,7 @@ Credential exposure requires containment and investigation, not merely file dele
 
 **Adaptation:** Related-topic scenario draft · pattern `security-incident`
 
-**Publication:** 2032-02-25 02:00 IST
+**Publication:** 2029-03-15 02:00 IST
 
 ### Caption
 

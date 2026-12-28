@@ -104,9 +104,9 @@ async function main() {
   const dryRun = args.has("--dry-run") || String(process.env.DRY_RUN || "").toLowerCase() === "true";
   const dateArg = positional[0] || process.env.PUBLISH_DATE || dateInTimezone(process.env.TIMEZONE);
   const configuredSlot = positional[1] || process.env.PUBLISH_SLOT || "";
-  // Default to one post per day (weekly-rotation) unless a specific slot is
-  // given, or PUBLISH_MODE=all-slots explicitly asks to publish everything
-  // scheduled for the date (e.g. one-off catch-up after a missed run).
+  // Select the configured daily slot by default. Every due item in that slot
+  // is processed, including a daily quiz and a regular post on the same date.
+  // PUBLISH_MODE=all-slots explicitly selects all slots for the date.
   const slotArg = configuredSlot || (
     process.env.PUBLISH_MODE === "all-slots"
       ? ""

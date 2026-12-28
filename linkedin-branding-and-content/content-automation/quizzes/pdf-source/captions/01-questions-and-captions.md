@@ -8,7 +8,7 @@ Related-topic adaptations. Shared scenario patterns and scheduled dates are iden
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2027-04-21 02:00 IST
+**Publication:** 2027-02-15 02:00 IST
 
 ### Caption
 
@@ -52,7 +52,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-monitor`
 
-**Publication:** 2027-04-24 02:00 IST
+**Publication:** 2027-02-16 02:00 IST
 
 ### Caption
 
@@ -97,7 +97,7 @@ System health and predictive quality are different dimensions. Join predictions 
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2027-04-25 02:00 IST
+**Publication:** 2027-02-17 02:00 IST
 
 ### Caption
 
@@ -142,7 +142,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2027-04-28 02:00 IST
+**Publication:** 2027-02-18 02:00 IST
 
 ### Caption
 
@@ -187,7 +187,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2027-05-01 02:00 IST
+**Publication:** 2027-02-19 02:00 IST
 
 ### Caption
 
@@ -232,7 +232,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `data-drift`
 
-**Publication:** 2027-05-02 02:00 IST
+**Publication:** 2027-02-20 02:00 IST
 
 ### Caption
 
@@ -277,7 +277,7 @@ An input shift can result from a genuine population change or a broken data pipe
 
 **Adaptation:** Related-topic scenario draft · pattern `data-drift`
 
-**Publication:** 2027-05-05 02:00 IST
+**Publication:** 2027-02-21 02:00 IST
 
 ### Caption
 
@@ -322,7 +322,7 @@ An input shift can result from a genuine population change or a broken data pipe
 
 **Adaptation:** Related-topic scenario draft · pattern `concept-drift`
 
-**Publication:** 2027-05-08 02:00 IST
+**Publication:** 2027-02-22 02:00 IST
 
 ### Caption
 
@@ -367,7 +367,7 @@ Concept drift concerns changes in the relationship between inputs and outcomes. 
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-plan`
 
-**Publication:** 2027-05-09 02:00 IST
+**Publication:** 2027-02-23 02:00 IST
 
 ### Caption
 
@@ -412,7 +412,7 @@ A plan describes proposed changes under current configuration and state; reviewe
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2027-05-12 02:00 IST
+**Publication:** 2027-02-24 02:00 IST
 
 ### Caption
 
@@ -457,7 +457,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2027-05-15 02:00 IST
+**Publication:** 2027-02-25 02:00 IST
 
 ### Caption
 
@@ -502,7 +502,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2027-05-16 02:00 IST
+**Publication:** 2027-02-26 02:00 IST
 
 ### Caption
 
@@ -547,7 +547,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2027-05-19 02:00 IST
+**Publication:** 2027-02-27 02:00 IST
 
 ### Caption
 
@@ -592,7 +592,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `feature-parity`
 
-**Publication:** 2027-05-22 02:00 IST
+**Publication:** 2027-02-28 02:00 IST
 
 ### Caption
 
@@ -637,7 +637,7 @@ Training-serving skew can come from different transformations, time windows or d
 
 **Adaptation:** Related-topic scenario draft · pattern `feature-parity`
 
-**Publication:** 2027-05-23 02:00 IST
+**Publication:** 2027-03-01 02:00 IST
 
 ### Caption
 
@@ -682,7 +682,7 @@ Training-serving skew can come from different transformations, time windows or d
 
 **Adaptation:** Related-topic scenario draft · pattern `feature-parity`
 
-**Publication:** 2027-05-26 02:00 IST
+**Publication:** 2027-03-02 02:00 IST
 
 ### Caption
 
@@ -727,7 +727,7 @@ Training-serving skew can come from different transformations, time windows or d
 
 **Adaptation:** Related-topic scenario draft · pattern `inference`
 
-**Publication:** 2027-05-29 02:00 IST
+**Publication:** 2027-03-03 02:00 IST
 
 ### Caption
 
@@ -772,7 +772,7 @@ End-to-end latency includes more than model execution. Batching, concurrency and
 
 **Adaptation:** Related-topic scenario draft · pattern `inference`
 
-**Publication:** 2027-05-30 02:00 IST
+**Publication:** 2027-03-04 02:00 IST
 
 ### Caption
 
@@ -817,7 +817,7 @@ End-to-end latency includes more than model execution. Batching, concurrency and
 
 **Adaptation:** Related-topic scenario draft · pattern `workload-kind`
 
-**Publication:** 2027-06-02 02:00 IST
+**Publication:** 2027-03-05 02:00 IST
 
 ### Caption
 
@@ -862,7 +862,7 @@ A DaemonSet reconciles a pod on each eligible node. Deployments manage replicate
 
 **Adaptation:** Related-topic scenario draft · pattern `ab-test`
 
-**Publication:** 2027-06-05 02:00 IST
+**Publication:** 2027-03-06 02:00 IST
 
 ### Caption
 
@@ -907,7 +907,7 @@ Controlled assignment reduces selection bias. Choose the assignment unit, durati
 
 **Adaptation:** Related-topic scenario draft · pattern `workload-kind`
 
-**Publication:** 2027-06-06 02:00 IST
+**Publication:** 2027-03-07 02:00 IST
 
 ### Caption
 
@@ -952,7 +952,7 @@ A DaemonSet reconciles a pod on each eligible node. Deployments manage replicate
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2027-06-09 02:00 IST
+**Publication:** 2027-03-08 02:00 IST
 
 ### Caption
 
@@ -997,7 +997,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2027-06-12 02:00 IST
+**Publication:** 2027-03-09 02:00 IST
 
 ### Caption
 
@@ -1042,7 +1042,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-monitor`
 
-**Publication:** 2027-06-13 02:00 IST
+**Publication:** 2027-03-10 02:00 IST
 
 ### Caption
 
@@ -1087,7 +1087,7 @@ System health and predictive quality are different dimensions. Join predictions 
 
 **Adaptation:** Related-topic scenario draft · pattern `precision-recall`
 
-**Publication:** 2027-06-16 02:00 IST
+**Publication:** 2027-03-11 02:00 IST
 
 ### Caption
 
@@ -1132,7 +1132,7 @@ Precision measures the correctness of positive predictions. Recall measures cove
 
 **Adaptation:** Related-topic scenario draft · pattern `precision-recall`
 
-**Publication:** 2027-06-19 02:00 IST
+**Publication:** 2027-03-12 02:00 IST
 
 ### Caption
 
@@ -1177,7 +1177,7 @@ Precision measures the correctness of positive predictions. Recall measures cove
 
 **Adaptation:** Related-topic scenario draft · pattern `precision-recall`
 
-**Publication:** 2027-06-20 02:00 IST
+**Publication:** 2027-03-13 02:00 IST
 
 ### Caption
 
@@ -1222,7 +1222,7 @@ Precision measures the correctness of positive predictions. Recall measures cove
 
 **Adaptation:** Related-topic scenario draft · pattern `auc`
 
-**Publication:** 2027-06-23 02:00 IST
+**Publication:** 2027-03-14 02:00 IST
 
 ### Caption
 
@@ -1267,7 +1267,7 @@ ROC-AUC summarizes the ROC curve and reflects how well positive examples rank ab
 
 **Adaptation:** Related-topic scenario draft · pattern `inference`
 
-**Publication:** 2027-06-26 02:00 IST
+**Publication:** 2027-03-15 02:00 IST
 
 ### Caption
 
@@ -1312,7 +1312,7 @@ End-to-end latency includes more than model execution. Batching, concurrency and
 
 **Adaptation:** Related-topic scenario draft · pattern `inference`
 
-**Publication:** 2027-06-27 02:00 IST
+**Publication:** 2027-03-16 02:00 IST
 
 ### Caption
 
@@ -1357,7 +1357,7 @@ End-to-end latency includes more than model execution. Batching, concurrency and
 
 **Adaptation:** Related-topic scenario draft · pattern `data-drift`
 
-**Publication:** 2027-06-30 02:00 IST
+**Publication:** 2027-03-17 02:00 IST
 
 ### Caption
 
@@ -1402,7 +1402,7 @@ An input shift can result from a genuine population change or a broken data pipe
 
 **Adaptation:** Related-topic scenario draft · pattern `feature-parity`
 
-**Publication:** 2027-07-03 02:00 IST
+**Publication:** 2027-03-18 02:00 IST
 
 ### Caption
 
@@ -1447,7 +1447,7 @@ Training-serving skew can come from different transformations, time windows or d
 
 **Adaptation:** Related-topic scenario draft · pattern `feature-parity`
 
-**Publication:** 2027-07-04 02:00 IST
+**Publication:** 2027-03-19 02:00 IST
 
 ### Caption
 
@@ -1492,7 +1492,7 @@ Training-serving skew can come from different transformations, time windows or d
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2027-07-07 02:00 IST
+**Publication:** 2027-03-20 02:00 IST
 
 ### Caption
 
@@ -1537,7 +1537,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `workflow`
 
-**Publication:** 2027-07-10 02:00 IST
+**Publication:** 2027-03-21 02:00 IST
 
 ### Caption
 
@@ -1582,7 +1582,7 @@ Orchestration coordinates dependencies and retries, but safe side effects still 
 
 **Adaptation:** Related-topic scenario draft · pattern `workflow`
 
-**Publication:** 2027-07-11 02:00 IST
+**Publication:** 2027-03-22 02:00 IST
 
 ### Caption
 
@@ -1627,7 +1627,7 @@ Orchestration coordinates dependencies and retries, but safe side effects still 
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2027-07-14 02:00 IST
+**Publication:** 2027-03-23 02:00 IST
 
 ### Caption
 
@@ -1672,7 +1672,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2027-07-17 02:00 IST
+**Publication:** 2027-03-24 02:00 IST
 
 ### Caption
 
@@ -1717,7 +1717,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2027-07-18 02:00 IST
+**Publication:** 2027-03-25 02:00 IST
 
 ### Caption
 
@@ -1762,7 +1762,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `inference`
 
-**Publication:** 2027-07-21 02:00 IST
+**Publication:** 2027-03-26 02:00 IST
 
 ### Caption
 
@@ -1807,7 +1807,7 @@ End-to-end latency includes more than model execution. Batching, concurrency and
 
 **Adaptation:** Related-topic scenario draft · pattern `inference`
 
-**Publication:** 2027-07-24 02:00 IST
+**Publication:** 2027-03-27 02:00 IST
 
 ### Caption
 
@@ -1852,7 +1852,7 @@ End-to-end latency includes more than model execution. Batching, concurrency and
 
 **Adaptation:** Related-topic scenario draft · pattern `inference`
 
-**Publication:** 2027-07-25 02:00 IST
+**Publication:** 2027-03-28 02:00 IST
 
 ### Caption
 
@@ -1897,7 +1897,7 @@ End-to-end latency includes more than model execution. Batching, concurrency and
 
 **Adaptation:** Related-topic scenario draft · pattern `inference`
 
-**Publication:** 2027-07-28 02:00 IST
+**Publication:** 2027-03-29 02:00 IST
 
 ### Caption
 
@@ -1942,7 +1942,7 @@ End-to-end latency includes more than model execution. Batching, concurrency and
 
 **Adaptation:** Related-topic scenario draft · pattern `inference`
 
-**Publication:** 2027-07-31 02:00 IST
+**Publication:** 2027-03-30 02:00 IST
 
 ### Caption
 
@@ -1987,7 +1987,7 @@ End-to-end latency includes more than model execution. Batching, concurrency and
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-monitor`
 
-**Publication:** 2027-08-01 02:00 IST
+**Publication:** 2027-03-31 02:00 IST
 
 ### Caption
 
@@ -2032,7 +2032,7 @@ System health and predictive quality are different dimensions. Join predictions 
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-monitor`
 
-**Publication:** 2027-08-04 02:00 IST
+**Publication:** 2027-04-01 02:00 IST
 
 ### Caption
 
@@ -2077,7 +2077,7 @@ System health and predictive quality are different dimensions. Join predictions 
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2027-08-07 02:00 IST
+**Publication:** 2027-04-02 02:00 IST
 
 ### Caption
 
@@ -2122,7 +2122,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-monitor`
 
-**Publication:** 2027-08-08 02:00 IST
+**Publication:** 2027-04-03 02:00 IST
 
 ### Caption
 
@@ -2167,7 +2167,7 @@ System health and predictive quality are different dimensions. Join predictions 
 
 **Adaptation:** Related-topic scenario draft · pattern `training`
 
-**Publication:** 2027-08-11 02:00 IST
+**Publication:** 2027-04-04 02:00 IST
 
 ### Caption
 
@@ -2212,7 +2212,7 @@ Changing splits confounds comparisons, and repeated test-set tuning leaks evalua
 
 **Adaptation:** Related-topic scenario draft · pattern `training`
 
-**Publication:** 2027-08-14 02:00 IST
+**Publication:** 2027-04-05 02:00 IST
 
 ### Caption
 
@@ -2257,7 +2257,7 @@ Changing splits confounds comparisons, and repeated test-set tuning leaks evalua
 
 **Adaptation:** Related-topic scenario draft · pattern `training`
 
-**Publication:** 2027-08-15 02:00 IST
+**Publication:** 2027-04-06 02:00 IST
 
 ### Caption
 
@@ -2302,7 +2302,7 @@ Changing splits confounds comparisons, and repeated test-set tuning leaks evalua
 
 **Adaptation:** Related-topic scenario draft · pattern `training`
 
-**Publication:** 2027-08-18 02:00 IST
+**Publication:** 2027-04-07 02:00 IST
 
 ### Caption
 
@@ -2347,7 +2347,7 @@ Changing splits confounds comparisons, and repeated test-set tuning leaks evalua
 
 **Adaptation:** Related-topic scenario draft · pattern `training`
 
-**Publication:** 2027-08-21 02:00 IST
+**Publication:** 2027-04-08 02:00 IST
 
 ### Caption
 
@@ -2392,7 +2392,7 @@ Changing splits confounds comparisons, and repeated test-set tuning leaks evalua
 
 **Adaptation:** Related-topic scenario draft · pattern `training`
 
-**Publication:** 2027-08-22 02:00 IST
+**Publication:** 2027-04-09 02:00 IST
 
 ### Caption
 
@@ -2437,7 +2437,7 @@ Changing splits confounds comparisons, and repeated test-set tuning leaks evalua
 
 **Adaptation:** Related-topic scenario draft · pattern `training`
 
-**Publication:** 2027-08-25 02:00 IST
+**Publication:** 2027-04-10 02:00 IST
 
 ### Caption
 
@@ -2482,7 +2482,7 @@ Changing splits confounds comparisons, and repeated test-set tuning leaks evalua
 
 **Adaptation:** Related-topic scenario draft · pattern `labels`
 
-**Publication:** 2027-08-28 02:00 IST
+**Publication:** 2027-04-11 02:00 IST
 
 ### Caption
 
@@ -2527,7 +2527,7 @@ Label quality depends on definitions, context and review procedures. Weak or syn
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-monitor`
 
-**Publication:** 2027-08-29 02:00 IST
+**Publication:** 2027-04-12 02:00 IST
 
 ### Caption
 
@@ -2572,7 +2572,7 @@ System health and predictive quality are different dimensions. Join predictions 
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-monitor`
 
-**Publication:** 2027-09-01 02:00 IST
+**Publication:** 2027-04-13 02:00 IST
 
 ### Caption
 
@@ -2617,7 +2617,7 @@ System health and predictive quality are different dimensions. Join predictions 
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-monitor`
 
-**Publication:** 2027-09-04 02:00 IST
+**Publication:** 2027-04-14 02:00 IST
 
 ### Caption
 
@@ -2662,7 +2662,7 @@ System health and predictive quality are different dimensions. Join predictions 
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2027-09-05 02:00 IST
+**Publication:** 2027-04-15 02:00 IST
 
 ### Caption
 
@@ -2707,7 +2707,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `training`
 
-**Publication:** 2027-09-08 02:00 IST
+**Publication:** 2027-04-16 02:00 IST
 
 ### Caption
 
@@ -2752,7 +2752,7 @@ Changing splits confounds comparisons, and repeated test-set tuning leaks evalua
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2027-09-11 02:00 IST
+**Publication:** 2027-04-17 02:00 IST
 
 ### Caption
 
@@ -2797,7 +2797,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2027-09-12 02:00 IST
+**Publication:** 2027-04-18 02:00 IST
 
 ### Caption
 
@@ -2842,7 +2842,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `feature-parity`
 
-**Publication:** 2027-09-15 02:00 IST
+**Publication:** 2027-04-19 02:00 IST
 
 ### Caption
 
@@ -2887,7 +2887,7 @@ Training-serving skew can come from different transformations, time windows or d
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2027-09-18 02:00 IST
+**Publication:** 2027-04-20 02:00 IST
 
 ### Caption
 
@@ -2932,7 +2932,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2027-09-19 02:00 IST
+**Publication:** 2027-04-21 02:00 IST
 
 ### Caption
 
@@ -2977,7 +2977,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `ab-test`
 
-**Publication:** 2027-09-22 02:00 IST
+**Publication:** 2027-04-22 02:00 IST
 
 ### Caption
 
@@ -3022,7 +3022,7 @@ Controlled assignment reduces selection bias. Choose the assignment unit, durati
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2027-09-25 02:00 IST
+**Publication:** 2027-04-23 02:00 IST
 
 ### Caption
 
@@ -3067,7 +3067,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2027-09-26 02:00 IST
+**Publication:** 2027-04-24 02:00 IST
 
 ### Caption
 
@@ -3112,7 +3112,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2027-09-29 02:00 IST
+**Publication:** 2027-04-25 02:00 IST
 
 ### Caption
 
@@ -3157,7 +3157,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2027-10-02 02:00 IST
+**Publication:** 2027-04-26 02:00 IST
 
 ### Caption
 
@@ -3202,7 +3202,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `compression`
 
-**Publication:** 2027-10-03 02:00 IST
+**Publication:** 2027-04-27 02:00 IST
 
 ### Caption
 
@@ -3247,7 +3247,7 @@ Quantization reduces numerical precision, while pruning removes selected weights
 
 **Adaptation:** Related-topic scenario draft · pattern `compression`
 
-**Publication:** 2027-10-06 02:00 IST
+**Publication:** 2027-04-28 02:00 IST
 
 ### Caption
 
@@ -3292,7 +3292,7 @@ Quantization reduces numerical precision, while pruning removes selected weights
 
 **Adaptation:** Related-topic scenario draft · pattern `compression`
 
-**Publication:** 2027-10-09 02:00 IST
+**Publication:** 2027-04-29 02:00 IST
 
 ### Caption
 
@@ -3337,7 +3337,7 @@ Quantization reduces numerical precision, while pruning removes selected weights
 
 **Adaptation:** Related-topic scenario draft · pattern `inference`
 
-**Publication:** 2027-10-10 02:00 IST
+**Publication:** 2027-04-30 02:00 IST
 
 ### Caption
 
@@ -3382,7 +3382,7 @@ End-to-end latency includes more than model execution. Batching, concurrency and
 
 **Adaptation:** Related-topic scenario draft · pattern `inference`
 
-**Publication:** 2027-10-13 02:00 IST
+**Publication:** 2027-05-01 02:00 IST
 
 ### Caption
 
@@ -3427,7 +3427,7 @@ End-to-end latency includes more than model execution. Batching, concurrency and
 
 **Adaptation:** Related-topic scenario draft · pattern `training`
 
-**Publication:** 2027-10-16 02:00 IST
+**Publication:** 2027-05-02 02:00 IST
 
 ### Caption
 
@@ -3472,7 +3472,7 @@ Changing splits confounds comparisons, and repeated test-set tuning leaks evalua
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-monitor`
 
-**Publication:** 2027-10-17 02:00 IST
+**Publication:** 2027-05-03 02:00 IST
 
 ### Caption
 
@@ -3517,7 +3517,7 @@ System health and predictive quality are different dimensions. Join predictions 
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-monitor`
 
-**Publication:** 2027-10-20 02:00 IST
+**Publication:** 2027-05-04 02:00 IST
 
 ### Caption
 
@@ -3562,7 +3562,7 @@ System health and predictive quality are different dimensions. Join predictions 
 
 **Adaptation:** Related-topic scenario draft · pattern `labels`
 
-**Publication:** 2027-10-23 02:00 IST
+**Publication:** 2027-05-05 02:00 IST
 
 ### Caption
 
@@ -3607,7 +3607,7 @@ Label quality depends on definitions, context and review procedures. Weak or syn
 
 **Adaptation:** Related-topic scenario draft · pattern `labels`
 
-**Publication:** 2027-10-24 02:00 IST
+**Publication:** 2027-05-06 02:00 IST
 
 ### Caption
 
@@ -3652,7 +3652,7 @@ Label quality depends on definitions, context and review procedures. Weak or syn
 
 **Adaptation:** Related-topic scenario draft · pattern `labels`
 
-**Publication:** 2027-10-27 02:00 IST
+**Publication:** 2027-05-07 02:00 IST
 
 ### Caption
 
@@ -3697,7 +3697,7 @@ Label quality depends on definitions, context and review procedures. Weak or syn
 
 **Adaptation:** Related-topic scenario draft · pattern `inference`
 
-**Publication:** 2027-10-30 02:00 IST
+**Publication:** 2027-05-08 02:00 IST
 
 ### Caption
 
@@ -3742,7 +3742,7 @@ End-to-end latency includes more than model execution. Batching, concurrency and
 
 **Adaptation:** Related-topic scenario draft · pattern `inference`
 
-**Publication:** 2027-10-31 02:00 IST
+**Publication:** 2027-05-09 02:00 IST
 
 ### Caption
 
@@ -3787,7 +3787,7 @@ End-to-end latency includes more than model execution. Batching, concurrency and
 
 **Adaptation:** Related-topic scenario draft · pattern `workflow`
 
-**Publication:** 2027-11-03 02:00 IST
+**Publication:** 2027-05-10 02:00 IST
 
 ### Caption
 
@@ -3832,7 +3832,7 @@ Orchestration coordinates dependencies and retries, but safe side effects still 
 
 **Adaptation:** Related-topic scenario draft · pattern `feature-parity`
 
-**Publication:** 2027-11-06 02:00 IST
+**Publication:** 2027-05-11 02:00 IST
 
 ### Caption
 
@@ -3877,7 +3877,7 @@ Training-serving skew can come from different transformations, time windows or d
 
 **Adaptation:** Related-topic scenario draft · pattern `feature-parity`
 
-**Publication:** 2027-11-07 02:00 IST
+**Publication:** 2027-05-12 02:00 IST
 
 ### Caption
 
@@ -3922,7 +3922,7 @@ Training-serving skew can come from different transformations, time windows or d
 
 **Adaptation:** Related-topic scenario draft · pattern `feature-parity`
 
-**Publication:** 2027-11-10 02:00 IST
+**Publication:** 2027-05-13 02:00 IST
 
 ### Caption
 
@@ -3967,7 +3967,7 @@ Training-serving skew can come from different transformations, time windows or d
 
 **Adaptation:** Related-topic scenario draft · pattern `workflow`
 
-**Publication:** 2027-11-13 02:00 IST
+**Publication:** 2027-05-14 02:00 IST
 
 ### Caption
 
@@ -4012,7 +4012,7 @@ Orchestration coordinates dependencies and retries, but safe side effects still 
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2027-11-14 02:00 IST
+**Publication:** 2027-05-15 02:00 IST
 
 ### Caption
 
@@ -4057,7 +4057,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `workflow`
 
-**Publication:** 2027-11-17 02:00 IST
+**Publication:** 2027-05-16 02:00 IST
 
 ### Caption
 
@@ -4102,7 +4102,7 @@ Orchestration coordinates dependencies and retries, but safe side effects still 
 
 **Adaptation:** Related-topic scenario draft · pattern `workflow`
 
-**Publication:** 2027-11-20 02:00 IST
+**Publication:** 2027-05-17 02:00 IST
 
 ### Caption
 
@@ -4147,7 +4147,7 @@ Orchestration coordinates dependencies and retries, but safe side effects still 
 
 **Adaptation:** Related-topic scenario draft · pattern `workflow`
 
-**Publication:** 2027-11-21 02:00 IST
+**Publication:** 2027-05-18 02:00 IST
 
 ### Caption
 
@@ -4192,7 +4192,7 @@ Orchestration coordinates dependencies and retries, but safe side effects still 
 
 **Adaptation:** Related-topic scenario draft · pattern `workflow`
 
-**Publication:** 2027-11-24 02:00 IST
+**Publication:** 2027-05-19 02:00 IST
 
 ### Caption
 
@@ -4237,7 +4237,7 @@ Orchestration coordinates dependencies and retries, but safe side effects still 
 
 **Adaptation:** Related-topic scenario draft · pattern `training`
 
-**Publication:** 2027-11-27 02:00 IST
+**Publication:** 2027-05-20 02:00 IST
 
 ### Caption
 
@@ -4282,7 +4282,7 @@ Changing splits confounds comparisons, and repeated test-set tuning leaks evalua
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-monitor`
 
-**Publication:** 2027-11-28 02:00 IST
+**Publication:** 2027-05-21 02:00 IST
 
 ### Caption
 
@@ -4327,7 +4327,7 @@ System health and predictive quality are different dimensions. Join predictions 
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-monitor`
 
-**Publication:** 2027-12-01 02:00 IST
+**Publication:** 2027-05-22 02:00 IST
 
 ### Caption
 
@@ -4372,7 +4372,7 @@ System health and predictive quality are different dimensions. Join predictions 
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-monitor`
 
-**Publication:** 2027-12-04 02:00 IST
+**Publication:** 2027-05-23 02:00 IST
 
 ### Caption
 
@@ -4417,7 +4417,7 @@ System health and predictive quality are different dimensions. Join predictions 
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2027-12-05 02:00 IST
+**Publication:** 2027-05-24 02:00 IST
 
 ### Caption
 
@@ -4462,7 +4462,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `ownership`
 
-**Publication:** 2027-12-08 02:00 IST
+**Publication:** 2027-05-25 02:00 IST
 
 ### Caption
 

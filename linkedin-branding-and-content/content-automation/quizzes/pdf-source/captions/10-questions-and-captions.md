@@ -8,7 +8,7 @@ Related-topic adaptations. Shared scenario patterns and scheduled dates are iden
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2032-10-17 02:00 IST
+**Publication:** 2029-06-24 02:00 IST
 
 ### Caption
 
@@ -53,7 +53,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-debug`
 
-**Publication:** 2032-10-20 02:00 IST
+**Publication:** 2029-06-25 02:00 IST
 
 ### Caption
 
@@ -98,7 +98,7 @@ Crash loops can come from configuration errors, application exits, failed probes
 
 **Adaptation:** Related-topic scenario draft · pattern `workload-kind`
 
-**Publication:** 2032-10-23 02:00 IST
+**Publication:** 2029-06-26 02:00 IST
 
 ### Caption
 
@@ -143,7 +143,7 @@ A DaemonSet reconciles a pod on each eligible node. Deployments manage replicate
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2032-10-24 02:00 IST
+**Publication:** 2029-06-27 02:00 IST
 
 ### Caption
 
@@ -188,7 +188,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2032-10-27 02:00 IST
+**Publication:** 2029-06-28 02:00 IST
 
 ### Caption
 
@@ -233,7 +233,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2032-10-30 02:00 IST
+**Publication:** 2029-06-29 02:00 IST
 
 ### Caption
 
@@ -278,7 +278,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2032-10-31 02:00 IST
+**Publication:** 2029-06-30 02:00 IST
 
 ### Caption
 
@@ -323,7 +323,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `routing`
 
-**Publication:** 2032-11-03 02:00 IST
+**Publication:** 2029-07-01 02:00 IST
 
 ### Caption
 
@@ -368,7 +368,7 @@ Name resolution, routing, transport reachability and application responses are s
 
 **Adaptation:** Related-topic scenario draft · pattern `sharding`
 
-**Publication:** 2032-11-06 02:00 IST
+**Publication:** 2029-07-02 02:00 IST
 
 ### Caption
 
@@ -413,7 +413,7 @@ Horizontal capacity helps only when work can be distributed. Hot keys and indivi
 
 **Adaptation:** Related-topic scenario draft · pattern `compression`
 
-**Publication:** 2032-11-07 02:00 IST
+**Publication:** 2029-07-03 02:00 IST
 
 ### Caption
 
@@ -458,7 +458,7 @@ Quantization reduces numerical precision, while pruning removes selected weights
 
 **Adaptation:** Related-topic scenario draft · pattern `ci-tests`
 
-**Publication:** 2032-11-10 02:00 IST
+**Publication:** 2029-07-04 02:00 IST
 
 ### Caption
 
@@ -503,7 +503,7 @@ Unit, integration, regression and smoke tests provide different evidence. Select
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-state`
 
-**Publication:** 2032-11-13 02:00 IST
+**Publication:** 2029-07-05 02:00 IST
 
 ### Caption
 
@@ -548,7 +548,7 @@ State maps configuration addresses to managed objects and can contain sensitive 
 
 **Adaptation:** Related-topic scenario draft · pattern `disruption`
 
-**Publication:** 2032-11-14 02:00 IST
+**Publication:** 2029-07-06 02:00 IST
 
 ### Caption
 
@@ -593,7 +593,7 @@ PDBs constrain supported voluntary evictions; they do not prevent involuntary fa
 
 **Adaptation:** Related-topic scenario draft · pattern `security-incident`
 
-**Publication:** 2032-11-17 02:00 IST
+**Publication:** 2029-07-07 02:00 IST
 
 ### Caption
 
@@ -638,7 +638,7 @@ Credential exposure requires containment and investigation, not merely file dele
 
 **Adaptation:** Related-topic scenario draft · pattern `alerts`
 
-**Publication:** 2032-11-20 02:00 IST
+**Publication:** 2029-07-08 02:00 IST
 
 ### Caption
 
@@ -683,7 +683,7 @@ Alerts should drive a concrete action. Duration, grouping, suppression and sever
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2032-11-21 02:00 IST
+**Publication:** 2029-07-09 02:00 IST
 
 ### Caption
 
@@ -728,7 +728,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2032-11-24 02:00 IST
+**Publication:** 2029-07-10 02:00 IST
 
 ### Caption
 
@@ -773,7 +773,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2032-11-27 02:00 IST
+**Publication:** 2029-07-11 02:00 IST
 
 ### Caption
 
@@ -818,7 +818,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2032-11-28 02:00 IST
+**Publication:** 2029-07-12 02:00 IST
 
 ### Caption
 
@@ -863,7 +863,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `migration`
 
-**Publication:** 2032-12-01 02:00 IST
+**Publication:** 2029-07-13 02:00 IST
 
 ### Caption
 
@@ -908,7 +908,7 @@ Migrations change more than hosting. Validate data, networking, identity, depend
 
 **Adaptation:** Related-topic scenario draft · pattern `vpc`
 
-**Publication:** 2032-12-04 02:00 IST
+**Publication:** 2029-07-14 02:00 IST
 
 ### Caption
 
@@ -953,7 +953,7 @@ Private addressing, NAT, routing, DNS, firewalls and identity address different 
 
 **Adaptation:** Related-topic scenario draft · pattern `stakeholder`
 
-**Publication:** 2032-12-05 02:00 IST
+**Publication:** 2029-07-15 02:00 IST
 
 ### Caption
 
@@ -998,7 +998,7 @@ Stakeholder work requires translating constraints into choices. Separate non-neg
 
 **Adaptation:** Related-topic scenario draft · pattern `stakeholder`
 
-**Publication:** 2032-12-08 02:00 IST
+**Publication:** 2029-07-16 02:00 IST
 
 ### Caption
 
@@ -1043,7 +1043,7 @@ Stakeholder work requires translating constraints into choices. Separate non-neg
 
 **Adaptation:** Related-topic scenario draft · pattern `stakeholder`
 
-**Publication:** 2032-12-11 02:00 IST
+**Publication:** 2029-07-17 02:00 IST
 
 ### Caption
 
@@ -1088,7 +1088,7 @@ Stakeholder work requires translating constraints into choices. Separate non-neg
 
 **Adaptation:** Related-topic scenario draft · pattern `platform`
 
-**Publication:** 2032-12-12 02:00 IST
+**Publication:** 2029-07-18 02:00 IST
 
 ### Caption
 
@@ -1133,7 +1133,7 @@ A platform is a product for its users. Golden paths should encode useful default
 
 **Adaptation:** Related-topic scenario draft · pattern `gitops`
 
-**Publication:** 2032-12-15 02:00 IST
+**Publication:** 2029-07-19 02:00 IST
 
 ### Caption
 
@@ -1178,7 +1178,7 @@ Reconciliation compares live resources with declared desired state. Emergency ch
 
 **Adaptation:** Related-topic scenario draft · pattern `auc`
 
-**Publication:** 2032-12-18 02:00 IST
+**Publication:** 2029-07-20 02:00 IST
 
 ### Caption
 
@@ -1223,7 +1223,7 @@ ROC-AUC summarizes the ROC curve and reflects how well positive examples rank ab
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2032-12-19 02:00 IST
+**Publication:** 2029-07-21 02:00 IST
 
 ### Caption
 
@@ -1268,7 +1268,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-debug`
 
-**Publication:** 2032-12-22 02:00 IST
+**Publication:** 2029-07-22 02:00 IST
 
 ### Caption
 
@@ -1313,7 +1313,7 @@ Crash loops can come from configuration errors, application exits, failed probes
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-resources`
 
-**Publication:** 2032-12-25 02:00 IST
+**Publication:** 2029-07-23 02:00 IST
 
 ### Caption
 
@@ -1358,7 +1358,7 @@ Memory, CPU scheduling, I/O and resource limits can create different symptoms. A
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-resources`
 
-**Publication:** 2032-12-26 02:00 IST
+**Publication:** 2029-07-24 02:00 IST
 
 ### Caption
 
@@ -1403,7 +1403,7 @@ Memory, CPU scheduling, I/O and resource limits can create different symptoms. A
 
 **Adaptation:** Related-topic scenario draft · pattern `disruption`
 
-**Publication:** 2032-12-29 02:00 IST
+**Publication:** 2029-07-25 02:00 IST
 
 ### Caption
 
@@ -1448,7 +1448,7 @@ PDBs constrain supported voluntary evictions; they do not prevent involuntary fa
 
 **Adaptation:** Related-topic scenario draft · pattern `hpa`
 
-**Publication:** 2033-01-01 02:00 IST
+**Publication:** 2029-07-26 02:00 IST
 
 ### Caption
 
@@ -1493,7 +1493,7 @@ HPA changes replica counts, VPA concerns resource sizing, and node autoscaling a
 
 **Adaptation:** Related-topic scenario draft · pattern `latency-debug`
 
-**Publication:** 2033-01-02 02:00 IST
+**Publication:** 2029-07-27 02:00 IST
 
 ### Caption
 
@@ -1538,7 +1538,7 @@ Temporal correlation helps form hypotheses but is not proof of causation. Trace 
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-data`
 
-**Publication:** 2033-01-05 02:00 IST
+**Publication:** 2029-07-28 02:00 IST
 
 ### Caption
 
@@ -1583,7 +1583,7 @@ Transactional databases, caches and object stores have different interfaces and 
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2033-01-08 02:00 IST
+**Publication:** 2029-07-29 02:00 IST
 
 ### Caption
 
@@ -1628,7 +1628,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-network`
 
-**Publication:** 2033-01-09 02:00 IST
+**Publication:** 2029-07-30 02:00 IST
 
 ### Caption
 
@@ -1673,7 +1673,7 @@ Traffic needs a consistent chain from Service selection to ready endpoints and l
 
 **Adaptation:** Related-topic scenario draft · pattern `workload-kind`
 
-**Publication:** 2033-01-12 02:00 IST
+**Publication:** 2029-07-31 02:00 IST
 
 ### Caption
 
@@ -1718,7 +1718,7 @@ A DaemonSet reconciles a pod on each eligible node. Deployments manage replicate
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2033-01-15 02:00 IST
+**Publication:** 2029-08-01 02:00 IST
 
 ### Caption
 
@@ -1763,7 +1763,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2033-01-16 02:00 IST
+**Publication:** 2029-08-02 02:00 IST
 
 ### Caption
 
@@ -1808,7 +1808,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-plan`
 
-**Publication:** 2033-01-19 02:00 IST
+**Publication:** 2029-08-03 02:00 IST
 
 ### Caption
 
@@ -1853,7 +1853,7 @@ A plan describes proposed changes under current configuration and state; reviewe
 
 **Adaptation:** Related-topic scenario draft · pattern `policy`
 
-**Publication:** 2033-01-22 02:00 IST
+**Publication:** 2029-08-04 02:00 IST
 
 ### Caption
 
@@ -1898,7 +1898,7 @@ Policy enforcement requires a decision that affects resource admission or promot
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-identity`
 
-**Publication:** 2033-01-23 02:00 IST
+**Publication:** 2029-08-05 02:00 IST
 
 ### Caption
 
@@ -1943,7 +1943,7 @@ Namespaces organize resources but do not automatically provide every security bo
 
 **Adaptation:** Related-topic scenario draft · pattern `migration`
 
-**Publication:** 2033-01-26 02:00 IST
+**Publication:** 2029-08-06 02:00 IST
 
 ### Caption
 
@@ -1988,7 +1988,7 @@ Migrations change more than hosting. Validate data, networking, identity, depend
 
 **Adaptation:** Related-topic scenario draft · pattern `compliance`
 
-**Publication:** 2033-01-29 02:00 IST
+**Publication:** 2029-08-07 02:00 IST
 
 ### Caption
 
@@ -2033,7 +2033,7 @@ Provider assurance can support evidence, but customer configurations, access, da
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-identity`
 
-**Publication:** 2033-01-30 02:00 IST
+**Publication:** 2029-08-08 02:00 IST
 
 ### Caption
 
@@ -2078,7 +2078,7 @@ Namespaces organize resources but do not automatically provide every security bo
 
 **Adaptation:** Related-topic scenario draft · pattern `gcp-foundation`
 
-**Publication:** 2033-02-02 02:00 IST
+**Publication:** 2029-08-09 02:00 IST
 
 ### Caption
 
@@ -2123,7 +2123,7 @@ Platform readiness requires a coherent operating model across access, delivery, 
 
 **Adaptation:** Related-topic scenario draft · pattern `workload-kind`
 
-**Publication:** 2033-02-05 02:00 IST
+**Publication:** 2029-08-10 02:00 IST
 
 ### Caption
 
@@ -2168,7 +2168,7 @@ A DaemonSet reconciles a pod on each eligible node. Deployments manage replicate
 
 **Adaptation:** Related-topic scenario draft · pattern `compression`
 
-**Publication:** 2033-02-06 02:00 IST
+**Publication:** 2029-08-11 02:00 IST
 
 ### Caption
 
@@ -2213,7 +2213,7 @@ Quantization reduces numerical precision, while pruning removes selected weights
 
 **Adaptation:** Related-topic scenario draft · pattern `delivery-metrics`
 
-**Publication:** 2033-02-09 02:00 IST
+**Publication:** 2029-08-12 02:00 IST
 
 ### Caption
 
@@ -2258,7 +2258,7 @@ Delivery measures answer different questions: speed, throughput, failure impact 
 
 **Adaptation:** Related-topic scenario draft · pattern `dr`
 
-**Publication:** 2033-02-12 02:00 IST
+**Publication:** 2029-08-13 02:00 IST
 
 ### Caption
 
@@ -2303,7 +2303,7 @@ Replication can copy unwanted changes and does not replace all backup needs. Rec
 
 **Adaptation:** Related-topic scenario draft · pattern `dr`
 
-**Publication:** 2033-02-13 02:00 IST
+**Publication:** 2029-08-14 02:00 IST
 
 ### Caption
 
@@ -2348,7 +2348,7 @@ Replication can copy unwanted changes and does not replace all backup needs. Rec
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-edge`
 
-**Publication:** 2033-02-16 02:00 IST
+**Publication:** 2029-08-15 02:00 IST
 
 ### Caption
 
@@ -2393,7 +2393,7 @@ Load balancing distributes traffic; filtering, caching, throttling and authoriza
 
 **Adaptation:** Related-topic scenario draft · pattern `tls`
 
-**Publication:** 2033-02-19 02:00 IST
+**Publication:** 2029-08-16 02:00 IST
 
 ### Caption
 
@@ -2438,7 +2438,7 @@ Encrypted transport and peer authentication are related but distinct. Certificat
 
 **Adaptation:** Related-topic scenario draft · pattern `gcp-foundation`
 
-**Publication:** 2033-02-20 02:00 IST
+**Publication:** 2029-08-17 02:00 IST
 
 ### Caption
 
@@ -2483,7 +2483,7 @@ Platform readiness requires a coherent operating model across access, delivery, 
 
 **Adaptation:** Related-topic scenario draft · pattern `platform`
 
-**Publication:** 2033-02-23 02:00 IST
+**Publication:** 2029-08-18 02:00 IST
 
 ### Caption
 
@@ -2528,7 +2528,7 @@ A platform is a product for its users. Golden paths should encode useful default
 
 **Adaptation:** Related-topic scenario draft · pattern `gcp-foundation`
 
-**Publication:** 2033-02-26 02:00 IST
+**Publication:** 2029-08-19 02:00 IST
 
 ### Caption
 
@@ -2573,7 +2573,7 @@ Platform readiness requires a coherent operating model across access, delivery, 
 
 **Adaptation:** Related-topic scenario draft · pattern `slo`
 
-**Publication:** 2033-02-27 02:00 IST
+**Publication:** 2029-08-20 02:00 IST
 
 ### Caption
 
@@ -2618,7 +2618,7 @@ An SLI measures a defined aspect of service behavior; an SLO sets a target over 
 
 **Adaptation:** Related-topic scenario draft · pattern `finops`
 
-**Publication:** 2033-03-02 02:00 IST
+**Publication:** 2029-08-21 02:00 IST
 
 ### Caption
 
@@ -2663,7 +2663,7 @@ Cost reduction starts with allocation and measurement. Commitments suit predicta
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2033-03-05 02:00 IST
+**Publication:** 2029-08-22 02:00 IST
 
 ### Caption
 
@@ -2708,7 +2708,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-process`
 
-**Publication:** 2033-03-06 02:00 IST
+**Publication:** 2029-08-23 02:00 IST
 
 ### Caption
 
@@ -2753,7 +2753,7 @@ System state, process status and logs help distinguish startup configuration, pe
 
 **Adaptation:** Related-topic scenario draft · pattern `workload-kind`
 
-**Publication:** 2033-03-09 02:00 IST
+**Publication:** 2029-08-24 02:00 IST
 
 ### Caption
 
@@ -2798,7 +2798,7 @@ A DaemonSet reconciles a pod on each eligible node. Deployments manage replicate
 
 **Adaptation:** Related-topic scenario draft · pattern `ownership`
 
-**Publication:** 2033-03-12 02:00 IST
+**Publication:** 2029-08-25 02:00 IST
 
 ### Caption
 
@@ -2843,7 +2843,7 @@ Ownership includes communication, decisions, delivery and follow-through. Use co
 
 **Adaptation:** Related-topic scenario draft · pattern `ownership`
 
-**Publication:** 2033-03-13 02:00 IST
+**Publication:** 2029-08-26 02:00 IST
 
 ### Caption
 
@@ -2888,7 +2888,7 @@ Ownership includes communication, decisions, delivery and follow-through. Use co
 
 **Adaptation:** Related-topic scenario draft · pattern `ownership`
 
-**Publication:** 2033-03-16 02:00 IST
+**Publication:** 2029-08-27 02:00 IST
 
 ### Caption
 
@@ -2933,7 +2933,7 @@ Ownership includes communication, decisions, delivery and follow-through. Use co
 
 **Adaptation:** Related-topic scenario draft · pattern `ownership`
 
-**Publication:** 2033-03-19 02:00 IST
+**Publication:** 2029-08-28 02:00 IST
 
 ### Caption
 
@@ -2978,7 +2978,7 @@ Ownership includes communication, decisions, delivery and follow-through. Use co
 
 **Adaptation:** Related-topic scenario draft · pattern `ownership`
 
-**Publication:** 2033-03-20 02:00 IST
+**Publication:** 2029-08-29 02:00 IST
 
 ### Caption
 
@@ -3023,7 +3023,7 @@ Ownership includes communication, decisions, delivery and follow-through. Use co
 
 **Adaptation:** Related-topic scenario draft · pattern `ownership`
 
-**Publication:** 2033-03-23 02:00 IST
+**Publication:** 2029-08-30 02:00 IST
 
 ### Caption
 
@@ -3068,7 +3068,7 @@ Ownership includes communication, decisions, delivery and follow-through. Use co
 
 **Adaptation:** Related-topic scenario draft · pattern `ownership`
 
-**Publication:** 2033-03-26 02:00 IST
+**Publication:** 2029-08-31 02:00 IST
 
 ### Caption
 
@@ -3113,7 +3113,7 @@ Ownership includes communication, decisions, delivery and follow-through. Use co
 
 **Adaptation:** Related-topic scenario draft · pattern `ownership`
 
-**Publication:** 2033-03-27 02:00 IST
+**Publication:** 2029-09-01 02:00 IST
 
 ### Caption
 
@@ -3158,7 +3158,7 @@ Ownership includes communication, decisions, delivery and follow-through. Use co
 
 **Adaptation:** Related-topic scenario draft · pattern `ownership`
 
-**Publication:** 2033-03-30 02:00 IST
+**Publication:** 2029-09-02 02:00 IST
 
 ### Caption
 
@@ -3203,7 +3203,7 @@ Ownership includes communication, decisions, delivery and follow-through. Use co
 
 **Adaptation:** Related-topic scenario draft · pattern `ownership`
 
-**Publication:** 2033-04-02 02:00 IST
+**Publication:** 2029-09-03 02:00 IST
 
 ### Caption
 
@@ -3248,7 +3248,7 @@ Ownership includes communication, decisions, delivery and follow-through. Use co
 
 **Adaptation:** Related-topic scenario draft · pattern `ownership`
 
-**Publication:** 2033-04-03 02:00 IST
+**Publication:** 2029-09-04 02:00 IST
 
 ### Caption
 
@@ -3293,7 +3293,7 @@ Ownership includes communication, decisions, delivery and follow-through. Use co
 
 **Adaptation:** Related-topic scenario draft · pattern `ownership`
 
-**Publication:** 2033-04-06 02:00 IST
+**Publication:** 2029-09-05 02:00 IST
 
 ### Caption
 
@@ -3338,7 +3338,7 @@ Ownership includes communication, decisions, delivery and follow-through. Use co
 
 **Adaptation:** Related-topic scenario draft · pattern `ownership`
 
-**Publication:** 2033-04-09 02:00 IST
+**Publication:** 2029-09-06 02:00 IST
 
 ### Caption
 
@@ -3383,7 +3383,7 @@ Ownership includes communication, decisions, delivery and follow-through. Use co
 
 **Adaptation:** Related-topic scenario draft · pattern `platform`
 
-**Publication:** 2033-04-10 02:00 IST
+**Publication:** 2029-09-07 02:00 IST
 
 ### Caption
 
@@ -3428,7 +3428,7 @@ A platform is a product for its users. Golden paths should encode useful default
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2033-04-13 02:00 IST
+**Publication:** 2029-09-08 02:00 IST
 
 ### Caption
 
@@ -3473,7 +3473,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `ownership`
 
-**Publication:** 2033-04-16 02:00 IST
+**Publication:** 2029-09-09 02:00 IST
 
 ### Caption
 
@@ -3518,7 +3518,7 @@ Ownership includes communication, decisions, delivery and follow-through. Use co
 
 **Adaptation:** Related-topic scenario draft · pattern `platform`
 
-**Publication:** 2033-04-17 02:00 IST
+**Publication:** 2029-09-10 02:00 IST
 
 ### Caption
 
@@ -3563,7 +3563,7 @@ A platform is a product for its users. Golden paths should encode useful default
 
 **Adaptation:** Related-topic scenario draft · pattern `chaos`
 
-**Publication:** 2033-04-20 02:00 IST
+**Publication:** 2029-09-11 02:00 IST
 
 ### Caption
 
@@ -3608,7 +3608,7 @@ Resilience experiments should produce evidence about a defined failure response.
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2033-04-23 02:00 IST
+**Publication:** 2029-09-12 02:00 IST
 
 ### Caption
 
@@ -3653,7 +3653,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2033-04-24 02:00 IST
+**Publication:** 2029-09-13 02:00 IST
 
 ### Caption
 
@@ -3698,7 +3698,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `gcp-foundation`
 
-**Publication:** 2033-04-27 02:00 IST
+**Publication:** 2029-09-14 02:00 IST
 
 ### Caption
 
@@ -3743,7 +3743,7 @@ Platform readiness requires a coherent operating model across access, delivery, 
 
 **Adaptation:** Related-topic scenario draft · pattern `etcd`
 
-**Publication:** 2033-04-30 02:00 IST
+**Publication:** 2029-09-15 02:00 IST
 
 ### Caption
 
@@ -3788,7 +3788,7 @@ Majority-based consensus avoids conflicting committed histories by requiring a q
 
 **Adaptation:** Related-topic scenario draft · pattern `dr`
 
-**Publication:** 2033-05-01 02:00 IST
+**Publication:** 2029-09-16 02:00 IST
 
 ### Caption
 
@@ -3833,7 +3833,7 @@ Replication can copy unwanted changes and does not replace all backup needs. Rec
 
 **Adaptation:** Related-topic scenario draft · pattern `dr`
 
-**Publication:** 2033-05-04 02:00 IST
+**Publication:** 2029-09-17 02:00 IST
 
 ### Caption
 
@@ -3878,7 +3878,7 @@ Replication can copy unwanted changes and does not replace all backup needs. Rec
 
 **Adaptation:** Related-topic scenario draft · pattern `inference`
 
-**Publication:** 2033-05-07 02:00 IST
+**Publication:** 2029-09-18 02:00 IST
 
 ### Caption
 
@@ -3923,7 +3923,7 @@ End-to-end latency includes more than model execution. Batching, concurrency and
 
 **Adaptation:** Related-topic scenario draft · pattern `compression`
 
-**Publication:** 2033-05-08 02:00 IST
+**Publication:** 2029-09-19 02:00 IST
 
 ### Caption
 
@@ -3968,7 +3968,7 @@ Quantization reduces numerical precision, while pruning removes selected weights
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2033-05-11 02:00 IST
+**Publication:** 2029-09-20 02:00 IST
 
 ### Caption
 
@@ -4013,7 +4013,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-monitor`
 
-**Publication:** 2033-05-14 02:00 IST
+**Publication:** 2029-09-21 02:00 IST
 
 ### Caption
 
@@ -4058,7 +4058,7 @@ System health and predictive quality are different dimensions. Join predictions 
 
 **Adaptation:** Related-topic scenario draft · pattern `data-drift`
 
-**Publication:** 2033-05-15 02:00 IST
+**Publication:** 2029-09-22 02:00 IST
 
 ### Caption
 
@@ -4103,7 +4103,7 @@ An input shift can result from a genuine population change or a broken data pipe
 
 **Adaptation:** Related-topic scenario draft · pattern `feature-parity`
 
-**Publication:** 2033-05-18 02:00 IST
+**Publication:** 2029-09-23 02:00 IST
 
 ### Caption
 
@@ -4148,7 +4148,7 @@ Training-serving skew can come from different transformations, time windows or d
 
 **Adaptation:** Related-topic scenario draft · pattern `migration`
 
-**Publication:** 2033-05-21 02:00 IST
+**Publication:** 2029-09-24 02:00 IST
 
 ### Caption
 
@@ -4193,7 +4193,7 @@ Migrations change more than hosting. Validate data, networking, identity, depend
 
 **Adaptation:** Related-topic scenario draft · pattern `gitops`
 
-**Publication:** 2033-05-22 02:00 IST
+**Publication:** 2029-09-25 02:00 IST
 
 ### Caption
 
@@ -4238,7 +4238,7 @@ Reconciliation compares live resources with declared desired state. Emergency ch
 
 **Adaptation:** Related-topic scenario draft · pattern `platform`
 
-**Publication:** 2033-05-25 02:00 IST
+**Publication:** 2029-09-26 02:00 IST
 
 ### Caption
 
@@ -4283,7 +4283,7 @@ A platform is a product for its users. Golden paths should encode useful default
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2033-05-28 02:00 IST
+**Publication:** 2029-09-27 02:00 IST
 
 ### Caption
 
@@ -4328,7 +4328,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `finops`
 
-**Publication:** 2033-05-29 02:00 IST
+**Publication:** 2029-09-28 02:00 IST
 
 ### Caption
 
@@ -4373,7 +4373,7 @@ Cost reduction starts with allocation and measurement. Commitments suit predicta
 
 **Adaptation:** Related-topic scenario draft · pattern `compliance`
 
-**Publication:** 2033-06-01 02:00 IST
+**Publication:** 2029-09-29 02:00 IST
 
 ### Caption
 
@@ -4418,7 +4418,7 @@ Provider assurance can support evidence, but customer configurations, access, da
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2033-06-04 02:00 IST
+**Publication:** 2029-09-30 02:00 IST
 
 ### Caption
 
@@ -4463,7 +4463,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `stakeholder`
 
-**Publication:** 2033-06-05 02:00 IST
+**Publication:** 2029-10-01 02:00 IST
 
 ### Caption
 
@@ -4508,7 +4508,7 @@ Stakeholder work requires translating constraints into choices. Separate non-neg
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2033-06-08 02:00 IST
+**Publication:** 2029-10-02 02:00 IST
 
 ### Caption
 
@@ -4553,7 +4553,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2033-06-11 02:00 IST
+**Publication:** 2029-10-03 02:00 IST
 
 ### Caption
 
@@ -4598,7 +4598,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `multi-cluster`
 
-**Publication:** 2033-06-12 02:00 IST
+**Publication:** 2029-10-04 02:00 IST
 
 ### Caption
 
@@ -4643,7 +4643,7 @@ Availability depends on the complete dependency graph, not just workload replica
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-resources`
 
-**Publication:** 2033-06-15 02:00 IST
+**Publication:** 2029-10-05 02:00 IST
 
 ### Caption
 
@@ -4688,7 +4688,7 @@ Memory, CPU scheduling, I/O and resource limits can create different symptoms. A
 
 **Adaptation:** Related-topic scenario draft · pattern `storage`
 
-**Publication:** 2033-06-18 02:00 IST
+**Publication:** 2029-10-06 02:00 IST
 
 ### Caption
 
@@ -4733,7 +4733,7 @@ Container writable layers are not a durable data strategy. Persistent volumes, m
 
 **Adaptation:** Related-topic scenario draft · pattern `routing`
 
-**Publication:** 2033-06-19 02:00 IST
+**Publication:** 2029-10-07 02:00 IST
 
 ### Caption
 
@@ -4778,7 +4778,7 @@ Name resolution, routing, transport reachability and application responses are s
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-network`
 
-**Publication:** 2033-06-22 02:00 IST
+**Publication:** 2029-10-08 02:00 IST
 
 ### Caption
 
@@ -4823,7 +4823,7 @@ Traffic needs a consistent chain from Service selection to ready endpoints and l
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2033-06-25 02:00 IST
+**Publication:** 2029-10-09 02:00 IST
 
 ### Caption
 
@@ -4868,7 +4868,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `rollout`
 
-**Publication:** 2033-06-26 02:00 IST
+**Publication:** 2029-10-10 02:00 IST
 
 ### Caption
 
@@ -4913,7 +4913,7 @@ Progressive exposure limits blast radius only when coupled with meaningful compa
 
 **Adaptation:** Related-topic scenario draft · pattern `policy`
 
-**Publication:** 2033-06-29 02:00 IST
+**Publication:** 2029-10-11 02:00 IST
 
 ### Caption
 
@@ -4958,7 +4958,7 @@ Policy enforcement requires a decision that affects resource admission or promot
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-identity`
 
-**Publication:** 2033-07-02 02:00 IST
+**Publication:** 2029-10-12 02:00 IST
 
 ### Caption
 
@@ -5003,7 +5003,7 @@ Namespaces organize resources but do not automatically provide every security bo
 
 **Adaptation:** Related-topic scenario draft · pattern `security-incident`
 
-**Publication:** 2033-07-03 02:00 IST
+**Publication:** 2029-10-13 02:00 IST
 
 ### Caption
 
@@ -5048,7 +5048,7 @@ Credential exposure requires containment and investigation, not merely file dele
 
 **Adaptation:** Related-topic scenario draft · pattern `compliance`
 
-**Publication:** 2033-07-06 02:00 IST
+**Publication:** 2029-10-14 02:00 IST
 
 ### Caption
 
@@ -5093,7 +5093,7 @@ Provider assurance can support evidence, but customer configurations, access, da
 
 **Adaptation:** Related-topic scenario draft · pattern `compliance`
 
-**Publication:** 2033-07-09 02:00 IST
+**Publication:** 2029-10-15 02:00 IST
 
 ### Caption
 
@@ -5138,7 +5138,7 @@ Provider assurance can support evidence, but customer configurations, access, da
 
 **Adaptation:** Related-topic scenario draft · pattern `stakeholder`
 
-**Publication:** 2033-07-10 02:00 IST
+**Publication:** 2029-10-16 02:00 IST
 
 ### Caption
 
@@ -5183,7 +5183,7 @@ Stakeholder work requires translating constraints into choices. Separate non-neg
 
 **Adaptation:** Related-topic scenario draft · pattern `stakeholder`
 
-**Publication:** 2033-07-13 02:00 IST
+**Publication:** 2029-10-17 02:00 IST
 
 ### Caption
 
@@ -5228,7 +5228,7 @@ Stakeholder work requires translating constraints into choices. Separate non-neg
 
 **Adaptation:** Related-topic scenario draft · pattern `stakeholder`
 
-**Publication:** 2033-07-16 02:00 IST
+**Publication:** 2029-10-18 02:00 IST
 
 ### Caption
 
@@ -5273,7 +5273,7 @@ Stakeholder work requires translating constraints into choices. Separate non-neg
 
 **Adaptation:** Related-topic scenario draft · pattern `stakeholder`
 
-**Publication:** 2033-07-17 02:00 IST
+**Publication:** 2029-10-19 02:00 IST
 
 ### Caption
 
@@ -5318,7 +5318,7 @@ Stakeholder work requires translating constraints into choices. Separate non-neg
 
 **Adaptation:** Related-topic scenario draft · pattern `platform`
 
-**Publication:** 2033-07-20 02:00 IST
+**Publication:** 2029-10-20 02:00 IST
 
 ### Caption
 
@@ -5363,7 +5363,7 @@ A platform is a product for its users. Golden paths should encode useful default
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2033-07-23 02:00 IST
+**Publication:** 2029-10-21 02:00 IST
 
 ### Caption
 
@@ -5408,7 +5408,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `platform`
 
-**Publication:** 2033-07-24 02:00 IST
+**Publication:** 2029-10-22 02:00 IST
 
 ### Caption
 
@@ -5453,7 +5453,7 @@ A platform is a product for its users. Golden paths should encode useful default
 
 **Adaptation:** Related-topic scenario draft · pattern `platform`
 
-**Publication:** 2033-07-27 02:00 IST
+**Publication:** 2029-10-23 02:00 IST
 
 ### Caption
 
@@ -5498,7 +5498,7 @@ A platform is a product for its users. Golden paths should encode useful default
 
 **Adaptation:** Related-topic scenario draft · pattern `linux-process`
 
-**Publication:** 2033-07-30 02:00 IST
+**Publication:** 2029-10-24 02:00 IST
 
 ### Caption
 
@@ -5543,7 +5543,7 @@ System state, process status and logs help distinguish startup configuration, pe
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2033-07-31 02:00 IST
+**Publication:** 2029-10-25 02:00 IST
 
 ### Caption
 
@@ -5588,7 +5588,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `workload-kind`
 
-**Publication:** 2033-08-03 02:00 IST
+**Publication:** 2029-10-26 02:00 IST
 
 ### Caption
 
@@ -5633,7 +5633,7 @@ A DaemonSet reconciles a pod on each eligible node. Deployments manage replicate
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2033-08-06 02:00 IST
+**Publication:** 2029-10-27 02:00 IST
 
 ### Caption
 
@@ -5678,7 +5678,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2033-08-07 02:00 IST
+**Publication:** 2029-10-28 02:00 IST
 
 ### Caption
 
@@ -5723,7 +5723,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `sharding`
 
-**Publication:** 2033-08-10 02:00 IST
+**Publication:** 2029-10-29 02:00 IST
 
 ### Caption
 
@@ -5768,7 +5768,7 @@ Horizontal capacity helps only when work can be distributed. Hot keys and indivi
 
 **Adaptation:** Related-topic scenario draft · pattern `migration`
 
-**Publication:** 2033-08-13 02:00 IST
+**Publication:** 2029-10-30 02:00 IST
 
 ### Caption
 
@@ -5813,7 +5813,7 @@ Migrations change more than hosting. Validate data, networking, identity, depend
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2033-08-14 02:00 IST
+**Publication:** 2029-10-31 02:00 IST
 
 ### Caption
 
@@ -5858,7 +5858,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2033-08-17 02:00 IST
+**Publication:** 2029-11-01 02:00 IST
 
 ### Caption
 
@@ -5903,7 +5903,7 @@ Reproducibility requires a linked record of code, data, configuration and enviro
 
 **Adaptation:** Related-topic scenario draft · pattern `pubsub`
 
-**Publication:** 2033-08-20 02:00 IST
+**Publication:** 2029-11-02 02:00 IST
 
 ### Caption
 
@@ -5948,7 +5948,7 @@ Many delivery configurations allow duplicates. Broker delivery guarantees do not
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2033-08-21 02:00 IST
+**Publication:** 2029-11-03 02:00 IST
 
 ### Caption
 
@@ -5993,7 +5993,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Related-topic scenario draft · pattern `compression`
 
-**Publication:** 2033-08-24 02:00 IST
+**Publication:** 2029-11-04 02:00 IST
 
 ### Caption
 
@@ -6038,7 +6038,7 @@ Quantization reduces numerical precision, while pruning removes selected weights
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2033-08-27 02:00 IST
+**Publication:** 2029-11-05 02:00 IST
 
 ### Caption
 
@@ -6083,7 +6083,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `stakeholder`
 
-**Publication:** 2033-08-28 02:00 IST
+**Publication:** 2029-11-06 02:00 IST
 
 ### Caption
 
@@ -6128,7 +6128,7 @@ Stakeholder work requires translating constraints into choices. Separate non-neg
 
 **Adaptation:** Related-topic scenario draft · pattern `platform`
 
-**Publication:** 2033-08-31 02:00 IST
+**Publication:** 2029-11-07 02:00 IST
 
 ### Caption
 
@@ -6173,7 +6173,7 @@ A platform is a product for its users. Golden paths should encode useful default
 
 **Adaptation:** Related-topic scenario draft · pattern `platform`
 
-**Publication:** 2033-09-03 02:00 IST
+**Publication:** 2029-11-08 02:00 IST
 
 ### Caption
 
@@ -6218,7 +6218,7 @@ A platform is a product for its users. Golden paths should encode useful default
 
 **Adaptation:** Related-topic scenario draft · pattern `platform`
 
-**Publication:** 2033-09-04 02:00 IST
+**Publication:** 2029-11-09 02:00 IST
 
 ### Caption
 
@@ -6263,7 +6263,7 @@ A platform is a product for its users. Golden paths should encode useful default
 
 **Adaptation:** Related-topic scenario draft · pattern `ml-lineage`
 
-**Publication:** 2033-09-07 02:00 IST
+**Publication:** 2029-11-10 02:00 IST
 
 ### Caption
 

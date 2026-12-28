@@ -8,7 +8,7 @@ Related-topic adaptations. Shared scenario patterns and scheduled dates are iden
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-service-choice`
 
-**Publication:** 2030-10-02 02:00 IST
+**Publication:** 2028-08-08 02:00 IST
 
 ### Caption
 
@@ -53,7 +53,7 @@ A container format does not determine the required hosting platform. Managed ser
 
 **Adaptation:** Related-topic scenario draft · pattern `dr`
 
-**Publication:** 2030-10-05 02:00 IST
+**Publication:** 2028-08-09 02:00 IST
 
 ### Caption
 
@@ -98,7 +98,7 @@ Replication can copy unwanted changes and does not replace all backup needs. Rec
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-compute-engine`
 
-**Publication:** 2030-10-06 02:00 IST
+**Publication:** 2028-08-10 02:00 IST
 
 ### Caption
 
@@ -143,7 +143,7 @@ Compute Engine fits this requirement because its role is virtual-machine instanc
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-google-kubernetes-engine`
 
-**Publication:** 2030-10-09 02:00 IST
+**Publication:** 2028-08-11 02:00 IST
 
 ### Caption
 
@@ -188,7 +188,7 @@ Google Kubernetes Engine fits this requirement because its role is managed Kuber
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-cloud-run`
 
-**Publication:** 2030-10-12 02:00 IST
+**Publication:** 2028-08-12 02:00 IST
 
 ### Caption
 
@@ -233,7 +233,7 @@ Cloud Run fits this requirement because its role is managed execution of support
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-service-choice`
 
-**Publication:** 2030-10-13 02:00 IST
+**Publication:** 2028-08-13 02:00 IST
 
 ### Caption
 
@@ -278,7 +278,7 @@ A container format does not determine the required hosting platform. Managed ser
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-service-choice`
 
-**Publication:** 2030-10-16 02:00 IST
+**Publication:** 2028-08-14 02:00 IST
 
 ### Caption
 
@@ -323,7 +323,7 @@ A container format does not determine the required hosting platform. Managed ser
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-pub-sub`
 
-**Publication:** 2030-10-19 02:00 IST
+**Publication:** 2028-08-15 02:00 IST
 
 ### Caption
 
@@ -368,7 +368,7 @@ Pub/Sub fits this requirement because its role is asynchronous message exchange 
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-bigquery`
 
-**Publication:** 2030-10-20 02:00 IST
+**Publication:** 2028-08-16 02:00 IST
 
 ### Caption
 
@@ -413,7 +413,7 @@ BigQuery fits this requirement because its role is managed analytical queries ov
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-cloud-storage`
 
-**Publication:** 2030-10-23 02:00 IST
+**Publication:** 2028-08-17 02:00 IST
 
 ### Caption
 
@@ -458,7 +458,7 @@ Cloud Storage fits this requirement because its role is durable object storage a
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-filestore`
 
-**Publication:** 2030-10-26 02:00 IST
+**Publication:** 2028-08-18 02:00 IST
 
 ### Caption
 
@@ -503,7 +503,7 @@ Filestore fits this requirement because its role is managed shared file storage 
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-cloud-sql`
 
-**Publication:** 2030-10-27 02:00 IST
+**Publication:** 2028-08-19 02:00 IST
 
 ### Caption
 
@@ -548,7 +548,7 @@ Cloud SQL fits this requirement because its role is a managed relational databas
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-spanner`
 
-**Publication:** 2030-10-30 02:00 IST
+**Publication:** 2028-08-20 02:00 IST
 
 ### Caption
 
@@ -593,7 +593,7 @@ Spanner fits this requirement because its role is a distributed relational datab
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-firestore`
 
-**Publication:** 2030-11-02 02:00 IST
+**Publication:** 2028-08-21 02:00 IST
 
 ### Caption
 
@@ -638,7 +638,7 @@ Firestore fits this requirement because its role is a managed document database 
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-memorystore`
 
-**Publication:** 2030-11-03 02:00 IST
+**Publication:** 2028-08-22 02:00 IST
 
 ### Caption
 
@@ -683,7 +683,7 @@ Memorystore fits this requirement because its role is managed in-memory data-ser
 
 **Adaptation:** Related-topic scenario draft · pattern `vpc`
 
-**Publication:** 2030-11-06 02:00 IST
+**Publication:** 2028-08-23 02:00 IST
 
 ### Caption
 
@@ -728,7 +728,7 @@ Private addressing, NAT, routing, DNS, firewalls and identity address different 
 
 **Adaptation:** Related-topic scenario draft · pattern `vpc`
 
-**Publication:** 2030-11-09 02:00 IST
+**Publication:** 2028-08-24 02:00 IST
 
 ### Caption
 
@@ -773,7 +773,7 @@ Private addressing, NAT, routing, DNS, firewalls and identity address different 
 
 **Adaptation:** Related-topic scenario draft · pattern `vpc`
 
-**Publication:** 2030-11-10 02:00 IST
+**Publication:** 2028-08-25 02:00 IST
 
 ### Caption
 
@@ -818,7 +818,7 @@ Private addressing, NAT, routing, DNS, firewalls and identity address different 
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-cloud-nat`
 
-**Publication:** 2030-11-13 02:00 IST
+**Publication:** 2028-08-26 02:00 IST
 
 ### Caption
 
@@ -863,7 +863,7 @@ Cloud NAT fits this requirement because its role is supported outbound address t
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-cloud-router`
 
-**Publication:** 2030-11-16 02:00 IST
+**Publication:** 2028-08-27 02:00 IST
 
 ### Caption
 
@@ -908,7 +908,7 @@ Cloud Router fits this requirement because its role is managed dynamic route exc
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2030-11-17 02:00 IST
+**Publication:** 2028-08-28 02:00 IST
 
 ### Caption
 
@@ -953,7 +953,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2030-11-20 02:00 IST
+**Publication:** 2028-08-29 02:00 IST
 
 ### Caption
 
@@ -998,7 +998,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2030-11-23 02:00 IST
+**Publication:** 2028-08-30 02:00 IST
 
 ### Caption
 
@@ -1043,7 +1043,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Related-topic scenario draft · pattern `policy`
 
-**Publication:** 2030-11-24 02:00 IST
+**Publication:** 2028-08-31 02:00 IST
 
 ### Caption
 
@@ -1088,7 +1088,7 @@ Policy enforcement requires a decision that affects resource admission or promot
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-cloud-armor`
 
-**Publication:** 2030-11-27 02:00 IST
+**Publication:** 2028-09-01 02:00 IST
 
 ### Caption
 
@@ -1133,7 +1133,7 @@ Cloud Armor fits this requirement because its role is supported security filteri
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2030-11-30 02:00 IST
+**Publication:** 2028-09-02 02:00 IST
 
 ### Caption
 
@@ -1178,7 +1178,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-edge`
 
-**Publication:** 2030-12-01 02:00 IST
+**Publication:** 2028-09-03 02:00 IST
 
 ### Caption
 
@@ -1223,7 +1223,7 @@ Load balancing distributes traffic; filtering, caching, throttling and authoriza
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-edge`
 
-**Publication:** 2030-12-04 02:00 IST
+**Publication:** 2028-09-04 02:00 IST
 
 ### Caption
 
@@ -1268,7 +1268,7 @@ Load balancing distributes traffic; filtering, caching, throttling and authoriza
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-edge`
 
-**Publication:** 2030-12-07 02:00 IST
+**Publication:** 2028-09-05 02:00 IST
 
 ### Caption
 
@@ -1313,7 +1313,7 @@ Load balancing distributes traffic; filtering, caching, throttling and authoriza
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-edge`
 
-**Publication:** 2030-12-08 02:00 IST
+**Publication:** 2028-09-06 02:00 IST
 
 ### Caption
 
@@ -1358,7 +1358,7 @@ Load balancing distributes traffic; filtering, caching, throttling and authoriza
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-cloud-dns`
 
-**Publication:** 2030-12-11 02:00 IST
+**Publication:** 2028-09-07 02:00 IST
 
 ### Caption
 
@@ -1403,7 +1403,7 @@ Cloud DNS fits this requirement because its role is managed DNS zones and record
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-cloud-monitoring`
 
-**Publication:** 2030-12-14 02:00 IST
+**Publication:** 2028-09-08 02:00 IST
 
 ### Caption
 
@@ -1448,7 +1448,7 @@ Cloud Monitoring fits this requirement because its role is collection and analys
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-cloud-logging`
 
-**Publication:** 2030-12-15 02:00 IST
+**Publication:** 2028-09-09 02:00 IST
 
 ### Caption
 
@@ -1493,7 +1493,7 @@ Cloud Logging fits this requirement because its role is managed collection, stor
 
 **Adaptation:** Related-topic scenario draft · pattern `latency-debug`
 
-**Publication:** 2030-12-18 02:00 IST
+**Publication:** 2028-09-10 02:00 IST
 
 ### Caption
 
@@ -1538,7 +1538,7 @@ Temporal correlation helps form hypotheses but is not proof of causation. Trace 
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-cloud-trace`
 
-**Publication:** 2030-12-21 02:00 IST
+**Publication:** 2028-09-11 02:00 IST
 
 ### Caption
 
@@ -1583,7 +1583,7 @@ Cloud Trace fits this requirement because its role is inspection of request trac
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-cloud-profiler`
 
-**Publication:** 2030-12-22 02:00 IST
+**Publication:** 2028-09-12 02:00 IST
 
 ### Caption
 
@@ -1628,7 +1628,7 @@ Cloud Profiler fits this requirement because its role is profiling information a
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-service-choice`
 
-**Publication:** 2030-12-25 02:00 IST
+**Publication:** 2028-09-13 02:00 IST
 
 ### Caption
 
@@ -1673,7 +1673,7 @@ A container format does not determine the required hosting platform. Managed ser
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-packaging`
 
-**Publication:** 2030-12-28 02:00 IST
+**Publication:** 2028-09-14 02:00 IST
 
 ### Caption
 
@@ -1718,7 +1718,7 @@ Templating and reconciliation help produce or manage resources, but admission va
 
 **Adaptation:** Related-topic scenario draft · pattern `workload-kind`
 
-**Publication:** 2030-12-29 02:00 IST
+**Publication:** 2028-09-15 02:00 IST
 
 ### Caption
 
@@ -1763,7 +1763,7 @@ A DaemonSet reconciles a pod on each eligible node. Deployments manage replicate
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-artifact-registry`
 
-**Publication:** 2031-01-01 02:00 IST
+**Publication:** 2028-09-16 02:00 IST
 
 ### Caption
 
@@ -1808,7 +1808,7 @@ Artifact Registry fits this requirement because its role is managed storage and 
 
 **Adaptation:** Related-topic scenario draft · pattern `image-registry`
 
-**Publication:** 2031-01-04 02:00 IST
+**Publication:** 2028-09-17 02:00 IST
 
 ### Caption
 
@@ -1853,7 +1853,7 @@ A content digest identifies particular bytes; tags are references that may be mu
 
 **Adaptation:** Related-topic scenario draft · pattern `image-registry`
 
-**Publication:** 2031-01-05 02:00 IST
+**Publication:** 2028-09-18 02:00 IST
 
 ### Caption
 
@@ -1898,7 +1898,7 @@ A content digest identifies particular bytes; tags are references that may be mu
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-cloud-build`
 
-**Publication:** 2031-01-08 02:00 IST
+**Publication:** 2028-09-19 02:00 IST
 
 ### Caption
 
@@ -1943,7 +1943,7 @@ Cloud Build fits this requirement because its role is managed execution of build
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-secret-manager`
 
-**Publication:** 2031-01-11 02:00 IST
+**Publication:** 2028-09-20 02:00 IST
 
 ### Caption
 
@@ -1988,7 +1988,7 @@ Secret Manager fits this requirement because its role is managed storage, access
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-dataflow`
 
-**Publication:** 2031-01-12 02:00 IST
+**Publication:** 2028-09-21 02:00 IST
 
 ### Caption
 
@@ -2033,7 +2033,7 @@ Dataflow fits this requirement because its role is managed execution of data-pro
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-dataproc`
 
-**Publication:** 2031-01-15 02:00 IST
+**Publication:** 2028-09-22 02:00 IST
 
 ### Caption
 
@@ -2078,7 +2078,7 @@ Dataproc fits this requirement because its role is managed processing environmen
 
 **Adaptation:** Related-topic scenario draft · pattern `bigquery`
 
-**Publication:** 2031-01-18 02:00 IST
+**Publication:** 2028-09-23 02:00 IST
 
 ### Caption
 
@@ -2123,7 +2123,7 @@ Managed compute and orchestration do not remove responsibility for data semantic
 
 **Adaptation:** Related-topic scenario draft · pattern `bigquery`
 
-**Publication:** 2031-01-19 02:00 IST
+**Publication:** 2028-09-24 02:00 IST
 
 ### Caption
 
@@ -2168,7 +2168,7 @@ Managed compute and orchestration do not remove responsibility for data semantic
 
 **Adaptation:** Related-topic scenario draft · pattern `bigquery`
 
-**Publication:** 2031-01-22 02:00 IST
+**Publication:** 2028-09-25 02:00 IST
 
 ### Caption
 
@@ -2213,7 +2213,7 @@ Managed compute and orchestration do not remove responsibility for data semantic
 
 **Adaptation:** Related-topic scenario draft · pattern `training`
 
-**Publication:** 2031-01-25 02:00 IST
+**Publication:** 2028-09-26 02:00 IST
 
 ### Caption
 
@@ -2258,7 +2258,7 @@ Changing splits confounds comparisons, and repeated test-set tuning leaks evalua
 
 **Adaptation:** Related-topic scenario draft · pattern `training`
 
-**Publication:** 2031-01-26 02:00 IST
+**Publication:** 2028-09-27 02:00 IST
 
 ### Caption
 
@@ -2303,7 +2303,7 @@ Changing splits confounds comparisons, and repeated test-set tuning leaks evalua
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-cloud-composer`
 
-**Publication:** 2031-01-29 02:00 IST
+**Publication:** 2028-09-28 02:00 IST
 
 ### Caption
 
@@ -2348,7 +2348,7 @@ Cloud Composer fits this requirement because its role is managed Apache Airflow 
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-service-choice`
 
-**Publication:** 2031-02-01 02:00 IST
+**Publication:** 2028-09-29 02:00 IST
 
 ### Caption
 
@@ -2393,7 +2393,7 @@ A container format does not determine the required hosting platform. Managed ser
 
 **Adaptation:** Related-topic scenario draft · pattern `vpc`
 
-**Publication:** 2031-02-02 02:00 IST
+**Publication:** 2028-09-30 02:00 IST
 
 ### Caption
 
@@ -2438,7 +2438,7 @@ Private addressing, NAT, routing, DNS, firewalls and identity address different 
 
 **Adaptation:** Related-topic scenario draft · pattern `vpc`
 
-**Publication:** 2031-02-05 02:00 IST
+**Publication:** 2028-10-01 02:00 IST
 
 ### Caption
 
@@ -2483,7 +2483,7 @@ Private addressing, NAT, routing, DNS, firewalls and identity address different 
 
 **Adaptation:** Related-topic scenario draft · pattern `compression`
 
-**Publication:** 2031-02-08 02:00 IST
+**Publication:** 2028-10-02 02:00 IST
 
 ### Caption
 
@@ -2528,7 +2528,7 @@ Quantization reduces numerical precision, while pruning removes selected weights
 
 **Adaptation:** Related-topic scenario draft · pattern `finops`
 
-**Publication:** 2031-02-09 02:00 IST
+**Publication:** 2028-10-03 02:00 IST
 
 ### Caption
 
@@ -2573,7 +2573,7 @@ Cost reduction starts with allocation and measurement. Commitments suit predicta
 
 **Adaptation:** Related-topic scenario draft · pattern `hpa`
 
-**Publication:** 2031-02-12 02:00 IST
+**Publication:** 2028-10-04 02:00 IST
 
 ### Caption
 
@@ -2618,7 +2618,7 @@ HPA changes replica counts, VPA concerns resource sizing, and node autoscaling a
 
 **Adaptation:** Related-topic scenario draft · pattern `finops`
 
-**Publication:** 2031-02-15 02:00 IST
+**Publication:** 2028-10-05 02:00 IST
 
 ### Caption
 
@@ -2663,7 +2663,7 @@ Cost reduction starts with allocation and measurement. Commitments suit predicta
 
 **Adaptation:** Related-topic scenario draft · pattern `finops`
 
-**Publication:** 2031-02-16 02:00 IST
+**Publication:** 2028-10-06 02:00 IST
 
 ### Caption
 
@@ -2708,7 +2708,7 @@ Cost reduction starts with allocation and measurement. Commitments suit predicta
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2031-02-19 02:00 IST
+**Publication:** 2028-10-07 02:00 IST
 
 ### Caption
 
@@ -2753,7 +2753,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2031-02-22 02:00 IST
+**Publication:** 2028-10-08 02:00 IST
 
 ### Caption
 
@@ -2798,7 +2798,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2031-02-23 02:00 IST
+**Publication:** 2028-10-09 02:00 IST
 
 ### Caption
 
@@ -2843,7 +2843,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Related-topic scenario draft · pattern `k8s-debug`
 
-**Publication:** 2031-02-26 02:00 IST
+**Publication:** 2028-10-10 02:00 IST
 
 ### Caption
 
@@ -2888,7 +2888,7 @@ Crash loops can come from configuration errors, application exits, failed probes
 
 **Adaptation:** Related-topic scenario draft · pattern `compliance`
 
-**Publication:** 2031-03-01 02:00 IST
+**Publication:** 2028-10-11 02:00 IST
 
 ### Caption
 
@@ -2933,7 +2933,7 @@ Provider assurance can support evidence, but customer configurations, access, da
 
 **Adaptation:** Related-topic scenario draft · pattern `finops`
 
-**Publication:** 2031-03-02 02:00 IST
+**Publication:** 2028-10-12 02:00 IST
 
 ### Caption
 
@@ -2978,7 +2978,7 @@ Cost reduction starts with allocation and measurement. Commitments suit predicta
 
 **Adaptation:** Related-topic scenario draft · pattern `finops`
 
-**Publication:** 2031-03-05 02:00 IST
+**Publication:** 2028-10-13 02:00 IST
 
 ### Caption
 
@@ -3023,7 +3023,7 @@ Cost reduction starts with allocation and measurement. Commitments suit predicta
 
 **Adaptation:** Related-topic scenario draft · pattern `routing`
 
-**Publication:** 2031-03-08 02:00 IST
+**Publication:** 2028-10-14 02:00 IST
 
 ### Caption
 
@@ -3068,7 +3068,7 @@ Name resolution, routing, transport reachability and application responses are s
 
 **Adaptation:** Related-topic scenario draft · pattern `vpc`
 
-**Publication:** 2031-03-09 02:00 IST
+**Publication:** 2028-10-15 02:00 IST
 
 ### Caption
 
@@ -3113,7 +3113,7 @@ Private addressing, NAT, routing, DNS, firewalls and identity address different 
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-cloud-interconnect`
 
-**Publication:** 2031-03-12 02:00 IST
+**Publication:** 2028-10-16 02:00 IST
 
 ### Caption
 
@@ -3158,7 +3158,7 @@ Cloud Interconnect fits this requirement because its role is dedicated supported
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-cloud-vpn`
 
-**Publication:** 2031-03-15 02:00 IST
+**Publication:** 2028-10-17 02:00 IST
 
 ### Caption
 
@@ -3203,7 +3203,7 @@ Cloud VPN fits this requirement because its role is supported encrypted IPsec co
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2031-03-16 02:00 IST
+**Publication:** 2028-10-18 02:00 IST
 
 ### Caption
 
@@ -3248,7 +3248,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2031-03-19 02:00 IST
+**Publication:** 2028-10-19 02:00 IST
 
 ### Caption
 
@@ -3293,7 +3293,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Related-topic scenario draft · pattern `migration`
 
-**Publication:** 2031-03-22 02:00 IST
+**Publication:** 2028-10-20 02:00 IST
 
 ### Caption
 
@@ -3338,7 +3338,7 @@ Migrations change more than hosting. Validate data, networking, identity, depend
 
 **Adaptation:** Related-topic scenario draft · pattern `migration`
 
-**Publication:** 2031-03-23 02:00 IST
+**Publication:** 2028-10-21 02:00 IST
 
 ### Caption
 
@@ -3383,7 +3383,7 @@ Migrations change more than hosting. Validate data, networking, identity, depend
 
 **Adaptation:** Related-topic scenario draft · pattern `migration`
 
-**Publication:** 2031-03-26 02:00 IST
+**Publication:** 2028-10-22 02:00 IST
 
 ### Caption
 
@@ -3428,7 +3428,7 @@ Migrations change more than hosting. Validate data, networking, identity, depend
 
 **Adaptation:** Related-topic scenario draft · pattern `dr`
 
-**Publication:** 2031-03-29 02:00 IST
+**Publication:** 2028-10-23 02:00 IST
 
 ### Caption
 
@@ -3473,7 +3473,7 @@ Replication can copy unwanted changes and does not replace all backup needs. Rec
 
 **Adaptation:** Related-topic scenario draft · pattern `dr`
 
-**Publication:** 2031-03-30 02:00 IST
+**Publication:** 2028-10-24 02:00 IST
 
 ### Caption
 
@@ -3518,7 +3518,7 @@ Replication can copy unwanted changes and does not replace all backup needs. Rec
 
 **Adaptation:** Related-topic scenario draft · pattern `dr`
 
-**Publication:** 2031-04-02 02:00 IST
+**Publication:** 2028-10-25 02:00 IST
 
 ### Caption
 
@@ -3563,7 +3563,7 @@ Replication can copy unwanted changes and does not replace all backup needs. Rec
 
 **Adaptation:** Related-topic scenario draft · pattern `dr`
 
-**Publication:** 2031-04-05 02:00 IST
+**Publication:** 2028-10-26 02:00 IST
 
 ### Caption
 
@@ -3608,7 +3608,7 @@ Replication can copy unwanted changes and does not replace all backup needs. Rec
 
 **Adaptation:** Related-topic scenario draft · pattern `api-contract`
 
-**Publication:** 2031-04-06 02:00 IST
+**Publication:** 2028-10-27 02:00 IST
 
 ### Caption
 
@@ -3653,7 +3653,7 @@ API and domain boundaries concern meaning and ownership, not only syntax. Explic
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-service-choice`
 
-**Publication:** 2031-04-09 02:00 IST
+**Publication:** 2028-10-28 02:00 IST
 
 ### Caption
 
@@ -3698,7 +3698,7 @@ A container format does not determine the required hosting platform. Managed ser
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-edge`
 
-**Publication:** 2031-04-12 02:00 IST
+**Publication:** 2028-10-29 02:00 IST
 
 ### Caption
 
@@ -3743,7 +3743,7 @@ Load balancing distributes traffic; filtering, caching, throttling and authoriza
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-edge`
 
-**Publication:** 2031-04-13 02:00 IST
+**Publication:** 2028-10-30 02:00 IST
 
 ### Caption
 
@@ -3788,7 +3788,7 @@ Load balancing distributes traffic; filtering, caching, throttling and authoriza
 
 **Adaptation:** Related-topic scenario draft · pattern `compliance`
 
-**Publication:** 2031-04-16 02:00 IST
+**Publication:** 2028-10-31 02:00 IST
 
 ### Caption
 
@@ -3833,7 +3833,7 @@ Provider assurance can support evidence, but customer configurations, access, da
 
 **Adaptation:** Related-topic scenario draft · pattern `finops`
 
-**Publication:** 2031-04-19 02:00 IST
+**Publication:** 2028-11-01 02:00 IST
 
 ### Caption
 
@@ -3878,7 +3878,7 @@ Cost reduction starts with allocation and measurement. Commitments suit predicta
 
 **Adaptation:** Related-topic scenario draft · pattern `finops`
 
-**Publication:** 2031-04-20 02:00 IST
+**Publication:** 2028-11-02 02:00 IST
 
 ### Caption
 
@@ -3923,7 +3923,7 @@ Cost reduction starts with allocation and measurement. Commitments suit predicta
 
 **Adaptation:** Related-topic scenario draft · pattern `monitoring`
 
-**Publication:** 2031-04-23 02:00 IST
+**Publication:** 2028-11-03 02:00 IST
 
 ### Caption
 
@@ -3968,7 +3968,7 @@ Black-box checks observe externally visible behavior; internal telemetry helps e
 
 **Adaptation:** Related-topic scenario draft · pattern `compliance`
 
-**Publication:** 2031-04-26 02:00 IST
+**Publication:** 2028-11-04 02:00 IST
 
 ### Caption
 
@@ -4013,7 +4013,7 @@ Provider assurance can support evidence, but customer configurations, access, da
 
 **Adaptation:** Related-topic scenario draft · pattern `compliance`
 
-**Publication:** 2031-04-27 02:00 IST
+**Publication:** 2028-11-05 02:00 IST
 
 ### Caption
 
@@ -4058,7 +4058,7 @@ Provider assurance can support evidence, but customer configurations, access, da
 
 **Adaptation:** Related-topic scenario draft · pattern `compliance`
 
-**Publication:** 2031-04-30 02:00 IST
+**Publication:** 2028-11-06 02:00 IST
 
 ### Caption
 
@@ -4103,7 +4103,7 @@ Provider assurance can support evidence, but customer configurations, access, da
 
 **Adaptation:** Related-topic scenario draft · pattern `compliance`
 
-**Publication:** 2031-05-03 02:00 IST
+**Publication:** 2028-11-07 02:00 IST
 
 ### Caption
 
@@ -4148,7 +4148,7 @@ Provider assurance can support evidence, but customer configurations, access, da
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2031-05-04 02:00 IST
+**Publication:** 2028-11-08 02:00 IST
 
 ### Caption
 
@@ -4193,7 +4193,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-service-choice`
 
-**Publication:** 2031-05-07 02:00 IST
+**Publication:** 2028-11-09 02:00 IST
 
 ### Caption
 
@@ -4238,7 +4238,7 @@ A container format does not determine the required hosting platform. Managed ser
 
 **Adaptation:** Related-topic scenario draft · pattern `cloud-service-choice`
 
-**Publication:** 2031-05-10 02:00 IST
+**Publication:** 2028-11-10 02:00 IST
 
 ### Caption
 
@@ -4283,7 +4283,7 @@ A container format does not determine the required hosting platform. Managed ser
 
 **Adaptation:** Related-topic scenario draft · pattern `affinity`
 
-**Publication:** 2031-05-11 02:00 IST
+**Publication:** 2028-11-11 02:00 IST
 
 ### Caption
 
@@ -4328,7 +4328,7 @@ Taints repel pods unless tolerated. A toleration is permission, not a placement 
 
 **Adaptation:** Related-topic scenario draft · pattern `vpc`
 
-**Publication:** 2031-05-14 02:00 IST
+**Publication:** 2028-11-12 02:00 IST
 
 ### Caption
 
@@ -4373,7 +4373,7 @@ Private addressing, NAT, routing, DNS, firewalls and identity address different 
 
 **Adaptation:** Related-topic scenario draft · pattern `iam`
 
-**Publication:** 2031-05-17 02:00 IST
+**Publication:** 2028-11-13 02:00 IST
 
 ### Caption
 
@@ -4418,7 +4418,7 @@ Authentication establishes an identity; authorization decides allowed actions an
 
 **Adaptation:** Concept-focused scenario draft · pattern `component-cloud-shell`
 
-**Publication:** 2031-05-18 02:00 IST
+**Publication:** 2028-11-14 02:00 IST
 
 ### Caption
 
@@ -4463,7 +4463,7 @@ Cloud Shell fits this requirement because its role is an interactive browser-acc
 
 **Adaptation:** Related-topic scenario draft · pattern `terraform-plan`
 
-**Publication:** 2031-05-21 02:00 IST
+**Publication:** 2028-11-15 02:00 IST
 
 ### Caption
 
@@ -4508,7 +4508,7 @@ A plan describes proposed changes under current configuration and state; reviewe
 
 **Adaptation:** Related-topic scenario draft · pattern `supply-chain`
 
-**Publication:** 2031-05-24 02:00 IST
+**Publication:** 2028-11-16 02:00 IST
 
 ### Caption
 
@@ -4553,7 +4553,7 @@ Component inventories and scans help identify potentially affected artifacts. Pr
 
 **Adaptation:** Related-topic scenario draft · pattern `supply-chain`
 
-**Publication:** 2031-05-25 02:00 IST
+**Publication:** 2028-11-17 02:00 IST
 
 ### Caption
 
@@ -4598,7 +4598,7 @@ Component inventories and scans help identify potentially affected artifacts. Pr
 
 **Adaptation:** Related-topic scenario draft · pattern `policy`
 
-**Publication:** 2031-05-28 02:00 IST
+**Publication:** 2028-11-18 02:00 IST
 
 ### Caption
 
@@ -4643,7 +4643,7 @@ Policy enforcement requires a decision that affects resource admission or promot
 
 **Adaptation:** Related-topic scenario draft · pattern `finops`
 
-**Publication:** 2031-05-31 02:00 IST
+**Publication:** 2028-11-19 02:00 IST
 
 ### Caption
 
@@ -4688,7 +4688,7 @@ Cost reduction starts with allocation and measurement. Commitments suit predicta
 
 **Adaptation:** Related-topic scenario draft · pattern `incident`
 
-**Publication:** 2031-06-01 02:00 IST
+**Publication:** 2028-11-20 02:00 IST
 
 ### Caption
 
@@ -4733,7 +4733,7 @@ Restore service with controlled actions while preserving enough evidence to inve
 
 **Adaptation:** Related-topic scenario draft · pattern `dr`
 
-**Publication:** 2031-06-04 02:00 IST
+**Publication:** 2028-11-21 02:00 IST
 
 ### Caption
 
@@ -4778,7 +4778,7 @@ Replication can copy unwanted changes and does not replace all backup needs. Rec
 
 **Adaptation:** Related-topic scenario draft · pattern `dr`
 
-**Publication:** 2031-06-07 02:00 IST
+**Publication:** 2028-11-22 02:00 IST
 
 ### Caption
 
@@ -4823,7 +4823,7 @@ Replication can copy unwanted changes and does not replace all backup needs. Rec
 
 **Adaptation:** Related-topic scenario draft · pattern `vpc`
 
-**Publication:** 2031-06-08 02:00 IST
+**Publication:** 2028-11-23 02:00 IST
 
 ### Caption
 
@@ -4868,7 +4868,7 @@ Private addressing, NAT, routing, DNS, firewalls and identity address different 
 
 **Adaptation:** Related-topic scenario draft · pattern `gcp-foundation`
 
-**Publication:** 2031-06-11 02:00 IST
+**Publication:** 2028-11-24 02:00 IST
 
 ### Caption
 
@@ -4913,7 +4913,7 @@ Platform readiness requires a coherent operating model across access, delivery, 
 
 **Adaptation:** Related-topic scenario draft · pattern `gcp-foundation`
 
-**Publication:** 2031-06-14 02:00 IST
+**Publication:** 2028-11-25 02:00 IST
 
 ### Caption
 

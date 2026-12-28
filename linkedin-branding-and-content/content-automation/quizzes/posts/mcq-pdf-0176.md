@@ -1,5 +1,5 @@
 ---
-date: 2028-06-03
+date: 2027-08-09
 slot: 02:00
 format: mcq
 status: scheduled

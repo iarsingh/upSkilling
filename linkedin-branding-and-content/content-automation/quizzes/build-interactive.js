@@ -20,7 +20,7 @@ const html = `<!doctype html>
 <p id="score" role="status" aria-live="polite"></p><progress id="progress" max="${entries.length}" value="0" aria-label="Questions answered in current topic"></progress>
 <article aria-labelledby="question"><div id="meta" class="meta"></div><p id="scenario"></p><h2 id="question"></h2><div id="options" role="group" aria-labelledby="question"></div><div id="feedback" role="status" aria-live="polite"></div><div class="nav"><button id="previous">← Previous</button><button id="next" class="primary">Next question →</button></div></article>
 <section class="caption-panel"><details><summary>LinkedIn caption for this question</summary><p class="muted">Includes the previous scheduled quiz’s answer, followed by this question. Topic filters do not change the publication sequence. The first quiz has no previous answer.</p><label for="caption">Ready-to-copy caption</label><textarea id="caption" readonly></textarea><div class="controls"><button id="copy" class="primary">Copy caption</button></div><p id="copy-status" role="status" aria-live="polite"></p></details></section>
-<footer>Scheduled quiz posts: Wednesday, Saturday and Sunday at 02:00 IST. Practice scores are kept in this tab only. Copying does not publish to LinkedIn.</footer>
+<footer>Scheduled quiz posts: every day at 02:00 IST. Practice scores are kept in this tab only. Copying does not publish to LinkedIn.</footer>
 </main><script>
 const bank = ${safeJSON};
 const letters = ['A','B','C','D'];

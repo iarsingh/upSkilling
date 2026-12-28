@@ -84,5 +84,17 @@ assert(el('score').textContent.includes('0 / 1000'));
   const calendar = JSON.parse(fs.readFileSync(path.join(root, '..', '..', 'content-calendar.json'), 'utf8'));
   assert.equal(calendar.items.filter(item => /^mcq-pdf-\d{4}$/.test(item.id)).length, 1000);
   assert.equal(calendar.items.filter(item => item.contentFormat === 'mcq').length, 1048);
+  const quizzes = calendar.items.filter(item => item.contentFormat === 'mcq').sort((a,b) => a.date.localeCompare(b.date));
+  assert.equal(new Set(quizzes.map(q => q.date)).size, 1048);
+  quizzes.forEach((q,i) => {
+    assert.equal(q.slot, '02:00');
+    if (i) assert.equal(Date.parse(q.date) - Date.parse(quizzes[i-1].date), 86400000);
+  });
+  for (const card of bank) {
+    const entry = quizzes.find(q => q.questionId === card.id);
+    assert.equal(card.date, entry.date);
+    assert.equal(card.caption, entry.text);
+  }
+
   console.log(`PASS: ${bank.length} source references, four distinct choices per card, answer links, caption lengths, ${patterns.size} visible patterns, search, filters, feedback, copy and empty states. All 1,000 PDF cards are scheduled after the original 48 quizzes.`);
 })().catch(error => { console.error(error); process.exitCode = 1; });
