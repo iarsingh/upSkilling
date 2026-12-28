@@ -2,8 +2,9 @@ name: Daily LinkedIn Publish
 
 on:
   schedule:
-    # Mon/Tue/Thu/Fri at 02:00 Asia/Kolkata = Sun/Mon/Wed/Thu at 20:30 UTC.
-    - cron: "30 20 * * 0,1,3,4"
+    # Daily at 02:00 Asia/Kolkata = 20:30 UTC on the previous day.
+    # Mon/Tue/Thu/Fri: regular posts; Wed/Sat/Sun: MCQ quizzes.
+    - cron: "30 20 * * *"
   workflow_dispatch:
     inputs:
       publish_date:

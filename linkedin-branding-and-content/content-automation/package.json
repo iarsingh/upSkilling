@@ -25,7 +25,8 @@
     "schedule:three-daily": "node scripts/schedule-three-daily-series.js",
     "linkedin:auth": "node src/oauth.js",
     "schedule:cron": "node src/schedule-cron.js",
-    "install:cron": "node src/install-cron.js"
+    "install:cron": "node src/install-cron.js",
+    "schedule:quizzes": "node quizzes/schedule.js"
   },
   "engines": {
     "node": ">=20"

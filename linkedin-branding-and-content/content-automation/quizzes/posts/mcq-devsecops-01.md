@@ -1,0 +1,18 @@
+---
+date: 2026-12-30
+slot: 02:00
+format: mcq
+status: scheduled
+questionId: devsecops-01
+---
+
+DevSecOps quiz: A CI job deploys to a cloud account. Which change best reduces the risk from a leaked deployment credential?
+
+A. Rotate the same permanent key once a year
+B. Use workload identity federation with short-lived credentials and a narrowly scoped role
+C. Store the permanent key in the repository as Base64
+D. Give every build administrator access
+
+Which option would you choose, and why?
+
+#DevSecOps #CloudSecurity #DevOps

@@ -59,6 +59,7 @@ function slotForWeeklyRotation(dateString, timezone = "Asia/Kolkata") {
 }
 
 function resolveImagePath(item) {
+  if (item.textOnly) return "";
   const draftStem = item.draftPath
     ? path.basename(item.draftPath, path.extname(item.draftPath))
     : item.id;
