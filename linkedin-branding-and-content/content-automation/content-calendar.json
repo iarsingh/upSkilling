@@ -42,9 +42,10 @@
         "#DevOps"
       ],
       "status": "scheduled",
-      "text": "DevSecOps quiz: A CI job deploys to a cloud account. Which change best reduces the risk from a leaked deployment credential?\n\nA. Rotate the same permanent key once a year\nB. Use workload identity federation with short-lived credentials and a narrowly scoped role\nC. Store the permanent key in the repository as Base64\nD. Give every build administrator access\n\nWhich option would you choose, and why?\n\n#DevSecOps #CloudSecurity #DevOps",
+      "text": "Today's DevSecOps quiz\nA CI job deploys to a cloud account. Which change best reduces the risk from a leaked deployment credential?\n\nA. Rotate the same permanent key once a year\nB. Use workload identity federation with short-lived credentials and a narrowly scoped role\nC. Store the permanent key in the repository as Base64\nD. Give every build administrator access\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#DevSecOps #CloudSecurity #DevOps",
       "draftPath": "quizzes/posts/mcq-devsecops-01.md",
-      "questionId": "devsecops-01"
+      "questionId": "devsecops-01",
+      "previousQuestionId": null
     },
     {
       "id": "2026-12-31-carousel-fde-06",
@@ -108,9 +109,10 @@
         "#DistributedSystems"
       ],
       "status": "scheduled",
-      "text": "System Design quiz: A client retries a payment request after a timeout. How can the API prevent the same operation from creating two charges?\n\nA. Increase the HTTP timeout only\nB. Add more application replicas\nC. Use an idempotency key with an atomic uniqueness check and a stored result\nD. Disable all retries\n\nWhich option would you choose, and why?\n\n#SystemDesign #SoftwareEngineering #DistributedSystems",
+      "text": "Previous quiz answer — DevSecOps\nA CI job deploys to a cloud account. Which change best reduces the risk from a leaked deployment credential?\n\nB. Use workload identity federation with short-lived credentials and a narrowly scoped role\n\nWhy: Federated workload identity avoids storing a permanent cloud key. Scope the trust policy to the intended repository, branch or environment and grant only the deployment permissions required.\n\nToday's System Design quiz\nA client retries a payment request after a timeout. How can the API prevent the same operation from creating two charges?\n\nA. Increase the HTTP timeout only\nB. Add more application replicas\nC. Use an idempotency key with an atomic uniqueness check and a stored result\nD. Disable all retries\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#SystemDesign #SoftwareEngineering #DistributedSystems",
       "draftPath": "quizzes/posts/mcq-system-design-01.md",
-      "questionId": "system-design-01"
+      "questionId": "system-design-01",
+      "previousQuestionId": "devsecops-01"
     },
     {
       "id": "mcq-fde-01",
@@ -126,9 +128,10 @@
         "#CustomerEngineering"
       ],
       "status": "scheduled",
-      "text": "FDE quiz: A customer asks for an AI assistant to reduce support workload. What should an FDE do first?\n\nA. Observe the existing workflow and establish a measurable baseline\nB. Choose the largest model available\nC. Promise a percentage saving before discovery\nD. Build a general chatbot immediately\n\nWhich option would you choose, and why?\n\n#ForwardDeployedEngineer #AIEngineering #CustomerEngineering",
+      "text": "Previous quiz answer — System Design\nA client retries a payment request after a timeout. How can the API prevent the same operation from creating two charges?\n\nC. Use an idempotency key with an atomic uniqueness check and a stored result\n\nWhy: The server must atomically associate a scoped idempotency key with the operation and its result. Repeated requests with the same key return the existing outcome; downstream payment processing must also honor the idempotency boundary.\n\nToday's FDE quiz\nA customer asks for an AI assistant to reduce support workload. What should an FDE do first?\n\nA. Observe the existing workflow and establish a measurable baseline\nB. Choose the largest model available\nC. Promise a percentage saving before discovery\nD. Build a general chatbot immediately\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#ForwardDeployedEngineer #AIEngineering #CustomerEngineering",
       "draftPath": "quizzes/posts/mcq-fde-01.md",
-      "questionId": "fde-01"
+      "questionId": "fde-01",
+      "previousQuestionId": "system-design-01"
     },
     {
       "id": "2027-01-07-carousel-devsecops-05",
@@ -192,9 +195,10 @@
         "#InterviewPrep"
       ],
       "status": "scheduled",
-      "text": "DSA quiz: What is the worst-case time complexity of binary search on a sorted random-access array of n elements?\n\nA. O(n)\nB. O(n log n)\nC. O(1)\nD. O(log n)\n\nWhich option would you choose, and why?\n\n#DSA #Algorithms #InterviewPrep",
+      "text": "Previous quiz answer — FDE\nA customer asks for an AI assistant to reduce support workload. What should an FDE do first?\n\nA. Observe the existing workflow and establish a measurable baseline\n\nWhy: Observe operators, identify the actual bottleneck and measure the current process before choosing an implementation. A baseline makes later improvements measurable.\n\nToday's DSA quiz\nWhat is the worst-case time complexity of binary search on a sorted random-access array of n elements?\n\nA. O(n)\nB. O(n log n)\nC. O(1)\nD. O(log n)\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#DSA #Algorithms #InterviewPrep",
       "draftPath": "quizzes/posts/mcq-dsa-01.md",
-      "questionId": "dsa-01"
+      "questionId": "dsa-01",
+      "previousQuestionId": "fde-01"
     },
     {
       "id": "2027-01-14-carousel-ai-04",
@@ -258,9 +262,10 @@
         "#DevOps"
       ],
       "status": "scheduled",
-      "text": "DevSecOps quiz: Which control directly checks whether a deployed image matches a specific expected build artifact?\n\nA. Deploy the mutable latest tag\nB. Pin the image digest and verify its trusted signature or provenance\nC. Increase the container memory limit\nD. Disable the registry audit log\n\nWhich option would you choose, and why?\n\n#DevSecOps #CloudSecurity #DevOps",
+      "text": "Previous quiz answer — DSA\nWhat is the worst-case time complexity of binary search on a sorted random-access array of n elements?\n\nD. O(log n)\n\nWhy: Each comparison removes about half of the remaining search interval. After k steps, about n / 2^k candidates remain, so the number of steps grows logarithmically.\n\nToday's DevSecOps quiz\nWhich control directly checks whether a deployed image matches a specific expected build artifact?\n\nA. Deploy the mutable latest tag\nB. Pin the image digest and verify its trusted signature or provenance\nC. Increase the container memory limit\nD. Disable the registry audit log\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#DevSecOps #CloudSecurity #DevOps",
       "draftPath": "quizzes/posts/mcq-devsecops-02.md",
-      "questionId": "devsecops-02"
+      "questionId": "devsecops-02",
+      "previousQuestionId": "dsa-01"
     },
     {
       "id": "mcq-system-design-02",
@@ -276,9 +281,10 @@
         "#DistributedSystems"
       ],
       "status": "scheduled",
-      "text": "System Design quiz: Thousands of cached keys expire together and overwhelm the database. Which approach directly addresses this cache stampede?\n\nA. Expire every key at midnight\nB. Remove database connection limits\nC. Add expiration jitter and coalesce concurrent cache fills per key\nD. Retry every failed request immediately\n\nWhich option would you choose, and why?\n\n#SystemDesign #SoftwareEngineering #DistributedSystems",
+      "text": "Previous quiz answer — DevSecOps\nWhich control directly checks whether a deployed image matches a specific expected build artifact?\n\nB. Pin the image digest and verify its trusted signature or provenance\n\nWhy: A digest identifies immutable image content. A trusted signature or provenance policy adds evidence about who produced that artifact and how. The verification policy must reject untrusted artifacts.\n\nToday's System Design quiz\nThousands of cached keys expire together and overwhelm the database. Which approach directly addresses this cache stampede?\n\nA. Expire every key at midnight\nB. Remove database connection limits\nC. Add expiration jitter and coalesce concurrent cache fills per key\nD. Retry every failed request immediately\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#SystemDesign #SoftwareEngineering #DistributedSystems",
       "draftPath": "quizzes/posts/mcq-system-design-02.md",
-      "questionId": "system-design-02"
+      "questionId": "system-design-02",
+      "previousQuestionId": "devsecops-02"
     },
     {
       "id": "2027-01-21-carousel-projects-03",
@@ -342,9 +348,10 @@
         "#CustomerEngineering"
       ],
       "status": "scheduled",
-      "text": "FDE quiz: A proposed customer pilot requires a write permission that security will not approve. What is the best next step?\n\nA. Ask an operator to share an admin password\nB. Hide the write behind a manual script\nC. Remove audit logging\nD. Redesign a read-only or approval-gated pilot within the approved boundary\n\nWhich option would you choose, and why?\n\n#ForwardDeployedEngineer #AIEngineering #CustomerEngineering",
+      "text": "Previous quiz answer — System Design\nThousands of cached keys expire together and overwhelm the database. Which approach directly addresses this cache stampede?\n\nC. Add expiration jitter and coalesce concurrent cache fills per key\n\nWhy: Jitter spreads expiration times. Request coalescing limits duplicate database work for the same missing key. Serving bounded stale data can provide additional protection where product requirements allow it.\n\nToday's FDE quiz\nA proposed customer pilot requires a write permission that security will not approve. What is the best next step?\n\nA. Ask an operator to share an admin password\nB. Hide the write behind a manual script\nC. Remove audit logging\nD. Redesign a read-only or approval-gated pilot within the approved boundary\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#ForwardDeployedEngineer #AIEngineering #CustomerEngineering",
       "draftPath": "quizzes/posts/mcq-fde-02.md",
-      "questionId": "fde-02"
+      "questionId": "fde-02",
+      "previousQuestionId": "system-design-02"
     },
     {
       "id": "2027-01-28-carousel-k8s-06",
@@ -408,9 +415,10 @@
         "#InterviewPrep"
       ],
       "status": "scheduled",
-      "text": "DSA quiz: Which algorithm finds shortest path lengths from one source in an unweighted graph?\n\nA. Breadth-first search\nB. Depth-first search without revisiting nodes\nC. Binary search\nD. Heap sort\n\nWhich option would you choose, and why?\n\n#DSA #Algorithms #InterviewPrep",
+      "text": "Previous quiz answer — FDE\nA proposed customer pilot requires a write permission that security will not approve. What is the best next step?\n\nD. Redesign a read-only or approval-gated pilot within the approved boundary\n\nWhy: Treat the security boundary as a design constraint. Test value with a read-only recommendation workflow or an explicitly approved write path instead of bypassing the restriction.\n\nToday's DSA quiz\nWhich algorithm finds shortest path lengths from one source in an unweighted graph?\n\nA. Breadth-first search\nB. Depth-first search without revisiting nodes\nC. Binary search\nD. Heap sort\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#DSA #Algorithms #InterviewPrep",
       "draftPath": "quizzes/posts/mcq-dsa-02.md",
-      "questionId": "dsa-02"
+      "questionId": "dsa-02",
+      "previousQuestionId": "fde-02"
     },
     {
       "id": "mcq-devsecops-03",
@@ -426,9 +434,10 @@
         "#DevOps"
       ],
       "status": "scheduled",
-      "text": "DevSecOps quiz: A secret was committed to a repository and later deleted. What is the immediate priority?\n\nA. Rename the repository\nB. Delete only the latest copy\nC. Revoke or rotate the exposed secret and investigate its use\nD. Wait until the next release\n\nWhich option would you choose, and why?\n\n#DevSecOps #CloudSecurity #DevOps",
+      "text": "Previous quiz answer — DSA\nWhich algorithm finds shortest path lengths from one source in an unweighted graph?\n\nA. Breadth-first search\n\nWhy: BFS explores vertices in increasing number of edges from the source. With adjacency lists it takes O(V + E) time. Weighted graphs need different assumptions and algorithms.\n\nToday's DevSecOps quiz\nA secret was committed to a repository and later deleted. What is the immediate priority?\n\nA. Rename the repository\nB. Delete only the latest copy\nC. Revoke or rotate the exposed secret and investigate its use\nD. Wait until the next release\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#DevSecOps #CloudSecurity #DevOps",
       "draftPath": "quizzes/posts/mcq-devsecops-03.md",
-      "questionId": "devsecops-03"
+      "questionId": "devsecops-03",
+      "previousQuestionId": "dsa-02"
     },
     {
       "id": "2027-02-04-carousel-mlops-06",
@@ -492,9 +501,10 @@
         "#DistributedSystems"
       ],
       "status": "scheduled",
-      "text": "System Design quiz: A message queue provides at-least-once delivery. What must a consumer expect?\n\nA. Every message arrives exactly once\nB. Messages may be delivered more than once\nC. All messages arrive in global order\nD. Failed messages are never retried\n\nWhich option would you choose, and why?\n\n#SystemDesign #SoftwareEngineering #DistributedSystems",
+      "text": "Previous quiz answer — DevSecOps\nA secret was committed to a repository and later deleted. What is the immediate priority?\n\nC. Revoke or rotate the exposed secret and investigate its use\n\nWhy: Deleting the current file does not revoke the credential or remove existing copies. Revoke or rotate it promptly, inspect access logs, and then address repository history and prevention controls.\n\nToday's System Design quiz\nA message queue provides at-least-once delivery. What must a consumer expect?\n\nA. Every message arrives exactly once\nB. Messages may be delivered more than once\nC. All messages arrive in global order\nD. Failed messages are never retried\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#SystemDesign #SoftwareEngineering #DistributedSystems",
       "draftPath": "quizzes/posts/mcq-system-design-03.md",
-      "questionId": "system-design-03"
+      "questionId": "system-design-03",
+      "previousQuestionId": "devsecops-03"
     },
     {
       "id": "2027-02-11-carousel-fde-08",
@@ -558,9 +568,10 @@
         "#CustomerEngineering"
       ],
       "status": "scheduled",
-      "text": "FDE quiz: An operator repeatedly overrides a model recommendation. What is the most useful first response?\n\nA. Disable the override control\nB. Assume every override is correct\nC. Ignore overrides until model retraining\nD. Capture the reason and context, then review the disagreement with the operator\n\nWhich option would you choose, and why?\n\n#ForwardDeployedEngineer #AIEngineering #CustomerEngineering",
+      "text": "Previous quiz answer — System Design\nA message queue provides at-least-once delivery. What must a consumer expect?\n\nB. Messages may be delivered more than once\n\nWhy: At-least-once delivery permits duplicates. Make side effects idempotent or deduplicate using a durable operation identifier, with atomic handling of the side effect and processing state where required.\n\nToday's FDE quiz\nAn operator repeatedly overrides a model recommendation. What is the most useful first response?\n\nA. Disable the override control\nB. Assume every override is correct\nC. Ignore overrides until model retraining\nD. Capture the reason and context, then review the disagreement with the operator\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#ForwardDeployedEngineer #AIEngineering #CustomerEngineering",
       "draftPath": "quizzes/posts/mcq-fde-03.md",
-      "questionId": "fde-03"
+      "questionId": "fde-03",
+      "previousQuestionId": "system-design-03"
     },
     {
       "id": "mcq-dsa-03",
@@ -576,9 +587,10 @@
         "#InterviewPrep"
       ],
       "status": "scheduled",
-      "text": "DSA quiz: Which data structures support an LRU cache with expected O(1) lookup, insert and eviction?\n\nA. Hash map plus doubly linked list\nB. Sorted array plus binary search\nC. A single stack\nD. A binary search tree alone\n\nWhich option would you choose, and why?\n\n#DSA #Algorithms #InterviewPrep",
+      "text": "Previous quiz answer — FDE\nAn operator repeatedly overrides a model recommendation. What is the most useful first response?\n\nD. Capture the reason and context, then review the disagreement with the operator\n\nWhy: Disagreements may expose missing context, changed policy, model errors or operator mistakes. Capture evidence and adjudicate it before using overrides as training labels.\n\nToday's DSA quiz\nWhich data structures support an LRU cache with expected O(1) lookup, insert and eviction?\n\nA. Hash map plus doubly linked list\nB. Sorted array plus binary search\nC. A single stack\nD. A binary search tree alone\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#DSA #Algorithms #InterviewPrep",
       "draftPath": "quizzes/posts/mcq-dsa-03.md",
-      "questionId": "dsa-03"
+      "questionId": "dsa-03",
+      "previousQuestionId": "fde-03"
     },
     {
       "id": "2027-02-18-carousel-devsecops-07",
@@ -642,9 +654,10 @@
         "#DevOps"
       ],
       "status": "scheduled",
-      "text": "DevSecOps quiz: Which statement best describes an SBOM?\n\nA. A guarantee that software contains no vulnerabilities\nB. An inventory of software components used to support supply-chain analysis\nC. A replacement for access control\nD. A runtime firewall rule set\n\nWhich option would you choose, and why?\n\n#DevSecOps #CloudSecurity #DevOps",
+      "text": "Previous quiz answer — DSA\nWhich data structures support an LRU cache with expected O(1) lookup, insert and eviction?\n\nA. Hash map plus doubly linked list\n\nWhy: The hash map locates each list node. The doubly linked list supports constant-time removal, promotion to most-recent position, and eviction at the least-recent end. Hash table operations are expected O(1).\n\nToday's DevSecOps quiz\nWhich statement best describes an SBOM?\n\nA. A guarantee that software contains no vulnerabilities\nB. An inventory of software components used to support supply-chain analysis\nC. A replacement for access control\nD. A runtime firewall rule set\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#DevSecOps #CloudSecurity #DevOps",
       "draftPath": "quizzes/posts/mcq-devsecops-04.md",
-      "questionId": "devsecops-04"
+      "questionId": "devsecops-04",
+      "previousQuestionId": "dsa-03"
     },
     {
       "id": "2027-02-25-carousel-fde-09",
@@ -708,9 +721,10 @@
         "#DistributedSystems"
       ],
       "status": "scheduled",
-      "text": "System Design quiz: A service receives repeated failures from an unavailable dependency. What does a circuit breaker primarily do?\n\nA. Make the dependency strongly consistent\nB. Guarantee no requests fail\nC. Replace all timeouts\nD. Temporarily stop calls after a failure threshold and later probe recovery\n\nWhich option would you choose, and why?\n\n#SystemDesign #SoftwareEngineering #DistributedSystems",
+      "text": "Previous quiz answer — DevSecOps\nWhich statement best describes an SBOM?\n\nB. An inventory of software components used to support supply-chain analysis\n\nWhy: A software bill of materials records components and dependencies. It supports vulnerability and license analysis but does not prove that the software is secure or that every vulnerable component is exploitable.\n\nToday's System Design quiz\nA service receives repeated failures from an unavailable dependency. What does a circuit breaker primarily do?\n\nA. Make the dependency strongly consistent\nB. Guarantee no requests fail\nC. Replace all timeouts\nD. Temporarily stop calls after a failure threshold and later probe recovery\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#SystemDesign #SoftwareEngineering #DistributedSystems",
       "draftPath": "quizzes/posts/mcq-system-design-04.md",
-      "questionId": "system-design-04"
+      "questionId": "system-design-04",
+      "previousQuestionId": "devsecops-04"
     },
     {
       "id": "mcq-fde-04",
@@ -726,9 +740,10 @@
         "#CustomerEngineering"
       ],
       "status": "scheduled",
-      "text": "FDE quiz: Two customer stakeholders want different features in a one-week pilot. What should the FDE propose?\n\nA. One agreed workflow slice with an owner, success metric and explicit exclusions\nB. Both features with no scope limit\nC. A platform rewrite\nD. The feature requested by the loudest stakeholder\n\nWhich option would you choose, and why?\n\n#ForwardDeployedEngineer #AIEngineering #CustomerEngineering",
+      "text": "Previous quiz answer — System Design\nA service receives repeated failures from an unavailable dependency. What does a circuit breaker primarily do?\n\nD. Temporarily stop calls after a failure threshold and later probe recovery\n\nWhy: An open circuit fails calls quickly rather than repeatedly waiting on an unhealthy dependency. A half-open state permits recovery probes. Timeouts, retry budgets and fallback behavior still need separate design.\n\nToday's FDE quiz\nTwo customer stakeholders want different features in a one-week pilot. What should the FDE propose?\n\nA. One agreed workflow slice with an owner, success metric and explicit exclusions\nB. Both features with no scope limit\nC. A platform rewrite\nD. The feature requested by the loudest stakeholder\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#ForwardDeployedEngineer #AIEngineering #CustomerEngineering",
       "draftPath": "quizzes/posts/mcq-fde-04.md",
-      "questionId": "fde-04"
+      "questionId": "fde-04",
+      "previousQuestionId": "system-design-04"
     },
     {
       "id": "2027-03-04-carousel-projects-04",
@@ -792,9 +807,10 @@
         "#InterviewPrep"
       ],
       "status": "scheduled",
-      "text": "DSA quiz: For a non-empty array of signed integers, which algorithm finds the maximum sum of a non-empty contiguous subarray in O(n) time?\n\nA. Binary search\nB. BFS\nC. Kadane's algorithm\nD. Selection sort\n\nWhich option would you choose, and why?\n\n#DSA #Algorithms #InterviewPrep",
+      "text": "Previous quiz answer — FDE\nTwo customer stakeholders want different features in a one-week pilot. What should the FDE propose?\n\nA. One agreed workflow slice with an owner, success metric and explicit exclusions\n\nWhy: A bounded pilot needs a shared decision rule and a measurable result. Agree the owner, workflow slice and success metric, and record what is excluded so tradeoffs remain visible.\n\nToday's DSA quiz\nFor a non-empty array of signed integers, which algorithm finds the maximum sum of a non-empty contiguous subarray in O(n) time?\n\nA. Binary search\nB. BFS\nC. Kadane's algorithm\nD. Selection sort\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#DSA #Algorithms #InterviewPrep",
       "draftPath": "quizzes/posts/mcq-dsa-04.md",
-      "questionId": "dsa-04"
+      "questionId": "dsa-04",
+      "previousQuestionId": "fde-04"
     },
     {
       "id": "2027-03-11-carousel-k8s-08",
@@ -858,9 +874,10 @@
         "#DevOps"
       ],
       "status": "scheduled",
-      "text": "DevSecOps quiz: What is the safest general starting point for a CI deployment role?\n\nA. Organization-wide administrator\nB. Only the resource actions and scope required for that deployment\nC. Wildcard permissions for future flexibility\nD. The same shared identity for every environment\n\nWhich option would you choose, and why?\n\n#DevSecOps #CloudSecurity #DevOps",
+      "text": "Previous quiz answer — DSA\nFor a non-empty array of signed integers, which algorithm finds the maximum sum of a non-empty contiguous subarray in O(n) time?\n\nC. Kadane's algorithm\n\nWhy: Track the best sum ending at each index and the best sum seen overall. Initialize from the first element rather than zero so an all-negative input returns the largest element.\n\nToday's DevSecOps quiz\nWhat is the safest general starting point for a CI deployment role?\n\nA. Organization-wide administrator\nB. Only the resource actions and scope required for that deployment\nC. Wildcard permissions for future flexibility\nD. The same shared identity for every environment\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#DevSecOps #CloudSecurity #DevOps",
       "draftPath": "quizzes/posts/mcq-devsecops-05.md",
-      "questionId": "devsecops-05"
+      "questionId": "devsecops-05",
+      "previousQuestionId": "dsa-04"
     },
     {
       "id": "mcq-system-design-05",
@@ -876,9 +893,10 @@
         "#DistributedSystems"
       ],
       "status": "scheduled",
-      "text": "System Design quiz: A user updates a profile and immediately reads it from a lagging replica. Which behavior can occur?\n\nA. The replica must return the latest write\nB. The update is automatically rolled back\nC. The read can return the previous value\nD. The database must reject every read\n\nWhich option would you choose, and why?\n\n#SystemDesign #SoftwareEngineering #DistributedSystems",
+      "text": "Previous quiz answer — DevSecOps\nWhat is the safest general starting point for a CI deployment role?\n\nB. Only the resource actions and scope required for that deployment\n\nWhy: Apply least privilege to actions, resources and trust conditions. Separate environments where appropriate and expand access only for demonstrated requirements.\n\nToday's System Design quiz\nA user updates a profile and immediately reads it from a lagging replica. Which behavior can occur?\n\nA. The replica must return the latest write\nB. The update is automatically rolled back\nC. The read can return the previous value\nD. The database must reject every read\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#SystemDesign #SoftwareEngineering #DistributedSystems",
       "draftPath": "quizzes/posts/mcq-system-design-05.md",
-      "questionId": "system-design-05"
+      "questionId": "system-design-05",
+      "previousQuestionId": "devsecops-05"
     },
     {
       "id": "2027-03-18-carousel-mlops-08",
@@ -942,9 +960,10 @@
         "#CustomerEngineering"
       ],
       "status": "scheduled",
-      "text": "FDE quiz: A team claims its pilot saves 40% of analyst time. What evidence is most useful for validating the claim?\n\nA. A demo video alone\nB. The model parameter count\nC. The number of slides in the proposal\nD. Comparable baseline and pilot measurements, including review and rework time\n\nWhich option would you choose, and why?\n\n#ForwardDeployedEngineer #AIEngineering #CustomerEngineering",
+      "text": "Previous quiz answer — System Design\nA user updates a profile and immediately reads it from a lagging replica. Which behavior can occur?\n\nC. The read can return the previous value\n\nWhy: Asynchronous replication can expose stale reads. If the product needs read-your-writes behavior, route the relevant reads to a sufficiently current source or use a consistency mechanism that provides that guarantee.\n\nToday's FDE quiz\nA team claims its pilot saves 40% of analyst time. What evidence is most useful for validating the claim?\n\nA. A demo video alone\nB. The model parameter count\nC. The number of slides in the proposal\nD. Comparable baseline and pilot measurements, including review and rework time\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#ForwardDeployedEngineer #AIEngineering #CustomerEngineering",
       "draftPath": "quizzes/posts/mcq-fde-05.md",
-      "questionId": "fde-05"
+      "questionId": "fde-05",
+      "previousQuestionId": "system-design-05"
     },
     {
       "id": "2027-03-25-carousel-cloud-01",
@@ -1008,9 +1027,10 @@
         "#InterviewPrep"
       ],
       "status": "scheduled",
-      "text": "DSA quiz: With a min-heap of size k, what is the time complexity of scanning n values to retain the k largest, for 2 ≤ k ≤ n?\n\nA. O(n log k)\nB. O(k log n) regardless of n\nC. O(log n)\nD. O(n squared)\n\nWhich option would you choose, and why?\n\n#DSA #Algorithms #InterviewPrep",
+      "text": "Previous quiz answer — FDE\nA team claims its pilot saves 40% of analyst time. What evidence is most useful for validating the claim?\n\nD. Comparable baseline and pilot measurements, including review and rework time\n\nWhy: Measure the same workflow and units under comparable conditions. Include human review, exceptions and rework; report sample size and limitations instead of extrapolating from a polished demo.\n\nToday's DSA quiz\nWith a min-heap of size k, what is the time complexity of scanning n values to retain the k largest, for 2 ≤ k ≤ n?\n\nA. O(n log k)\nB. O(k log n) regardless of n\nC. O(log n)\nD. O(n squared)\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#DSA #Algorithms #InterviewPrep",
       "draftPath": "quizzes/posts/mcq-dsa-05.md",
-      "questionId": "dsa-05"
+      "questionId": "dsa-05",
+      "previousQuestionId": "fde-05"
     },
     {
       "id": "mcq-devsecops-06",
@@ -1026,9 +1046,10 @@
         "#DevOps"
       ],
       "status": "scheduled",
-      "text": "DevSecOps quiz: A deployment fails a required security policy check. Which pipeline behavior makes the guardrail effective?\n\nA. Log a warning and deploy anyway\nB. Block promotion and provide the violated rule and remediation details\nC. Skip the check on the default branch\nD. Automatically grant the missing privileges\n\nWhich option would you choose, and why?\n\n#DevSecOps #CloudSecurity #DevOps",
+      "text": "Previous quiz answer — DSA\nWith a min-heap of size k, what is the time complexity of scanning n values to retain the k largest, for 2 ≤ k ≤ n?\n\nA. O(n log k)\n\nWhy: Keep the current k largest elements in a min-heap. Each qualifying value replaces the heap minimum in O(log k), giving O(n log k) total time and O(k) auxiliary space.\n\nToday's DevSecOps quiz\nA deployment fails a required security policy check. Which pipeline behavior makes the guardrail effective?\n\nA. Log a warning and deploy anyway\nB. Block promotion and provide the violated rule and remediation details\nC. Skip the check on the default branch\nD. Automatically grant the missing privileges\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#DevSecOps #CloudSecurity #DevOps",
       "draftPath": "quizzes/posts/mcq-devsecops-06.md",
-      "questionId": "devsecops-06"
+      "questionId": "devsecops-06",
+      "previousQuestionId": "dsa-05"
     },
     {
       "id": "2027-04-01-carousel-interview-01",
@@ -1092,9 +1113,10 @@
         "#DistributedSystems"
       ],
       "status": "scheduled",
-      "text": "System Design quiz: Why is exponential backoff commonly combined with jitter for retries?\n\nA. To guarantee exactly-once execution\nB. To eliminate all failed requests\nC. To replace idempotency\nD. To spread retry traffic and reduce synchronized retry spikes\n\nWhich option would you choose, and why?\n\n#SystemDesign #SoftwareEngineering #DistributedSystems",
+      "text": "Previous quiz answer — DevSecOps\nA deployment fails a required security policy check. Which pipeline behavior makes the guardrail effective?\n\nB. Block promotion and provide the violated rule and remediation details\n\nWhy: An enforced guardrail blocks noncompliant promotion and makes the reason actionable. Any exception path should be explicit, authorized, auditable and time-bounded.\n\nToday's System Design quiz\nWhy is exponential backoff commonly combined with jitter for retries?\n\nA. To guarantee exactly-once execution\nB. To eliminate all failed requests\nC. To replace idempotency\nD. To spread retry traffic and reduce synchronized retry spikes\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#SystemDesign #SoftwareEngineering #DistributedSystems",
       "draftPath": "quizzes/posts/mcq-system-design-06.md",
-      "questionId": "system-design-06"
+      "questionId": "system-design-06",
+      "previousQuestionId": "devsecops-06"
     },
     {
       "id": "2027-04-08-carousel-scenarios-02",
@@ -1158,9 +1180,10 @@
         "#CustomerEngineering"
       ],
       "status": "scheduled",
-      "text": "FDE quiz: A customer pilot works in a demo. What is the most important next step before calling it an operational handoff?\n\nA. Assign ownership and validate runbooks, monitoring, access and recovery with the receiving team\nB. Remove the logs to reduce cost\nC. Declare success based only on model accuracy\nD. Leave the deployment under a personal account\n\nWhich option would you choose, and why?\n\n#ForwardDeployedEngineer #AIEngineering #CustomerEngineering",
+      "text": "Previous quiz answer — System Design\nWhy is exponential backoff commonly combined with jitter for retries?\n\nD. To spread retry traffic and reduce synchronized retry spikes\n\nWhy: Backoff reduces retry frequency; jitter spreads retries across time. Also bound attempts and total elapsed time, respect retryable error semantics, and protect non-idempotent operations.\n\nToday's FDE quiz\nA customer pilot works in a demo. What is the most important next step before calling it an operational handoff?\n\nA. Assign ownership and validate runbooks, monitoring, access and recovery with the receiving team\nB. Remove the logs to reduce cost\nC. Declare success based only on model accuracy\nD. Leave the deployment under a personal account\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#ForwardDeployedEngineer #AIEngineering #CustomerEngineering",
       "draftPath": "quizzes/posts/mcq-fde-06.md",
-      "questionId": "fde-06"
+      "questionId": "fde-06",
+      "previousQuestionId": "system-design-06"
     },
     {
       "id": "mcq-dsa-06",
@@ -1176,9 +1199,10 @@
         "#InterviewPrep"
       ],
       "status": "scheduled",
-      "text": "DSA quiz: Which method detects a cycle in a singly linked list using O(1) extra space?\n\nA. Store every visited node in a hash set\nB. Sort the node values\nC. Floyd's slow and fast pointer method\nD. Binary search the list\n\nWhich option would you choose, and why?\n\n#DSA #Algorithms #InterviewPrep",
+      "text": "Previous quiz answer — FDE\nA customer pilot works in a demo. What is the most important next step before calling it an operational handoff?\n\nA. Assign ownership and validate runbooks, monitoring, access and recovery with the receiving team\n\nWhy: Operational readiness includes ownership, usable monitoring, access boundaries, incident procedures and tested recovery. Validate that the receiving team can operate the workflow without depending on the original builder.\n\nToday's DSA quiz\nWhich method detects a cycle in a singly linked list using O(1) extra space?\n\nA. Store every visited node in a hash set\nB. Sort the node values\nC. Floyd's slow and fast pointer method\nD. Binary search the list\n\nWhich option would you choose, and why? The answer will appear in the next quiz post.\n\n#DSA #Algorithms #InterviewPrep",
       "draftPath": "quizzes/posts/mcq-dsa-06.md",
-      "questionId": "dsa-06"
+      "questionId": "dsa-06",
+      "previousQuestionId": "fde-06"
     },
     {
       "id": "2027-04-15-carousel-cloud-03",

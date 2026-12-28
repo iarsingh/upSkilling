@@ -6,13 +6,21 @@ status: scheduled
 questionId: dsa-02
 ---
 
-DSA quiz: Which algorithm finds shortest path lengths from one source in an unweighted graph?
+Previous quiz answer — FDE
+A proposed customer pilot requires a write permission that security will not approve. What is the best next step?
+
+D. Redesign a read-only or approval-gated pilot within the approved boundary
+
+Why: Treat the security boundary as a design constraint. Test value with a read-only recommendation workflow or an explicitly approved write path instead of bypassing the restriction.
+
+Today's DSA quiz
+Which algorithm finds shortest path lengths from one source in an unweighted graph?
 
 A. Breadth-first search
 B. Depth-first search without revisiting nodes
 C. Binary search
 D. Heap sort
 
-Which option would you choose, and why?
+Which option would you choose, and why? The answer will appear in the next quiz post.
 
 #DSA #Algorithms #InterviewPrep

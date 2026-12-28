@@ -6,13 +6,21 @@ status: scheduled
 questionId: fde-03
 ---
 
-FDE quiz: An operator repeatedly overrides a model recommendation. What is the most useful first response?
+Previous quiz answer — System Design
+A message queue provides at-least-once delivery. What must a consumer expect?
+
+B. Messages may be delivered more than once
+
+Why: At-least-once delivery permits duplicates. Make side effects idempotent or deduplicate using a durable operation identifier, with atomic handling of the side effect and processing state where required.
+
+Today's FDE quiz
+An operator repeatedly overrides a model recommendation. What is the most useful first response?
 
 A. Disable the override control
 B. Assume every override is correct
 C. Ignore overrides until model retraining
 D. Capture the reason and context, then review the disagreement with the operator
 
-Which option would you choose, and why?
+Which option would you choose, and why? The answer will appear in the next quiz post.
 
 #ForwardDeployedEngineer #AIEngineering #CustomerEngineering

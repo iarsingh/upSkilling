@@ -1,11 +1,48 @@
 #!/usr/bin/env node
-// Append the reviewed question bank. Dry run by default; reruns preserve existing entries.
+// Append the reviewed question bank. Dry run by default; reruns refresh unpublished captions without moving existing entries.
 const fs = require('fs');
 const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const questions = require('./questions.json');
 const LETTERS = ['A', 'B', 'C', 'D'];
 const TAGS = { DevSecOps: ['#DevSecOps', '#CloudSecurity', '#DevOps'], 'System Design': ['#SystemDesign', '#SoftwareEngineering', '#DistributedSystems'], FDE: ['#ForwardDeployedEngineer', '#AIEngineering', '#CustomerEngineering'], DSA: ['#DSA', '#Algorithms', '#InterviewPrep'] };
+function quizText(q, previous, hashtags) {
+  const sections = [];
+  if (previous) {
+    const answer = previous.options[LETTERS.indexOf(previous.answer)];
+    sections.push(`Previous quiz answer — ${previous.track}\n${previous.question}\n\n${previous.answer}. ${answer}\n\nWhy: ${previous.explanation}`);
+  }
+  sections.push(`Today's ${q.track} quiz\n${q.question}`,
+    q.options.map((option, i) => `${LETTERS[i]}. ${option}`).join('\n'),
+    'Which option would you choose, and why? The answer will appear in the next quiz post.',
+    hashtags.join(' '));
+  return sections.join('\n\n');
+}
+function draftMarkdown(item) {
+  return `---\ndate: ${item.date}\nslot: ${item.slot}\nformat: mcq\nstatus: scheduled\nquestionId: ${item.questionId}\n---\n\n${item.text}\n`;
+}
+function refreshQuizCaptions(items, published) {
+  const bank = new Map(questions.map(q => [q.id, q]));
+  const quizzes = items.filter(x => x.contentFormat === 'mcq')
+    .sort((a, b) => a.date.localeCompare(b.date) || a.slot.localeCompare(b.slot));
+  const changed = [];
+  let previous = null;
+  for (const item of quizzes) {
+    const q = bank.get(item.questionId);
+    if (!q) throw new Error(`Missing question: ${item.questionId}`);
+    if (!published.has(item.id)) {
+      const text = quizText(q, previous, item.hashtags);
+      if (text.length > 3000) throw new Error(`Caption too long: ${item.id}`);
+      if (item.text !== text || item.previousQuestionId !== (previous?.id || null)) {
+        item.text = text;
+        item.previousQuestionId = previous?.id || null;
+        changed.push(item);
+      }
+    }
+    previous = q;
+  }
+  return changed;
+}
 function schedule(start = '2026-12-30', apply = false) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(start) || !Number.isFinite(Date.parse(start))) throw new Error('Expected YYYY-MM-DD start date');
   const calendar = JSON.parse(fs.readFileSync(path.join(ROOT, 'content-calendar.json'), 'utf8'));
@@ -28,10 +65,12 @@ function schedule(start = '2026-12-30', apply = false) {
     cursor.setUTCDate(cursor.getUTCDate() + 1);
   }
   console.log(`${apply ? 'Scheduling' : 'Would schedule'} ${fresh.length} quizzes${fresh.length ? `: ${fresh[0].date} through ${fresh.at(-1).date}` : ''}`);
-  if (!apply || !fresh.length) return fresh;
-  fs.mkdirSync(path.join(__dirname, 'posts'), { recursive: true });
-  for (const item of fresh) fs.writeFileSync(path.join(ROOT, item.draftPath), `---\ndate: ${item.date}\nslot: 02:00\nformat: mcq\nstatus: scheduled\nquestionId: ${item.questionId}\n---\n\n${item.text}\n`);
   calendar.items.push(...fresh);
+  const changed = refreshQuizCaptions(calendar.items, published);
+  console.log(`${apply ? 'Updating' : 'Would update'} ${changed.length} quiz captions with previous answers`);
+  if (!apply || (!fresh.length && !changed.length)) return fresh;
+  fs.mkdirSync(path.join(__dirname, 'posts'), { recursive: true });
+  for (const item of new Set([...fresh, ...changed])) fs.writeFileSync(path.join(ROOT, item.draftPath), draftMarkdown(item));
   calendar.items.sort((a, b) => a.date.localeCompare(b.date) || a.slot.localeCompare(b.slot));
   calendar.schedule = '02:00 Asia/Kolkata: Mon/Tue/Thu/Fri regular posts; Wed/Sat/Sun MCQ quizzes';
   fs.writeFileSync(path.join(ROOT, 'content-calendar.json'), JSON.stringify(calendar, null, 2) + '\n');
@@ -41,4 +80,4 @@ if (require.main === module) {
   try { schedule(process.argv.find(x => x.startsWith('--start='))?.slice(8), process.argv.includes('--apply')); }
   catch (e) { console.error(e.message); process.exitCode = 1; }
 }
-module.exports = { schedule };
+module.exports = { schedule, quizText, refreshQuizCaptions };
