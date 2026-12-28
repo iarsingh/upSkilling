@@ -13,7 +13,12 @@ D. Temporarily stop calls after a failure threshold and later probe recovery
 
 Why: An open circuit fails calls quickly rather than repeatedly waiting on an unhealthy dependency. A half-open state permits recovery probes. Timeouts, retry budgets and fallback behavior still need separate design.
 
-Today's FDE quiz
+Practical takeaway: State the failure mode and guarantee first, then measure whether the chosen mechanism provides it.
+
+Today's FDE scenario quiz
+
+A finance sponsor wants an executive summary and an operations lead wants exception routing. You have one week, one engineer and no agreed success criterion.
+
 Two customer stakeholders want different features in a one-week pilot. What should the FDE propose?
 
 A. One agreed workflow slice with an owner, success metric and explicit exclusions

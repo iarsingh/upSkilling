@@ -13,7 +13,12 @@ B. Messages may be delivered more than once
 
 Why: At-least-once delivery permits duplicates. Make side effects idempotent or deduplicate using a durable operation identifier, with atomic handling of the side effect and processing state where required.
 
-Today's FDE quiz
+Practical takeaway: State the failure mode and guarantee first, then measure whether the chosen mechanism provides it.
+
+Today's FDE scenario quiz
+
+A dispatch model recommends one queue, but experienced operators repeatedly choose another. Some overrides mention local policy changes; others contain no reason.
+
 An operator repeatedly overrides a model recommendation. What is the most useful first response?
 
 A. Disable the override control

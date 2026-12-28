@@ -13,7 +13,12 @@ B. Pin the image digest and verify its trusted signature or provenance
 
 Why: A digest identifies immutable image content. A trusted signature or provenance policy adds evidence about who produced that artifact and how. The verification policy must reject untrusted artifacts.
 
-Today's System Design quiz
+Practical takeaway: Turn the security decision into an enforced control and verify its behavior with a safe failure test.
+
+Today's System Design scenario quiz
+
+A popular product catalogue caches entries for exactly ten minutes. A deployment warms thousands of keys at once; ten minutes later, database traffic spikes and requests time out.
+
 Thousands of cached keys expire together and overwhelm the database. Which approach directly addresses this cache stampede?
 
 A. Expire every key at midnight

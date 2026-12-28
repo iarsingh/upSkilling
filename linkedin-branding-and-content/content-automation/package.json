@@ -26,7 +26,10 @@
     "linkedin:auth": "node src/oauth.js",
     "schedule:cron": "node src/schedule-cron.js",
     "install:cron": "node src/install-cron.js",
-    "schedule:quizzes": "node quizzes/schedule.js"
+    "schedule:quizzes": "node quizzes/schedule.js",
+    "build:quizzes": "node quizzes/build-interactive.js",
+    "build:pdf-quizzes": "python3 quizzes/pdf-source/build.py",
+    "validate:pdf-quizzes": "node quizzes/pdf-source/validate.js"
   },
   "engines": {
     "node": ">=20"

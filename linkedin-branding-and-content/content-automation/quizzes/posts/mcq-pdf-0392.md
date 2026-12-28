@@ -1,0 +1,34 @@
+---
+date: 2029-10-20
+slot: 02:00
+format: mcq
+status: scheduled
+questionId: pdf-0392
+---
+
+Previous quiz answer — Terraform & IaC · PDF #391
+Topic: What is Sentinel?
+Which change makes the control enforceable?
+
+D. Fail the promotion at the policy boundary with an actionable reason and an explicit, audited exception process.
+
+Why: Policy enforcement requires a decision that affects resource admission or promotion. Roll out rules carefully, verify allowed and denied paths, and make exceptions accountable, scoped and time-bounded.
+
+Practical takeaway: Test the actual deployment failure path; the presence of a policy file does not establish enforcement.
+
+Today's Terraform & IaC scenario quiz · PDF #392
+
+Interview topic: Explain OpenTofu.
+
+A shared infrastructure codebase uses one state and broad credentials for unrelated development and production environments.
+
+Which structure most directly limits accidental cross-environment changes?
+
+A. Duplicate every module without versioning or review.
+B. Use one administrator identity and one unreviewed apply for all environments.
+C. Assume a workspace name alone is a complete access-control boundary.
+D. Use explicit environment boundaries for state and permissions, reusable modules, and reviewed plans per environment.
+
+Which option would you choose, and why? The answer will appear in the next quiz post.
+
+#Terraform #InfrastructureAsCode #DevOps

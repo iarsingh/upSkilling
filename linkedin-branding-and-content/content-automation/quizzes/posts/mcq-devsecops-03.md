@@ -13,7 +13,12 @@ A. Breadth-first search
 
 Why: BFS explores vertices in increasing number of edges from the source. With adjacency lists it takes O(V + E) time. Weighted graphs need different assumptions and algorithms.
 
-Today's DevSecOps quiz
+Practical takeaway: State the assumptions, derive the complexity, and test a boundary case before implementing.
+
+Today's DevSecOps scenario quiz
+
+A developer commits a production service token to a public repository. They delete the file in the next commit, but the original commit remains accessible.
+
 A secret was committed to a repository and later deleted. What is the immediate priority?
 
 A. Rename the repository

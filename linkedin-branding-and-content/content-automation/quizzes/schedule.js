@@ -3,16 +3,17 @@
 const fs = require('fs');
 const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
-const questions = require('./questions.json');
+const pdfBankPath = path.join(__dirname, 'pdf-source', 'questions.json');
+const questions = [...require('./questions.json'), ...(fs.existsSync(pdfBankPath) ? JSON.parse(fs.readFileSync(pdfBankPath, 'utf8')) : [])];
 const LETTERS = ['A', 'B', 'C', 'D'];
 const TAGS = { DevSecOps: ['#DevSecOps', '#CloudSecurity', '#DevOps'], 'System Design': ['#SystemDesign', '#SoftwareEngineering', '#DistributedSystems'], FDE: ['#ForwardDeployedEngineer', '#AIEngineering', '#CustomerEngineering'], DSA: ['#DSA', '#Algorithms', '#InterviewPrep'] };
 function quizText(q, previous, hashtags) {
   const sections = [];
   if (previous) {
     const answer = previous.options[LETTERS.indexOf(previous.answer)];
-    sections.push(`Previous quiz answer — ${previous.track}\n${previous.question}\n\n${previous.answer}. ${answer}\n\nWhy: ${previous.explanation}`);
+    sections.push(`Previous quiz answer — ${previous.track}${previous.sourceNumber ? ` · PDF #${previous.sourceNumber}` : ''}\n${previous.sourceQuestion ? `Topic: ${previous.sourceQuestion}\n` : ''}${previous.question}\n\n${previous.answer}. ${answer}\n\nWhy: ${previous.explanation}\n\nPractical takeaway: ${previous.practicalTakeaway}`);
   }
-  sections.push(`Today's ${q.track} quiz\n${q.question}`,
+  sections.push(`Today's ${q.track} scenario quiz${q.sourceNumber ? ` · PDF #${q.sourceNumber}` : ''}`, ...(q.sourceQuestion ? [`Interview topic: ${q.sourceQuestion}`] : []), q.scenario, q.question,
     q.options.map((option, i) => `${LETTERS[i]}. ${option}`).join('\n'),
     'Which option would you choose, and why? The answer will appear in the next quiz post.',
     hashtags.join(' '));
@@ -43,24 +44,30 @@ function refreshQuizCaptions(items, published) {
   }
   return changed;
 }
-function schedule(start = '2026-12-30', apply = false) {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(start) || !Number.isFinite(Date.parse(start))) throw new Error('Expected YYYY-MM-DD start date');
+function schedule(start = null, apply = false) {
   const calendar = JSON.parse(fs.readFileSync(path.join(ROOT, 'content-calendar.json'), 'utf8'));
+  if (!start) {
+    const dates = calendar.items.filter(x => x.contentFormat === 'mcq').map(x => x.date).sort();
+    const after = new Date(`${dates.at(-1) || '2026-12-29'}T12:00:00Z`);
+    after.setUTCDate(after.getUTCDate() + 1);
+    start = after.toISOString().slice(0, 10);
+  }
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(start) || !Number.isFinite(Date.parse(start))) throw new Error('Expected YYYY-MM-DD start date');
   const published = new Set(JSON.parse(fs.readFileSync(path.join(ROOT, 'publish-state.json'), 'utf8')).published.map(x => x.id));
   const known = new Set(calendar.items.map(x => x.id));
   const occupied = new Set(calendar.items.map(x => x.date));
   let cursor = new Date(`${start}T12:00:00Z`);
   const fresh = [];
   for (const q of questions) {
-    if (!TAGS[q.track] || q.options.length !== 4 || !LETTERS.includes(q.answer) || !q.explanation) throw new Error(`Invalid question ${q.id}`);
+    const hashtags = TAGS[q.track] || q.hashtags;
+    if (!Array.isArray(hashtags) || hashtags.length < 3 || q.options.length !== 4 || !LETTERS.includes(q.answer) || !q.explanation || !q.scenario || !q.practicalTakeaway) throw new Error(`Invalid question ${q.id}`);
     const id = `mcq-${q.id}`;
     if (known.has(id) || published.has(id)) continue;
     while (![0, 3, 6].includes(cursor.getUTCDay()) || occupied.has(cursor.toISOString().slice(0, 10))) cursor.setUTCDate(cursor.getUTCDate() + 1);
     const date = cursor.toISOString().slice(0, 10);
-    const hashtags = TAGS[q.track];
     const text = [`${q.track} quiz: ${q.question}`, q.options.map((option, i) => `${LETTERS[i]}. ${option}`).join('\n'), 'Which option would you choose, and why?', hashtags.join(' ')].join('\n\n');
     if (text.length > 3000) throw new Error(`Caption too long: ${id}`);
-    fresh.push({ id, date, slot: '02:00', pillar: `${q.track} MCQ`, topic: q.question, contentFormat: 'mcq', textOnly: true, hashtags, status: 'scheduled', text, draftPath: `quizzes/posts/${id}.md`, questionId: q.id });
+    fresh.push({ id, date, slot: '02:00', pillar: `${q.track} MCQ`, topic: q.sourceQuestion || q.question, ...(q.sourceNumber ? {sourceNumber: q.sourceNumber, sourcePage: q.sourcePage, sourceFile: q.sourceFile, recipeId: q.recipeId} : {}), contentFormat: 'mcq', textOnly: true, hashtags, status: 'scheduled', text, draftPath: `quizzes/posts/${id}.md`, questionId: q.id });
     occupied.add(date); known.add(id);
     cursor.setUTCDate(cursor.getUTCDate() + 1);
   }

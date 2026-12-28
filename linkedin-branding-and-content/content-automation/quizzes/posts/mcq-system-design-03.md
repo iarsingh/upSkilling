@@ -13,7 +13,12 @@ C. Revoke or rotate the exposed secret and investigate its use
 
 Why: Deleting the current file does not revoke the credential or remove existing copies. Revoke or rotate it promptly, inspect access logs, and then address repository history and prevention controls.
 
-Today's System Design quiz
+Practical takeaway: Turn the security decision into an enforced control and verify its behavior with a safe failure test.
+
+Today's System Design scenario quiz
+
+An order worker successfully writes a shipment request but crashes before acknowledging the message. After restart, the queue delivers the same order event again.
+
 A message queue provides at-least-once delivery. What must a consumer expect?
 
 A. Every message arrives exactly once

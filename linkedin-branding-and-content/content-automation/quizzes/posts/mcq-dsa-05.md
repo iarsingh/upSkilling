@@ -13,7 +13,12 @@ D. Comparable baseline and pilot measurements, including review and rework time
 
 Why: Measure the same workflow and units under comparable conditions. Include human review, exceptions and rework; report sample size and limitations instead of extrapolating from a polished demo.
 
-Today's DSA quiz
+Practical takeaway: Make the customer constraint, decision owner and measurable outcome explicit before expanding scope.
+
+Today's DSA scenario quiz
+
+A monitoring process scans n latency measurements and must retain the k largest values, with 2 ≤ k ≤ n. Keeping every measurement in memory is unnecessary.
+
 With a min-heap of size k, what is the time complexity of scanning n values to retain the k largest, for 2 ≤ k ≤ n?
 
 A. O(n log k)

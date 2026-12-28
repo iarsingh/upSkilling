@@ -13,7 +13,12 @@ D. O(log n)
 
 Why: Each comparison removes about half of the remaining search interval. After k steps, about n / 2^k candidates remain, so the number of steps grows logarithmically.
 
-Today's DevSecOps quiz
+Practical takeaway: State the assumptions, derive the complexity, and test a boundary case before implementing.
+
+Today's DevSecOps scenario quiz
+
+Your release pipeline tested one container image, but production deploys the latest tag. A later registry push changes what that tag points to before the rollout starts.
+
 Which control directly checks whether a deployed image matches a specific expected build artifact?
 
 A. Deploy the mutable latest tag

@@ -22,6 +22,8 @@ concurrency:
 
 jobs:
   publish:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -56,6 +58,16 @@ jobs:
 
       - name: Publish scheduled post
         run: node src/publish-calendar-date.js
+
+      - name: Persist successful publication records
+        if: ${{ always() }}
+        run: |
+          if git diff --quiet -- publish-state.json; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- publish-state.json
+          git commit -m "Record LinkedIn publication [skip ci]"
+          git push origin "HEAD:$GITHUB_REF_NAME"
 
   token-expiry:
     runs-on: ubuntu-latest

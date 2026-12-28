@@ -1,0 +1,34 @@
+---
+date: 2031-12-21
+slot: 02:00
+format: mcq
+status: scheduled
+questionId: pdf-0732
+---
+
+Previous quiz answer — Linux, Networking & Security · PDF #731
+Topic: What is top command?
+Which first response gives the most useful evidence?
+
+A. Inspect service state, exit status and relevant logs, then correlate the failure with recent configuration and resource changes.
+
+Why: System state, process status and logs help distinguish startup configuration, permission, dependency and resource failures. Diagnose the observed failure before tuning. A generic system metric does not identify the application’s root cause by itself.
+
+Practical takeaway: Record the exact timestamp, exit reason and recent change so a corrective action can be tested.
+
+Today's Linux, Networking & Security scenario quiz · PDF #732
+
+Interview topic: Explain htop.
+
+A Linux service becomes unavailable after restart. The process exits quickly, but an operator has not checked its unit status, logs or exit code.
+
+Which first response gives the most useful evidence?
+
+A. Assume a running service manager means the application is healthy.
+B. Change several kernel settings before measuring the bottleneck.
+C. Reboot repeatedly without preserving the failure evidence.
+D. Inspect service state, exit status and relevant logs, then correlate the failure with recent configuration and resource changes.
+
+Which option would you choose, and why? The answer will appear in the next quiz post.
+
+#Linux #Networking #DevSecOps

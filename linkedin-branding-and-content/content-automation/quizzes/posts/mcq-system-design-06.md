@@ -13,7 +13,12 @@ B. Block promotion and provide the violated rule and remediation details
 
 Why: An enforced guardrail blocks noncompliant promotion and makes the reason actionable. Any exception path should be explicit, authorized, auditable and time-bounded.
 
-Today's System Design quiz
+Practical takeaway: Turn the security decision into an enforced control and verify its behavior with a safe failure test.
+
+Today's System Design scenario quiz
+
+An upstream outage causes thousands of clients to retry at the same one-second interval. The service briefly recovers, then collapses under the synchronized retries.
+
 Why is exponential backoff commonly combined with jitter for retries?
 
 A. To guarantee exactly-once execution

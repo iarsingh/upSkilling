@@ -6,7 +6,10 @@ status: scheduled
 questionId: devsecops-01
 ---
 
-Today's DevSecOps quiz
+Today's DevSecOps scenario quiz
+
+Your team deploys a customer API from CI. A long-lived cloud key is shared across repositories, and one build log accidentally exposes it.
+
 A CI job deploys to a cloud account. Which change best reduces the risk from a leaked deployment credential?
 
 A. Rotate the same permanent key once a year

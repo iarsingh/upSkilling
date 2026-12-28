@@ -13,7 +13,12 @@ C. Kadane's algorithm
 
 Why: Track the best sum ending at each index and the best sum seen overall. Initialize from the first element rather than zero so an all-negative input returns the largest element.
 
-Today's DevSecOps quiz
+Practical takeaway: State the assumptions, derive the complexity, and test a boundary case before implementing.
+
+Today's DevSecOps scenario quiz
+
+A new CI pipeline only needs to update one application deployment in a staging project. A teammate suggests copying the organization administrator role used by a manual operator.
+
 What is the safest general starting point for a CI deployment role?
 
 A. Organization-wide administrator

@@ -13,7 +13,12 @@ B. Only the resource actions and scope required for that deployment
 
 Why: Apply least privilege to actions, resources and trust conditions. Separate environments where appropriate and expand access only for demonstrated requirements.
 
-Today's System Design quiz
+Practical takeaway: Turn the security decision into an enforced control and verify its behavior with a safe failure test.
+
+Today's System Design scenario quiz
+
+A user changes their display name and sees the old name immediately after a successful save. Writes go to the primary database, but profile reads are load-balanced across asynchronous replicas.
+
 A user updates a profile and immediately reads it from a lagging replica. Which behavior can occur?
 
 A. The replica must return the latest write

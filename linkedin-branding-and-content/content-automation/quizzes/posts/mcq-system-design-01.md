@@ -13,7 +13,12 @@ B. Use workload identity federation with short-lived credentials and a narrowly 
 
 Why: Federated workload identity avoids storing a permanent cloud key. Scope the trust policy to the intended repository, branch or environment and grant only the deployment permissions required.
 
-Today's System Design quiz
+Practical takeaway: Turn the security decision into an enforced control and verify its behavior with a safe failure test.
+
+Today's System Design scenario quiz
+
+A checkout client sends a payment request. The payment succeeds, but the response is lost. The client retries while the original request may still be running.
+
 A client retries a payment request after a timeout. How can the API prevent the same operation from creating two charges?
 
 A. Increase the HTTP timeout only

@@ -13,7 +13,12 @@ C. Add expiration jitter and coalesce concurrent cache fills per key
 
 Why: Jitter spreads expiration times. Request coalescing limits duplicate database work for the same missing key. Serving bounded stale data can provide additional protection where product requirements allow it.
 
-Today's FDE quiz
+Practical takeaway: State the failure mode and guarantee first, then measure whether the chosen mechanism provides it.
+
+Today's FDE scenario quiz
+
+You are piloting an assistant for an operations team. The original design updates customer records automatically, but security approves only read access for the pilot.
+
 A proposed customer pilot requires a write permission that security will not approve. What is the best next step?
 
 A. Ask an operator to share an admin password

@@ -13,7 +13,12 @@ A. Assign ownership and validate runbooks, monitoring, access and recovery with 
 
 Why: Operational readiness includes ownership, usable monitoring, access boundaries, incident procedures and tested recovery. Validate that the receiving team can operate the workflow without depending on the original builder.
 
-Today's DSA quiz
+Practical takeaway: Make the customer constraint, decision owner and measurable outcome explicit before expanding scope.
+
+Today's DSA scenario quiz
+
+A linked-list traversal occasionally runs forever after an integration bug. You need to detect whether a node points back into the list without allocating a visited-node collection.
+
 Which method detects a cycle in a singly linked list using O(1) extra space?
 
 A. Store every visited node in a hash set

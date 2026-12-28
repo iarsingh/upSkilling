@@ -87,7 +87,7 @@ The script publishes text only by default and records the result in `publish-sta
 
 ## Active publishing schedule
 
-The GitHub Actions workflow `.github/workflows/linkedin-daily.yml` checks the calendar daily at `02:00 Asia/Kolkata` (`20:30 UTC on the previous day`). Regular posts publish Monday, Tuesday, Thursday and Friday at 02:00 Asia/Kolkata. [MCQ quizzes](quizzes/README.md) publish Wednesday, Saturday and Sunday at the same time. The first 24 quizzes run through 21 February 2027. Carousel entries upload a PDF; older daily entries publish their configured text/image. Dates without an entry publish nothing. It does not generate a new post during publishing.
+The GitHub Actions workflow `.github/workflows/linkedin-daily.yml` checks the calendar daily at `02:00 Asia/Kolkata` (`20:30 UTC on the previous day`). Regular posts publish Monday, Tuesday, Thursday and Friday at 02:00 Asia/Kolkata. [MCQ quizzes](quizzes/README.md) publish Wednesday, Saturday and Sunday at the same time. The original 48 scenario quizzes run through 18 April 2027, followed by 1,000 PDF-based quizzes from 21 April 2027 through 7 September 2033. Carousel entries upload a PDF; older daily entries publish their configured text/image. Dates without an entry publish nothing. It does not generate a new post during publishing. After publication, the workflow commits `publish-state.json` to preserve the returned LinkedIn post ID and prevent the same calendar ID being selected on a rerun.
 
 The workflow requires repository secrets `LINKEDIN_ACCESS_TOKEN` and `LINKEDIN_AUTHOR_URN`. Manual runs accept `publish_date` and an optional `publish_slot` (`02:00`).
 

@@ -1,0 +1,6002 @@
+[
+  {
+    "number": 1,
+    "page": 1,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is MLOps?"
+  },
+  {
+    "number": 2,
+    "page": 1,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Why is MLOps important in production ML systems?"
+  },
+  {
+    "number": 3,
+    "page": 2,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain the ML lifecycle."
+  },
+  {
+    "number": 4,
+    "page": 2,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What are the stages of an ML pipeline?"
+  },
+  {
+    "number": 5,
+    "page": 3,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Difference between DevOps and MLOps?"
+  },
+  {
+    "number": 6,
+    "page": 4,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is model drift?"
+  },
+  {
+    "number": 7,
+    "page": 5,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is data drift?"
+  },
+  {
+    "number": 8,
+    "page": 6,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is concept drift?"
+  },
+  {
+    "number": 9,
+    "page": 6,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "How do you detect drift in production?"
+  },
+  {
+    "number": 10,
+    "page": 8,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What tools are used for drift monitoring?"
+  },
+  {
+    "number": 11,
+    "page": 8,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain model versioning."
+  },
+  {
+    "number": 12,
+    "page": 10,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is experiment tracking?"
+  },
+  {
+    "number": 13,
+    "page": 11,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain ML reproducibility."
+  },
+  {
+    "number": 14,
+    "page": 12,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is feature engineering?"
+  },
+  {
+    "number": 15,
+    "page": 13,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is feature store?"
+  },
+  {
+    "number": 16,
+    "page": 15,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain offline vs online features."
+  },
+  {
+    "number": 17,
+    "page": 16,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is batch inference?"
+  },
+  {
+    "number": 18,
+    "page": 18,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is real-time inference?"
+  },
+  {
+    "number": 19,
+    "page": 20,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain shadow deployment in ML."
+  },
+  {
+    "number": 20,
+    "page": 21,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is A/B testing for ML models?"
+  },
+  {
+    "number": 21,
+    "page": 23,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is canary deployment?"
+  },
+  {
+    "number": 22,
+    "page": 24,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain blue-green deployment."
+  },
+  {
+    "number": 23,
+    "page": 25,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is model rollback?"
+  },
+  {
+    "number": 24,
+    "page": 26,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "How do you monitor ML model accuracy?"
+  },
+  {
+    "number": 25,
+    "page": 28,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What are model performance metrics?"
+  },
+  {
+    "number": 26,
+    "page": 29,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Difference between precision and recall?"
+  },
+  {
+    "number": 27,
+    "page": 30,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is F1 score?"
+  },
+  {
+    "number": 28,
+    "page": 31,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain ROC-AUC."
+  },
+  {
+    "number": 29,
+    "page": 32,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is model latency?"
+  },
+  {
+    "number": 30,
+    "page": 34,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is model throughput?"
+  },
+  {
+    "number": 31,
+    "page": 35,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is feature drift?"
+  },
+  {
+    "number": 32,
+    "page": 37,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain data validation."
+  },
+  {
+    "number": 33,
+    "page": 38,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is schema validation?"
+  },
+  {
+    "number": 34,
+    "page": 40,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain ML pipeline orchestration."
+  },
+  {
+    "number": 35,
+    "page": 42,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is Kubeflow?"
+  },
+  {
+    "number": 36,
+    "page": 43,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain Kubeflow Pipelines."
+  },
+  {
+    "number": 37,
+    "page": 45,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is MLflow?"
+  },
+  {
+    "number": 38,
+    "page": 47,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain MLflow Tracking."
+  },
+  {
+    "number": 39,
+    "page": 48,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is MLflow Registry?"
+  },
+  {
+    "number": 40,
+    "page": 50,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain TensorFlow Serving."
+  },
+  {
+    "number": 41,
+    "page": 52,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is TorchServe?"
+  },
+  {
+    "number": 42,
+    "page": 52,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is BentoML?"
+  },
+  {
+    "number": 43,
+    "page": 54,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain Seldon Core."
+  },
+  {
+    "number": 44,
+    "page": 55,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is KServe?"
+  },
+  {
+    "number": 45,
+    "page": 56,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain model governance."
+  },
+  {
+    "number": 46,
+    "page": 57,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is explainable AI?"
+  },
+  {
+    "number": 47,
+    "page": 59,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is model lineage?"
+  },
+  {
+    "number": 48,
+    "page": 60,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain feature importance."
+  },
+  {
+    "number": 49,
+    "page": 61,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is hyperparameter tuning?"
+  },
+  {
+    "number": 50,
+    "page": 63,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is AutoML?"
+  },
+  {
+    "number": 51,
+    "page": 64,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain distributed training."
+  },
+  {
+    "number": 52,
+    "page": 66,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is GPU scheduling?"
+  },
+  {
+    "number": 53,
+    "page": 67,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain TPU usage."
+  },
+  {
+    "number": 54,
+    "page": 68,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is online learning?"
+  },
+  {
+    "number": 55,
+    "page": 69,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain retraining strategies."
+  },
+  {
+    "number": 56,
+    "page": 71,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is active learning?"
+  },
+  {
+    "number": 57,
+    "page": 73,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain ML observability."
+  },
+  {
+    "number": 58,
+    "page": 74,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is model bias?"
+  },
+  {
+    "number": 59,
+    "page": 75,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain fairness in ML."
+  },
+  {
+    "number": 60,
+    "page": 77,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is ML debt?"
+  },
+  {
+    "number": 61,
+    "page": 78,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain training-serving skew."
+  },
+  {
+    "number": 62,
+    "page": 79,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is model serialization?"
+  },
+  {
+    "number": 63,
+    "page": 80,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Difference between Pickle and ONNX?"
+  },
+  {
+    "number": 64,
+    "page": 82,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain feature pipelines."
+  },
+  {
+    "number": 65,
+    "page": 83,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is metadata management?"
+  },
+  {
+    "number": 66,
+    "page": 85,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain ML experimentation."
+  },
+  {
+    "number": 67,
+    "page": 86,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is a champion-challenger model?"
+  },
+  {
+    "number": 68,
+    "page": 87,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain CI/CD for ML."
+  },
+  {
+    "number": 69,
+    "page": 89,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is CT in MLOps?"
+  },
+  {
+    "number": 70,
+    "page": 90,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is reproducible training?"
+  },
+  {
+    "number": 71,
+    "page": 91,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain model packaging."
+  },
+  {
+    "number": 72,
+    "page": 93,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is inference optimization?"
+  },
+  {
+    "number": 73,
+    "page": 94,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain quantization."
+  },
+  {
+    "number": 74,
+    "page": 95,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is pruning in ML?"
+  },
+  {
+    "number": 75,
+    "page": 97,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain distributed inference."
+  },
+  {
+    "number": 76,
+    "page": 98,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is edge ML?"
+  },
+  {
+    "number": 77,
+    "page": 100,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain federated learning."
+  },
+  {
+    "number": 78,
+    "page": 101,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is ML monitoring?"
+  },
+  {
+    "number": 79,
+    "page": 103,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain alerting in ML systems."
+  },
+  {
+    "number": 80,
+    "page": 104,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is data labeling?"
+  },
+  {
+    "number": 81,
+    "page": 105,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain weak supervision."
+  },
+  {
+    "number": 82,
+    "page": 106,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is synthetic data?"
+  },
+  {
+    "number": 83,
+    "page": 108,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain model serving architectures."
+  },
+  {
+    "number": 84,
+    "page": 110,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is asynchronous inference?"
+  },
+  {
+    "number": 85,
+    "page": 111,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain streaming inference."
+  },
+  {
+    "number": 86,
+    "page": 113,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is feature parity?"
+  },
+  {
+    "number": 87,
+    "page": 114,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain data contracts."
+  },
+  {
+    "number": 88,
+    "page": 115,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is feature freshness?"
+  },
+  {
+    "number": 89,
+    "page": 117,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain batch scoring pipelines."
+  },
+  {
+    "number": 90,
+    "page": 118,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is pipeline caching?"
+  },
+  {
+    "number": 91,
+    "page": 120,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain DAG-based workflows."
+  },
+  {
+    "number": 92,
+    "page": 121,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is Airflow?"
+  },
+  {
+    "number": 93,
+    "page": 123,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain Prefect."
+  },
+  {
+    "number": 94,
+    "page": 124,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is Dagster?"
+  },
+  {
+    "number": 95,
+    "page": 126,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain model retraining triggers."
+  },
+  {
+    "number": 96,
+    "page": 127,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What are SLA/SLO/SLI in ML systems?"
+  },
+  {
+    "number": 97,
+    "page": 130,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain ML incident management."
+  },
+  {
+    "number": 98,
+    "page": 131,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "What is responsible AI?"
+  },
+  {
+    "number": 99,
+    "page": 133,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Explain model deployment strategies."
+  },
+  {
+    "number": 100,
+    "page": 136,
+    "section": "Section 1: MLOps Fundamentals (1–100)",
+    "question": "Describe an end-to-end MLOps architecture."
+  },
+  {
+    "number": 101,
+    "page": 141,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is Kubernetes?"
+  },
+  {
+    "number": 102,
+    "page": 145,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain Kubernetes architecture."
+  },
+  {
+    "number": 103,
+    "page": 147,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is a pod?"
+  },
+  {
+    "number": 104,
+    "page": 148,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Difference between pod and container?"
+  },
+  {
+    "number": 105,
+    "page": 150,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is a deployment?"
+  },
+  {
+    "number": 106,
+    "page": 151,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain ReplicaSets."
+  },
+  {
+    "number": 107,
+    "page": 152,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is a StatefulSet?"
+  },
+  {
+    "number": 108,
+    "page": 153,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain DaemonSets."
+  },
+  {
+    "number": 109,
+    "page": 154,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is a Job in Kubernetes?"
+  },
+  {
+    "number": 110,
+    "page": 157,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain CronJobs."
+  },
+  {
+    "number": 111,
+    "page": 159,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is kube-apiserver?"
+  },
+  {
+    "number": 112,
+    "page": 161,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain etcd."
+  },
+  {
+    "number": 113,
+    "page": 163,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is kube-scheduler?"
+  },
+  {
+    "number": 114,
+    "page": 166,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain kube-controller-manager."
+  },
+  {
+    "number": 115,
+    "page": 169,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is kubelet?"
+  },
+  {
+    "number": 116,
+    "page": 170,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain kube-proxy."
+  },
+  {
+    "number": 117,
+    "page": 173,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is CNI?"
+  },
+  {
+    "number": 118,
+    "page": 175,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain CSI."
+  },
+  {
+    "number": 119,
+    "page": 178,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is CoreDNS?"
+  },
+  {
+    "number": 120,
+    "page": 181,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain node affinity."
+  },
+  {
+    "number": 121,
+    "page": 185,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is pod affinity?"
+  },
+  {
+    "number": 122,
+    "page": 188,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain taints and tolerations."
+  },
+  {
+    "number": 123,
+    "page": 193,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What are namespaces?"
+  },
+  {
+    "number": 124,
+    "page": 196,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain ConfigMaps."
+  },
+  {
+    "number": 125,
+    "page": 200,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What are Secrets?"
+  },
+  {
+    "number": 126,
+    "page": 204,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain service accounts."
+  },
+  {
+    "number": 127,
+    "page": 208,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is RBAC?"
+  },
+  {
+    "number": 128,
+    "page": 212,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain ClusterRole."
+  },
+  {
+    "number": 129,
+    "page": 216,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is RoleBinding?"
+  },
+  {
+    "number": 130,
+    "page": 219,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain ingress."
+  },
+  {
+    "number": 131,
+    "page": 224,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is ingress controller?"
+  },
+  {
+    "number": 132,
+    "page": 227,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain NodePort service."
+  },
+  {
+    "number": 133,
+    "page": 231,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is ClusterIP?"
+  },
+  {
+    "number": 134,
+    "page": 234,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain LoadBalancer service."
+  },
+  {
+    "number": 135,
+    "page": 238,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is HPA?"
+  },
+  {
+    "number": 136,
+    "page": 242,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain VPA."
+  },
+  {
+    "number": 137,
+    "page": 246,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is Cluster Autoscaler?"
+  },
+  {
+    "number": 138,
+    "page": 249,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain liveness probes."
+  },
+  {
+    "number": 139,
+    "page": 253,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What are readiness probes?"
+  },
+  {
+    "number": 140,
+    "page": 256,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain startup probes."
+  },
+  {
+    "number": 141,
+    "page": 260,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is persistent volume?"
+  },
+  {
+    "number": 142,
+    "page": 263,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain persistent volume claims."
+  },
+  {
+    "number": 143,
+    "page": 267,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is storage class?"
+  },
+  {
+    "number": 144,
+    "page": 271,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain init containers."
+  },
+  {
+    "number": 145,
+    "page": 275,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What are sidecar containers?"
+  },
+  {
+    "number": 146,
+    "page": 278,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain pod lifecycle."
+  },
+  {
+    "number": 147,
+    "page": 282,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is rolling update?"
+  },
+  {
+    "number": 148,
+    "page": 286,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain rollback in Kubernetes."
+  },
+  {
+    "number": 149,
+    "page": 290,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is kubectl?"
+  },
+  {
+    "number": 150,
+    "page": 293,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain kubeconfig."
+  },
+  {
+    "number": 151,
+    "page": 297,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is a service mesh?"
+  },
+  {
+    "number": 152,
+    "page": 301,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain Istio."
+  },
+  {
+    "number": 153,
+    "page": 305,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is Linkerd?"
+  },
+  {
+    "number": 154,
+    "page": 308,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain Envoy proxy."
+  },
+  {
+    "number": 155,
+    "page": 312,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is Helm?"
+  },
+  {
+    "number": 156,
+    "page": 316,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain Helm charts."
+  },
+  {
+    "number": 157,
+    "page": 321,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What are CRDs?"
+  },
+  {
+    "number": 158,
+    "page": 325,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain Operators."
+  },
+  {
+    "number": 159,
+    "page": 330,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is Kustomize?"
+  },
+  {
+    "number": 160,
+    "page": 335,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain network policies."
+  },
+  {
+    "number": 161,
+    "page": 339,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is pod disruption budget?"
+  },
+  {
+    "number": 162,
+    "page": 344,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain resource requests."
+  },
+  {
+    "number": 163,
+    "page": 348,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What are resource limits?"
+  },
+  {
+    "number": 164,
+    "page": 352,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain QoS classes."
+  },
+  {
+    "number": 165,
+    "page": 355,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is eviction?"
+  },
+  {
+    "number": 166,
+    "page": 359,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain node selectors."
+  },
+  {
+    "number": 167,
+    "page": 363,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is cordon and drain?"
+  },
+  {
+    "number": 168,
+    "page": 367,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain cluster federation."
+  },
+  {
+    "number": 169,
+    "page": 371,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is kubeadm?"
+  },
+  {
+    "number": 170,
+    "page": 375,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain GKE."
+  },
+  {
+    "number": 171,
+    "page": 380,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is EKS?"
+  },
+  {
+    "number": 172,
+    "page": 385,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain AKS."
+  },
+  {
+    "number": 173,
+    "page": 389,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is container runtime?"
+  },
+  {
+    "number": 174,
+    "page": 393,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain containerd."
+  },
+  {
+    "number": 175,
+    "page": 398,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is CRI-O?"
+  },
+  {
+    "number": 176,
+    "page": 402,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain pod security standards."
+  },
+  {
+    "number": 177,
+    "page": 407,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is admission controller?"
+  },
+  {
+    "number": 178,
+    "page": 411,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain OPA Gatekeeper."
+  },
+  {
+    "number": 179,
+    "page": 417,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is Kyverno?"
+  },
+  {
+    "number": 180,
+    "page": 422,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain mutating webhooks."
+  },
+  {
+    "number": 181,
+    "page": 427,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is validating webhook?"
+  },
+  {
+    "number": 182,
+    "page": 432,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain API aggregation."
+  },
+  {
+    "number": 183,
+    "page": 437,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is kube-state-metrics?"
+  },
+  {
+    "number": 184,
+    "page": 441,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain metrics-server."
+  },
+  {
+    "number": 185,
+    "page": 445,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is kubectl exec?"
+  },
+  {
+    "number": 186,
+    "page": 449,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain ephemeral containers."
+  },
+  {
+    "number": 187,
+    "page": 453,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is topology spread constraint?"
+  },
+  {
+    "number": 188,
+    "page": 459,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain multi-cluster Kubernetes."
+  },
+  {
+    "number": 189,
+    "page": 464,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is kube-bench?"
+  },
+  {
+    "number": 190,
+    "page": 468,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain kube-hunter."
+  },
+  {
+    "number": 191,
+    "page": 472,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is Falco?"
+  },
+  {
+    "number": 192,
+    "page": 477,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain Kubernetes audit logs."
+  },
+  {
+    "number": 193,
+    "page": 483,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is service discovery?"
+  },
+  {
+    "number": 194,
+    "page": 487,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain DNS resolution in Kubernetes."
+  },
+  {
+    "number": 195,
+    "page": 492,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is pod networking?"
+  },
+  {
+    "number": 196,
+    "page": 497,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain overlay networks."
+  },
+  {
+    "number": 197,
+    "page": 501,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What is Calico?"
+  },
+  {
+    "number": 198,
+    "page": 506,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Explain Cilium."
+  },
+  {
+    "number": 199,
+    "page": 510,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "What are common Kubernetes failures?"
+  },
+  {
+    "number": 200,
+    "page": 516,
+    "section": "Section 2: Kubernetes Fundamentals (101–200)",
+    "question": "Design a highly available Kubernetes cluster."
+  },
+  {
+    "number": 201,
+    "page": 524,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is Docker?"
+  },
+  {
+    "number": 202,
+    "page": 524,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain containerization."
+  },
+  {
+    "number": 203,
+    "page": 524,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Difference between VM and container?"
+  },
+  {
+    "number": 204,
+    "page": 524,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is Docker Engine?"
+  },
+  {
+    "number": 205,
+    "page": 524,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain Docker architecture."
+  },
+  {
+    "number": 206,
+    "page": 524,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is Dockerfile?"
+  },
+  {
+    "number": 207,
+    "page": 524,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain Docker layers."
+  },
+  {
+    "number": 208,
+    "page": 524,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is multi-stage build?"
+  },
+  {
+    "number": 209,
+    "page": 524,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain Docker Compose."
+  },
+  {
+    "number": 210,
+    "page": 524,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is Docker Hub?"
+  },
+  {
+    "number": 211,
+    "page": 524,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain image tagging."
+  },
+  {
+    "number": 212,
+    "page": 524,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is container registry?"
+  },
+  {
+    "number": 213,
+    "page": 524,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain private registries."
+  },
+  {
+    "number": 214,
+    "page": 524,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is OCI?"
+  },
+  {
+    "number": 215,
+    "page": 524,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain container networking."
+  },
+  {
+    "number": 216,
+    "page": 524,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What are bridge networks?"
+  },
+  {
+    "number": 217,
+    "page": 524,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain host networking."
+  },
+  {
+    "number": 218,
+    "page": 524,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is overlay networking?"
+  },
+  {
+    "number": 219,
+    "page": 524,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain Docker volumes."
+  },
+  {
+    "number": 220,
+    "page": 524,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What are bind mounts?"
+  },
+  {
+    "number": 221,
+    "page": 524,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain tmpfs mounts."
+  },
+  {
+    "number": 222,
+    "page": 524,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is container isolation?"
+  },
+  {
+    "number": 223,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain namespaces in Linux."
+  },
+  {
+    "number": 224,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What are cgroups?"
+  },
+  {
+    "number": 225,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain container security."
+  },
+  {
+    "number": 226,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is rootless Docker?"
+  },
+  {
+    "number": 227,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain image scanning."
+  },
+  {
+    "number": 228,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is Trivy?"
+  },
+  {
+    "number": 229,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain Docker Swarm."
+  },
+  {
+    "number": 230,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is Podman?"
+  },
+  {
+    "number": 231,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain container lifecycle."
+  },
+  {
+    "number": 232,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is image immutability?"
+  },
+  {
+    "number": 233,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain distroless images."
+  },
+  {
+    "number": 234,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What are slim images?"
+  },
+  {
+    "number": 235,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain image optimization."
+  },
+  {
+    "number": 236,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is ENTRYPOINT?"
+  },
+  {
+    "number": 237,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain CMD in Docker."
+  },
+  {
+    "number": 238,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Difference between CMD and ENTRYPOINT?"
+  },
+  {
+    "number": 239,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain COPY vs ADD."
+  },
+  {
+    "number": 240,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is .dockerignore?"
+  },
+  {
+    "number": 241,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain build cache."
+  },
+  {
+    "number": 242,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is docker exec?"
+  },
+  {
+    "number": 243,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain docker inspect."
+  },
+  {
+    "number": 244,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is container logging?"
+  },
+  {
+    "number": 245,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain logging drivers."
+  },
+  {
+    "number": 246,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is sidecar logging?"
+  },
+  {
+    "number": 247,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain health checks in Docker."
+  },
+  {
+    "number": 248,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is Docker daemon?"
+  },
+  {
+    "number": 249,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain runtime security."
+  },
+  {
+    "number": 250,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is seccomp?"
+  },
+  {
+    "number": 251,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain AppArmor."
+  },
+  {
+    "number": 252,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is SELinux?"
+  },
+  {
+    "number": 253,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain image signing."
+  },
+  {
+    "number": 254,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is Notary?"
+  },
+  {
+    "number": 255,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain SBOM."
+  },
+  {
+    "number": 256,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What is BuildKit?"
+  },
+  {
+    "number": 257,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain Docker networking troubleshooting."
+  },
+  {
+    "number": 258,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "What are common Docker issues?"
+  },
+  {
+    "number": 259,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Explain container startup optimization."
+  },
+  {
+    "number": 260,
+    "page": 525,
+    "section": "Section 3: Docker & Containers (201–260)",
+    "question": "Design a secure container platform."
+  },
+  {
+    "number": 261,
+    "page": 525,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is CI/CD?"
+  },
+  {
+    "number": 262,
+    "page": 525,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain CI pipeline."
+  },
+  {
+    "number": 263,
+    "page": 525,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is CD?"
+  },
+  {
+    "number": 264,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain continuous deployment."
+  },
+  {
+    "number": 265,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is continuous delivery?"
+  },
+  {
+    "number": 266,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain GitOps."
+  },
+  {
+    "number": 267,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What are GitOps principles?"
+  },
+  {
+    "number": 268,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain Jenkins architecture."
+  },
+  {
+    "number": 269,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is Jenkins master-agent?"
+  },
+  {
+    "number": 270,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain Jenkins pipelines."
+  },
+  {
+    "number": 271,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is Jenkinsfile?"
+  },
+  {
+    "number": 272,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain scripted pipeline."
+  },
+  {
+    "number": 273,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is declarative pipeline?"
+  },
+  {
+    "number": 274,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain GitHub Actions."
+  },
+  {
+    "number": 275,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What are GitHub runners?"
+  },
+  {
+    "number": 276,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain reusable workflows."
+  },
+  {
+    "number": 277,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is GitLab CI?"
+  },
+  {
+    "number": 278,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain Azure DevOps pipelines."
+  },
+  {
+    "number": 279,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is ArgoCD?"
+  },
+  {
+    "number": 280,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain Argo Workflows."
+  },
+  {
+    "number": 281,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is FluxCD?"
+  },
+  {
+    "number": 282,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain rollback in GitOps."
+  },
+  {
+    "number": 283,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is image automation?"
+  },
+  {
+    "number": 284,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain webhook triggers."
+  },
+  {
+    "number": 285,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What are pipeline stages?"
+  },
+  {
+    "number": 286,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain artifact repositories."
+  },
+  {
+    "number": 287,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is Nexus?"
+  },
+  {
+    "number": 288,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain JFrog Artifactory."
+  },
+  {
+    "number": 289,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is semantic versioning?"
+  },
+  {
+    "number": 290,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain branching strategies."
+  },
+  {
+    "number": 291,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is GitFlow?"
+  },
+  {
+    "number": 292,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain trunk-based development."
+  },
+  {
+    "number": 293,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is feature branching?"
+  },
+  {
+    "number": 294,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain merge conflicts."
+  },
+  {
+    "number": 295,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What are protected branches?"
+  },
+  {
+    "number": 296,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain code review process."
+  },
+  {
+    "number": 297,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is static code analysis?"
+  },
+  {
+    "number": 298,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain SonarQube."
+  },
+  {
+    "number": 299,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is shift-left testing?"
+  },
+  {
+    "number": 300,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain unit testing in CI."
+  },
+  {
+    "number": 301,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is integration testing?"
+  },
+  {
+    "number": 302,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain smoke testing."
+  },
+  {
+    "number": 303,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is regression testing?"
+  },
+  {
+    "number": 304,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain pipeline parallelism."
+  },
+  {
+    "number": 305,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is deployment gating?"
+  },
+  {
+    "number": 306,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain approval workflows."
+  },
+  {
+    "number": 307,
+    "page": 526,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is pipeline caching?"
+  },
+  {
+    "number": 308,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain self-hosted runners."
+  },
+  {
+    "number": 309,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is GitOps reconciliation?"
+  },
+  {
+    "number": 310,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain drift detection in GitOps."
+  },
+  {
+    "number": 311,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is sealed secrets?"
+  },
+  {
+    "number": 312,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain secret injection."
+  },
+  {
+    "number": 313,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is HashiCorp Vault?"
+  },
+  {
+    "number": 314,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain secret rotation."
+  },
+  {
+    "number": 315,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is immutable deployment?"
+  },
+  {
+    "number": 316,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain canary rollout."
+  },
+  {
+    "number": 317,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is blue-green deployment?"
+  },
+  {
+    "number": 318,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain progressive delivery."
+  },
+  {
+    "number": 319,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is Argo Rollouts?"
+  },
+  {
+    "number": 320,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain deployment metrics."
+  },
+  {
+    "number": 321,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is deployment frequency?"
+  },
+  {
+    "number": 322,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain MTTR."
+  },
+  {
+    "number": 323,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is lead time for changes?"
+  },
+  {
+    "number": 324,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain DORA metrics."
+  },
+  {
+    "number": 325,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is policy as code?"
+  },
+  {
+    "number": 326,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain OPA."
+  },
+  {
+    "number": 327,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is CI/CD anti-pattern?"
+  },
+  {
+    "number": 328,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain environment promotion."
+  },
+  {
+    "number": 329,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is release management?"
+  },
+  {
+    "number": 330,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain infrastructure pipeline."
+  },
+  {
+    "number": 331,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is build reproducibility?"
+  },
+  {
+    "number": 332,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain dependency scanning."
+  },
+  {
+    "number": 333,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is SAST?"
+  },
+  {
+    "number": 334,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain DAST."
+  },
+  {
+    "number": 335,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is software supply chain security?"
+  },
+  {
+    "number": 336,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain SBOM generation."
+  },
+  {
+    "number": 337,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is pipeline observability?"
+  },
+  {
+    "number": 338,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain flaky tests."
+  },
+  {
+    "number": 339,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is deployment freeze?"
+  },
+  {
+    "number": 340,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain rollback automation."
+  },
+  {
+    "number": 341,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is feature flag?"
+  },
+  {
+    "number": 342,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain LaunchDarkly."
+  },
+  {
+    "number": 343,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is chaos deployment testing?"
+  },
+  {
+    "number": 344,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain pipeline security."
+  },
+  {
+    "number": 345,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What are ephemeral environments?"
+  },
+  {
+    "number": 346,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain preview environments."
+  },
+  {
+    "number": 347,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is CI/CD for ML?"
+  },
+  {
+    "number": 348,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain model deployment automation."
+  },
+  {
+    "number": 349,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is automated rollback?"
+  },
+  {
+    "number": 350,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain release strategies."
+  },
+  {
+    "number": 351,
+    "page": 527,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What are common CI/CD bottlenecks?"
+  },
+  {
+    "number": 352,
+    "page": 528,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain artifact promotion."
+  },
+  {
+    "number": 353,
+    "page": 528,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is environment drift?"
+  },
+  {
+    "number": 354,
+    "page": 528,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain GitOps for Kubernetes."
+  },
+  {
+    "number": 355,
+    "page": 528,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is infra drift?"
+  },
+  {
+    "number": 356,
+    "page": 528,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain pipeline scalability."
+  },
+  {
+    "number": 357,
+    "page": 528,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What is monorepo CI?"
+  },
+  {
+    "number": 358,
+    "page": 528,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Explain polyrepo pipelines."
+  },
+  {
+    "number": 359,
+    "page": 528,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "What are common GitOps interview scenarios?"
+  },
+  {
+    "number": 360,
+    "page": 528,
+    "section": "Section 4: CI/CD & GitOps (261–360)",
+    "question": "Design a production-grade GitOps pipeline."
+  },
+  {
+    "number": 361,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is Terraform?"
+  },
+  {
+    "number": 362,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain Infrastructure as Code."
+  },
+  {
+    "number": 363,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What are Terraform providers?"
+  },
+  {
+    "number": 364,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain Terraform state."
+  },
+  {
+    "number": 365,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is terraform init?"
+  },
+  {
+    "number": 366,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain terraform plan."
+  },
+  {
+    "number": 367,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is terraform apply?"
+  },
+  {
+    "number": 368,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain terraform destroy."
+  },
+  {
+    "number": 369,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What are Terraform modules?"
+  },
+  {
+    "number": 370,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain reusable modules."
+  },
+  {
+    "number": 371,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is remote state?"
+  },
+  {
+    "number": 372,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain state locking."
+  },
+  {
+    "number": 373,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is backend configuration?"
+  },
+  {
+    "number": 374,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain Terraform workspaces."
+  },
+  {
+    "number": 375,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is interpolation?"
+  },
+  {
+    "number": 376,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain variables in Terraform."
+  },
+  {
+    "number": 377,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What are outputs?"
+  },
+  {
+    "number": 378,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain locals."
+  },
+  {
+    "number": 379,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is terraform import?"
+  },
+  {
+    "number": 380,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain taint in Terraform."
+  },
+  {
+    "number": 381,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is drift detection?"
+  },
+  {
+    "number": 382,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain lifecycle rules."
+  },
+  {
+    "number": 383,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is depends_on?"
+  },
+  {
+    "number": 384,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain count vs for_each."
+  },
+  {
+    "number": 385,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is dynamic block?"
+  },
+  {
+    "number": 386,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain Terraform graph."
+  },
+  {
+    "number": 387,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is state corruption?"
+  },
+  {
+    "number": 388,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain Terraform Cloud."
+  },
+  {
+    "number": 389,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is Terraform Enterprise?"
+  },
+  {
+    "number": 390,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain policy as code in Terraform."
+  },
+  {
+    "number": 391,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is Sentinel?"
+  },
+  {
+    "number": 392,
+    "page": 528,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain OpenTofu."
+  },
+  {
+    "number": 393,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is Terragrunt?"
+  },
+  {
+    "number": 394,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain Terraform testing."
+  },
+  {
+    "number": 395,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is infrastructure modularization?"
+  },
+  {
+    "number": 396,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain Terraform security."
+  },
+  {
+    "number": 397,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is secret handling in Terraform?"
+  },
+  {
+    "number": 398,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain provider authentication."
+  },
+  {
+    "number": 399,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is Terraform workspace isolation?"
+  },
+  {
+    "number": 400,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain environment management."
+  },
+  {
+    "number": 401,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What are Terraform anti-patterns?"
+  },
+  {
+    "number": 402,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain state file security."
+  },
+  {
+    "number": 403,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is state migration?"
+  },
+  {
+    "number": 404,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain provider versioning."
+  },
+  {
+    "number": 405,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is Terraform locking issue?"
+  },
+  {
+    "number": 406,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain partial applies."
+  },
+  {
+    "number": 407,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is Terraform refresh?"
+  },
+  {
+    "number": 408,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain drift remediation."
+  },
+  {
+    "number": 409,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is immutable infrastructure?"
+  },
+  {
+    "number": 410,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain Terraform with GCP."
+  },
+  {
+    "number": 411,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is Terraform with AWS?"
+  },
+  {
+    "number": 412,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain Terraform with Azure."
+  },
+  {
+    "number": 413,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is Terraform registry?"
+  },
+  {
+    "number": 414,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain module publishing."
+  },
+  {
+    "number": 415,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is infrastructure testing?"
+  },
+  {
+    "number": 416,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain Kitchen Terraform."
+  },
+  {
+    "number": 417,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is tfsec?"
+  },
+  {
+    "number": 418,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain Checkov."
+  },
+  {
+    "number": 419,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is IaC scanning?"
+  },
+  {
+    "number": 420,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain policy enforcement."
+  },
+  {
+    "number": 421,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is bootstrap infrastructure?"
+  },
+  {
+    "number": 422,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain multi-account IaC."
+  },
+  {
+    "number": 423,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is multi-region deployment?"
+  },
+  {
+    "number": 424,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain Terraform pipelines."
+  },
+  {
+    "number": 425,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is GitOps with Terraform?"
+  },
+  {
+    "number": 426,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain Atlantis."
+  },
+  {
+    "number": 427,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is Spacelift?"
+  },
+  {
+    "number": 428,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain Terraform performance optimization."
+  },
+  {
+    "number": 429,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is drift in cloud resources?"
+  },
+  {
+    "number": 430,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain cost optimization with Terraform."
+  },
+  {
+    "number": 431,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is tagging strategy?"
+  },
+  {
+    "number": 432,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain Terraform debugging."
+  },
+  {
+    "number": 433,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is HCL?"
+  },
+  {
+    "number": 434,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain resource graph dependencies."
+  },
+  {
+    "number": 435,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is data source?"
+  },
+  {
+    "number": 436,
+    "page": 529,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain Terraform provisioners."
+  },
+  {
+    "number": 437,
+    "page": 530,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What are null resources?"
+  },
+  {
+    "number": 438,
+    "page": 530,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain local-exec."
+  },
+  {
+    "number": 439,
+    "page": 530,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is remote-exec?"
+  },
+  {
+    "number": 440,
+    "page": 530,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain bootstrap scripts."
+  },
+  {
+    "number": 441,
+    "page": 530,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is Terraform state encryption?"
+  },
+  {
+    "number": 442,
+    "page": 530,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain backend migration."
+  },
+  {
+    "number": 443,
+    "page": 530,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What are Terraform workspaces use cases?"
+  },
+  {
+    "number": 444,
+    "page": 530,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain state sharing issues."
+  },
+  {
+    "number": 445,
+    "page": 530,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is IaC governance?"
+  },
+  {
+    "number": 446,
+    "page": 530,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain infrastructure compliance."
+  },
+  {
+    "number": 447,
+    "page": 530,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What are common Terraform failures?"
+  },
+  {
+    "number": 448,
+    "page": 530,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Explain Terraform recovery strategies."
+  },
+  {
+    "number": 449,
+    "page": 530,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "What is declarative infrastructure?"
+  },
+  {
+    "number": 450,
+    "page": 530,
+    "section": "Section 5: Terraform & IaC (361–450)",
+    "question": "Design enterprise-grade Terraform architecture."
+  },
+  {
+    "number": 451,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is observability?"
+  },
+  {
+    "number": 452,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain monitoring vs observability."
+  },
+  {
+    "number": 453,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What are logs, metrics, and traces?"
+  },
+  {
+    "number": 454,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain Prometheus."
+  },
+  {
+    "number": 455,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is Grafana?"
+  },
+  {
+    "number": 456,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain ELK stack."
+  },
+  {
+    "number": 457,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is Loki?"
+  },
+  {
+    "number": 458,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain OpenTelemetry."
+  },
+  {
+    "number": 459,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is Jaeger?"
+  },
+  {
+    "number": 460,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain distributed tracing."
+  },
+  {
+    "number": 461,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is metric cardinality?"
+  },
+  {
+    "number": 462,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain Prometheus exporters."
+  },
+  {
+    "number": 463,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is node exporter?"
+  },
+  {
+    "number": 464,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain kube-state-metrics."
+  },
+  {
+    "number": 465,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is Alertmanager?"
+  },
+  {
+    "number": 466,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain alert routing."
+  },
+  {
+    "number": 467,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is log aggregation?"
+  },
+  {
+    "number": 468,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain centralized logging."
+  },
+  {
+    "number": 469,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is correlation ID?"
+  },
+  {
+    "number": 470,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain RED metrics."
+  },
+  {
+    "number": 471,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is USE methodology?"
+  },
+  {
+    "number": 472,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain SLI."
+  },
+  {
+    "number": 473,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is SLO?"
+  },
+  {
+    "number": 474,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain SLA."
+  },
+  {
+    "number": 475,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is error budget?"
+  },
+  {
+    "number": 476,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain golden signals."
+  },
+  {
+    "number": 477,
+    "page": 530,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is blackbox monitoring?"
+  },
+  {
+    "number": 478,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain whitebox monitoring."
+  },
+  {
+    "number": 479,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is synthetic monitoring?"
+  },
+  {
+    "number": 480,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain tracing context propagation."
+  },
+  {
+    "number": 481,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is Fluentd?"
+  },
+  {
+    "number": 482,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain Fluent Bit."
+  },
+  {
+    "number": 483,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is Filebeat?"
+  },
+  {
+    "number": 484,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain Logstash."
+  },
+  {
+    "number": 485,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is Kibana?"
+  },
+  {
+    "number": 486,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain retention policies."
+  },
+  {
+    "number": 487,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is log sampling?"
+  },
+  {
+    "number": 488,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain high-cardinality metrics."
+  },
+  {
+    "number": 489,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is histogram metric?"
+  },
+  {
+    "number": 490,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain summary metric."
+  },
+  {
+    "number": 491,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is PromQL?"
+  },
+  {
+    "number": 492,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain Grafana dashboards."
+  },
+  {
+    "number": 493,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is alert fatigue?"
+  },
+  {
+    "number": 494,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain alert tuning."
+  },
+  {
+    "number": 495,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is anomaly detection?"
+  },
+  {
+    "number": 496,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain observability in Kubernetes."
+  },
+  {
+    "number": 497,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is application instrumentation?"
+  },
+  {
+    "number": 498,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain APM."
+  },
+  {
+    "number": 499,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is Datadog?"
+  },
+  {
+    "number": 500,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain New Relic."
+  },
+  {
+    "number": 501,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is Splunk?"
+  },
+  {
+    "number": 502,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain distributed systems monitoring."
+  },
+  {
+    "number": 503,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is tracing overhead?"
+  },
+  {
+    "number": 504,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain service dependency mapping."
+  },
+  {
+    "number": 505,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is incident detection?"
+  },
+  {
+    "number": 506,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain observability pipeline."
+  },
+  {
+    "number": 507,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is OpenSearch?"
+  },
+  {
+    "number": 508,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain metrics retention."
+  },
+  {
+    "number": 509,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is capacity monitoring?"
+  },
+  {
+    "number": 510,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain performance baselining."
+  },
+  {
+    "number": 511,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is dashboard sprawl?"
+  },
+  {
+    "number": 512,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain SRE monitoring strategy."
+  },
+  {
+    "number": 513,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is root cause analysis?"
+  },
+  {
+    "number": 514,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain MTTA."
+  },
+  {
+    "number": 515,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is MTTR?"
+  },
+  {
+    "number": 516,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain monitoring anti-patterns."
+  },
+  {
+    "number": 517,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is noise reduction?"
+  },
+  {
+    "number": 518,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain observability for ML systems."
+  },
+  {
+    "number": 519,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is model monitoring?"
+  },
+  {
+    "number": 520,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain drift alerting."
+  },
+  {
+    "number": 521,
+    "page": 531,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is business metrics monitoring?"
+  },
+  {
+    "number": 522,
+    "page": 532,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain synthetic transactions."
+  },
+  {
+    "number": 523,
+    "page": 532,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is uptime monitoring?"
+  },
+  {
+    "number": 524,
+    "page": 532,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain latency percentile."
+  },
+  {
+    "number": 525,
+    "page": 532,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is p99 latency?"
+  },
+  {
+    "number": 526,
+    "page": 532,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain distributed logging."
+  },
+  {
+    "number": 527,
+    "page": 532,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is telemetry data?"
+  },
+  {
+    "number": 528,
+    "page": 532,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain event correlation."
+  },
+  {
+    "number": 529,
+    "page": 532,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is observability maturity?"
+  },
+  {
+    "number": 530,
+    "page": 532,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain trace sampling."
+  },
+  {
+    "number": 531,
+    "page": 532,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is monitoring federation?"
+  },
+  {
+    "number": 532,
+    "page": 532,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain long-term storage in Prometheus."
+  },
+  {
+    "number": 533,
+    "page": 532,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is Thanos?"
+  },
+  {
+    "number": 534,
+    "page": 532,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain Cortex."
+  },
+  {
+    "number": 535,
+    "page": 532,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is VictoriaMetrics?"
+  },
+  {
+    "number": 536,
+    "page": 532,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain observability cost optimization."
+  },
+  {
+    "number": 537,
+    "page": 532,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What are common monitoring failures?"
+  },
+  {
+    "number": 538,
+    "page": 532,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Explain monitoring architecture."
+  },
+  {
+    "number": 539,
+    "page": 532,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "What is proactive monitoring?"
+  },
+  {
+    "number": 540,
+    "page": 532,
+    "section": "Section 6: Observability & Monitoring (451–540)",
+    "question": "Design an enterprise observability platform."
+  },
+  {
+    "number": 541,
+    "page": 532,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Google Cloud Platform?"
+  },
+  {
+    "number": 542,
+    "page": 532,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain GCP regions and zones."
+  },
+  {
+    "number": 543,
+    "page": 532,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Compute Engine?"
+  },
+  {
+    "number": 544,
+    "page": 532,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain GKE."
+  },
+  {
+    "number": 545,
+    "page": 532,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Cloud Run?"
+  },
+  {
+    "number": 546,
+    "page": 532,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain App Engine."
+  },
+  {
+    "number": 547,
+    "page": 532,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Cloud Functions?"
+  },
+  {
+    "number": 548,
+    "page": 532,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain Pub/Sub."
+  },
+  {
+    "number": 549,
+    "page": 532,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is BigQuery?"
+  },
+  {
+    "number": 550,
+    "page": 532,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain Cloud Storage."
+  },
+  {
+    "number": 551,
+    "page": 532,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Filestore?"
+  },
+  {
+    "number": 552,
+    "page": 532,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain Cloud SQL."
+  },
+  {
+    "number": 553,
+    "page": 532,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Spanner?"
+  },
+  {
+    "number": 554,
+    "page": 532,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain Firestore."
+  },
+  {
+    "number": 555,
+    "page": 532,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Memorystore?"
+  },
+  {
+    "number": 556,
+    "page": 532,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain VPC in GCP."
+  },
+  {
+    "number": 557,
+    "page": 532,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Shared VPC?"
+  },
+  {
+    "number": 558,
+    "page": 532,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain VPC peering."
+  },
+  {
+    "number": 559,
+    "page": 532,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Cloud NAT?"
+  },
+  {
+    "number": 560,
+    "page": 532,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain Cloud Router."
+  },
+  {
+    "number": 561,
+    "page": 532,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is IAM in GCP?"
+  },
+  {
+    "number": 562,
+    "page": 532,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain service accounts."
+  },
+  {
+    "number": 563,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Workload Identity?"
+  },
+  {
+    "number": 564,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain organization policies."
+  },
+  {
+    "number": 565,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Cloud Armor?"
+  },
+  {
+    "number": 566,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain Identity-Aware Proxy."
+  },
+  {
+    "number": 567,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Cloud CDN?"
+  },
+  {
+    "number": 568,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain load balancing in GCP."
+  },
+  {
+    "number": 569,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Internal Load Balancer?"
+  },
+  {
+    "number": 570,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain External Load Balancer."
+  },
+  {
+    "number": 571,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Cloud DNS?"
+  },
+  {
+    "number": 572,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain Cloud Monitoring."
+  },
+  {
+    "number": 573,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Cloud Logging?"
+  },
+  {
+    "number": 574,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain Error Reporting."
+  },
+  {
+    "number": 575,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Cloud Trace?"
+  },
+  {
+    "number": 576,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain Cloud Profiler."
+  },
+  {
+    "number": 577,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Anthos?"
+  },
+  {
+    "number": 578,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain Config Connector."
+  },
+  {
+    "number": 579,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Deployment Manager?"
+  },
+  {
+    "number": 580,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain Artifact Registry."
+  },
+  {
+    "number": 581,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Container Registry?"
+  },
+  {
+    "number": 582,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain Binary Authorization."
+  },
+  {
+    "number": 583,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Cloud Build?"
+  },
+  {
+    "number": 584,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain Secret Manager."
+  },
+  {
+    "number": 585,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Dataflow?"
+  },
+  {
+    "number": 586,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain Dataproc."
+  },
+  {
+    "number": 587,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Vertex AI?"
+  },
+  {
+    "number": 588,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain Vertex AI Pipelines."
+  },
+  {
+    "number": 589,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is AI Platform?"
+  },
+  {
+    "number": 590,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain TPU in GCP."
+  },
+  {
+    "number": 591,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is GPU scheduling in GCP?"
+  },
+  {
+    "number": 592,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain Cloud Composer."
+  },
+  {
+    "number": 593,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Eventarc?"
+  },
+  {
+    "number": 594,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain hybrid cloud with GCP."
+  },
+  {
+    "number": 595,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is multi-cloud architecture?"
+  },
+  {
+    "number": 596,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain cloud cost optimization."
+  },
+  {
+    "number": 597,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is committed use discount?"
+  },
+  {
+    "number": 598,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain autoscaling in GCP."
+  },
+  {
+    "number": 599,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is preemptible VM?"
+  },
+  {
+    "number": 600,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain spot VMs."
+  },
+  {
+    "number": 601,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is cloud security posture?"
+  },
+  {
+    "number": 602,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain VPC Service Controls."
+  },
+  {
+    "number": 603,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is SCC?"
+  },
+  {
+    "number": 604,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain cloud audit logs."
+  },
+  {
+    "number": 605,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is organization hierarchy?"
+  },
+  {
+    "number": 606,
+    "page": 533,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain billing accounts."
+  },
+  {
+    "number": 607,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is quota management?"
+  },
+  {
+    "number": 608,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain GCP networking troubleshooting."
+  },
+  {
+    "number": 609,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is private Google access?"
+  },
+  {
+    "number": 610,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain Cloud Interconnect."
+  },
+  {
+    "number": 611,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Cloud VPN?"
+  },
+  {
+    "number": 612,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain zero trust security."
+  },
+  {
+    "number": 613,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is BeyondCorp?"
+  },
+  {
+    "number": 614,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain cloud migration strategies."
+  },
+  {
+    "number": 615,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is lift-and-shift?"
+  },
+  {
+    "number": 616,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain refactoring migration."
+  },
+  {
+    "number": 617,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is active-active architecture?"
+  },
+  {
+    "number": 618,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain DR in GCP."
+  },
+  {
+    "number": 619,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is backup strategy?"
+  },
+  {
+    "number": 620,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain RTO and RPO."
+  },
+  {
+    "number": 621,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is cloud-native design?"
+  },
+  {
+    "number": 622,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain serverless architecture."
+  },
+  {
+    "number": 623,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is API Gateway?"
+  },
+  {
+    "number": 624,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain Apigee."
+  },
+  {
+    "number": 625,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is cloud governance?"
+  },
+  {
+    "number": 626,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain cloud tagging standards."
+  },
+  {
+    "number": 627,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is FinOps?"
+  },
+  {
+    "number": 628,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain cloud observability."
+  },
+  {
+    "number": 629,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is cloud compliance?"
+  },
+  {
+    "number": 630,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain HIPAA in cloud."
+  },
+  {
+    "number": 631,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is PCI-DSS?"
+  },
+  {
+    "number": 632,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain SOC2."
+  },
+  {
+    "number": 633,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is cloud IAM best practice?"
+  },
+  {
+    "number": 634,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain GKE Autopilot."
+  },
+  {
+    "number": 635,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is standard GKE?"
+  },
+  {
+    "number": 636,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain node pools."
+  },
+  {
+    "number": 637,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is private GKE cluster?"
+  },
+  {
+    "number": 638,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain Workload Identity Federation."
+  },
+  {
+    "number": 639,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is cloud shell?"
+  },
+  {
+    "number": 640,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain Infrastructure Manager."
+  },
+  {
+    "number": 641,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is Artifact Analysis?"
+  },
+  {
+    "number": 642,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain vulnerability scanning."
+  },
+  {
+    "number": 643,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is organization policy service?"
+  },
+  {
+    "number": 644,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain quota exhaustion scenarios."
+  },
+  {
+    "number": 645,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What are common GCP outages?"
+  },
+  {
+    "number": 646,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain multi-region deployment."
+  },
+  {
+    "number": 647,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What is cloud resilience?"
+  },
+  {
+    "number": 648,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Explain enterprise landing zone."
+  },
+  {
+    "number": 649,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "What are common GCP interview scenarios?"
+  },
+  {
+    "number": 650,
+    "page": 534,
+    "section": "Section 7: GCP & Cloud Engineering (541–650)",
+    "question": "Design a secure scalable GCP platform."
+  },
+  {
+    "number": 651,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is Linux kernel?"
+  },
+  {
+    "number": 652,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain process management."
+  },
+  {
+    "number": 653,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is systemd?"
+  },
+  {
+    "number": 654,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain journald."
+  },
+  {
+    "number": 655,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is cron?"
+  },
+  {
+    "number": 656,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain file permissions."
+  },
+  {
+    "number": 657,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is chmod?"
+  },
+  {
+    "number": 658,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain chown."
+  },
+  {
+    "number": 659,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is sudo?"
+  },
+  {
+    "number": 660,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain SSH."
+  },
+  {
+    "number": 661,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is SCP?"
+  },
+  {
+    "number": 662,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain rsync."
+  },
+  {
+    "number": 663,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is DNS?"
+  },
+  {
+    "number": 664,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain TCP/IP."
+  },
+  {
+    "number": 665,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is HTTP?"
+  },
+  {
+    "number": 666,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain HTTPS."
+  },
+  {
+    "number": 667,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is TLS?"
+  },
+  {
+    "number": 668,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain SSL handshake."
+  },
+  {
+    "number": 669,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is load balancing?"
+  },
+  {
+    "number": 670,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain reverse proxy."
+  },
+  {
+    "number": 671,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is NGINX?"
+  },
+  {
+    "number": 672,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain HAProxy."
+  },
+  {
+    "number": 673,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is firewall?"
+  },
+  {
+    "number": 674,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain iptables."
+  },
+  {
+    "number": 675,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is nftables?"
+  },
+  {
+    "number": 676,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain SELinux."
+  },
+  {
+    "number": 677,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is AppArmor?"
+  },
+  {
+    "number": 678,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain PAM."
+  },
+  {
+    "number": 679,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is LDAP?"
+  },
+  {
+    "number": 680,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain OAuth2."
+  },
+  {
+    "number": 681,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is OpenID Connect?"
+  },
+  {
+    "number": 682,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain JWT."
+  },
+  {
+    "number": 683,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is SSO?"
+  },
+  {
+    "number": 684,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain VPN."
+  },
+  {
+    "number": 685,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is subnetting?"
+  },
+  {
+    "number": 686,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain CIDR."
+  },
+  {
+    "number": 687,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is NAT?"
+  },
+  {
+    "number": 688,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain routing."
+  },
+  {
+    "number": 689,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is BGP?"
+  },
+  {
+    "number": 690,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain VLAN."
+  },
+  {
+    "number": 691,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is VXLAN?"
+  },
+  {
+    "number": 692,
+    "page": 535,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain packet capture."
+  },
+  {
+    "number": 693,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is tcpdump?"
+  },
+  {
+    "number": 694,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain Wireshark."
+  },
+  {
+    "number": 695,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is netstat?"
+  },
+  {
+    "number": 696,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain ss command."
+  },
+  {
+    "number": 697,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is traceroute?"
+  },
+  {
+    "number": 698,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain ping troubleshooting."
+  },
+  {
+    "number": 699,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is DNS propagation?"
+  },
+  {
+    "number": 700,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain split horizon DNS."
+  },
+  {
+    "number": 701,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is certificate management?"
+  },
+  {
+    "number": 702,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain Let’s Encrypt."
+  },
+  {
+    "number": 703,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is mTLS?"
+  },
+  {
+    "number": 704,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain secrets management."
+  },
+  {
+    "number": 705,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is Vault?"
+  },
+  {
+    "number": 706,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain encryption at rest."
+  },
+  {
+    "number": 707,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is encryption in transit?"
+  },
+  {
+    "number": 708,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain IAM principles."
+  },
+  {
+    "number": 709,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is least privilege?"
+  },
+  {
+    "number": 710,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain zero trust."
+  },
+  {
+    "number": 711,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is SOC?"
+  },
+  {
+    "number": 712,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain SIEM."
+  },
+  {
+    "number": 713,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is IDS/IPS?"
+  },
+  {
+    "number": 714,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain DDoS mitigation."
+  },
+  {
+    "number": 715,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is vulnerability management?"
+  },
+  {
+    "number": 716,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain CVE."
+  },
+  {
+    "number": 717,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is patch management?"
+  },
+  {
+    "number": 718,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain threat modeling."
+  },
+  {
+    "number": 719,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is RBAC security?"
+  },
+  {
+    "number": 720,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain ABAC."
+  },
+  {
+    "number": 721,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is network segmentation?"
+  },
+  {
+    "number": 722,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain bastion hosts."
+  },
+  {
+    "number": 723,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is jump server?"
+  },
+  {
+    "number": 724,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain SSH hardening."
+  },
+  {
+    "number": 725,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is kernel panic?"
+  },
+  {
+    "number": 726,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain memory leaks."
+  },
+  {
+    "number": 727,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is CPU steal?"
+  },
+  {
+    "number": 728,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain disk I/O bottlenecks."
+  },
+  {
+    "number": 729,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is inode exhaustion?"
+  },
+  {
+    "number": 730,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain Linux troubleshooting."
+  },
+  {
+    "number": 731,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is top command?"
+  },
+  {
+    "number": 732,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain htop."
+  },
+  {
+    "number": 733,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is vmstat?"
+  },
+  {
+    "number": 734,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain iostat."
+  },
+  {
+    "number": 735,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is sar?"
+  },
+  {
+    "number": 736,
+    "page": 536,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain system performance tuning."
+  },
+  {
+    "number": 737,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is swap memory?"
+  },
+  {
+    "number": 738,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain OOM killer."
+  },
+  {
+    "number": 739,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is process zombie?"
+  },
+  {
+    "number": 740,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain orphan process."
+  },
+  {
+    "number": 741,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is shell scripting?"
+  },
+  {
+    "number": 742,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain Bash functions."
+  },
+  {
+    "number": 743,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is awk?"
+  },
+  {
+    "number": 744,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain sed."
+  },
+  {
+    "number": 745,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is grep?"
+  },
+  {
+    "number": 746,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain regex."
+  },
+  {
+    "number": 747,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is curl?"
+  },
+  {
+    "number": 748,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain wget."
+  },
+  {
+    "number": 749,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is nc command?"
+  },
+  {
+    "number": 750,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain telnet troubleshooting."
+  },
+  {
+    "number": 751,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is Linux namespace?"
+  },
+  {
+    "number": 752,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain cgroups."
+  },
+  {
+    "number": 753,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What is kernel tuning?"
+  },
+  {
+    "number": 754,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain sysctl."
+  },
+  {
+    "number": 755,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What are common Linux failures?"
+  },
+  {
+    "number": 756,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain production debugging."
+  },
+  {
+    "number": 757,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What are common networking interview scenarios?"
+  },
+  {
+    "number": 758,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Explain secure infrastructure design."
+  },
+  {
+    "number": 759,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "What are common security incidents?"
+  },
+  {
+    "number": 760,
+    "page": 537,
+    "section": "Section 8: Linux, Networking & Security (651–760)",
+    "question": "Design a zero-trust infrastructure."
+  },
+  {
+    "number": 761,
+    "page": 537,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is system design?"
+  },
+  {
+    "number": 762,
+    "page": 537,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain scalability."
+  },
+  {
+    "number": 763,
+    "page": 537,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is horizontal scaling?"
+  },
+  {
+    "number": 764,
+    "page": 537,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain vertical scaling."
+  },
+  {
+    "number": 765,
+    "page": 537,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is high availability?"
+  },
+  {
+    "number": 766,
+    "page": 537,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain fault tolerance."
+  },
+  {
+    "number": 767,
+    "page": 537,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is resiliency?"
+  },
+  {
+    "number": 768,
+    "page": 537,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain load balancing strategies."
+  },
+  {
+    "number": 769,
+    "page": 537,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is distributed system?"
+  },
+  {
+    "number": 770,
+    "page": 537,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain CAP theorem."
+  },
+  {
+    "number": 771,
+    "page": 537,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is eventual consistency?"
+  },
+  {
+    "number": 772,
+    "page": 537,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain strong consistency."
+  },
+  {
+    "number": 773,
+    "page": 537,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is message queue?"
+  },
+  {
+    "number": 774,
+    "page": 537,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain Kafka."
+  },
+  {
+    "number": 775,
+    "page": 537,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is RabbitMQ?"
+  },
+  {
+    "number": 776,
+    "page": 537,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain event-driven architecture."
+  },
+  {
+    "number": 777,
+    "page": 537,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is microservices architecture?"
+  },
+  {
+    "number": 778,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain monolith vs microservices."
+  },
+  {
+    "number": 779,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is API gateway?"
+  },
+  {
+    "number": 780,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain service discovery."
+  },
+  {
+    "number": 781,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is circuit breaker?"
+  },
+  {
+    "number": 782,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain retry mechanisms."
+  },
+  {
+    "number": 783,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is rate limiting?"
+  },
+  {
+    "number": 784,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain caching."
+  },
+  {
+    "number": 785,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is Redis?"
+  },
+  {
+    "number": 786,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain CDN."
+  },
+  {
+    "number": 787,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is edge computing?"
+  },
+  {
+    "number": 788,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain multi-region architecture."
+  },
+  {
+    "number": 789,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is disaster recovery?"
+  },
+  {
+    "number": 790,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain active-passive architecture."
+  },
+  {
+    "number": 791,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is active-active setup?"
+  },
+  {
+    "number": 792,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain data partitioning."
+  },
+  {
+    "number": 793,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is sharding?"
+  },
+  {
+    "number": 794,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain replication."
+  },
+  {
+    "number": 795,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is consensus algorithm?"
+  },
+  {
+    "number": 796,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain Raft."
+  },
+  {
+    "number": 797,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is leader election?"
+  },
+  {
+    "number": 798,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain distributed locking."
+  },
+  {
+    "number": 799,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is idempotency?"
+  },
+  {
+    "number": 800,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain API versioning."
+  },
+  {
+    "number": 801,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is observability in distributed systems?"
+  },
+  {
+    "number": 802,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain tracing in microservices."
+  },
+  {
+    "number": 803,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is service mesh?"
+  },
+  {
+    "number": 804,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain platform engineering."
+  },
+  {
+    "number": 805,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is internal developer platform?"
+  },
+  {
+    "number": 806,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain golden paths."
+  },
+  {
+    "number": 807,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is multi-tenancy?"
+  },
+  {
+    "number": 808,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain tenant isolation."
+  },
+  {
+    "number": 809,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is cloud-native architecture?"
+  },
+  {
+    "number": 810,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain event sourcing."
+  },
+  {
+    "number": 811,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is CQRS?"
+  },
+  {
+    "number": 812,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain stream processing."
+  },
+  {
+    "number": 813,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is serverless design?"
+  },
+  {
+    "number": 814,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain queue backpressure."
+  },
+  {
+    "number": 815,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is autoscaling strategy?"
+  },
+  {
+    "number": 816,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain queue-based scaling."
+  },
+  {
+    "number": 817,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is cold start?"
+  },
+  {
+    "number": 818,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain API throttling."
+  },
+  {
+    "number": 819,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is resilience testing?"
+  },
+  {
+    "number": 820,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain chaos engineering."
+  },
+  {
+    "number": 821,
+    "page": 538,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is graceful degradation?"
+  },
+  {
+    "number": 822,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain fallback strategies."
+  },
+  {
+    "number": 823,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is blue-green architecture?"
+  },
+  {
+    "number": 824,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain canary analysis."
+  },
+  {
+    "number": 825,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is workload isolation?"
+  },
+  {
+    "number": 826,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain platform reliability."
+  },
+  {
+    "number": 827,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is blast radius?"
+  },
+  {
+    "number": 828,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain bulkhead pattern."
+  },
+  {
+    "number": 829,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is anti-corruption layer?"
+  },
+  {
+    "number": 830,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain hexagonal architecture."
+  },
+  {
+    "number": 831,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is domain-driven design?"
+  },
+  {
+    "number": 832,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain bounded context."
+  },
+  {
+    "number": 833,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is technical debt?"
+  },
+  {
+    "number": 834,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain architecture governance."
+  },
+  {
+    "number": 835,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is platform scalability challenge?"
+  },
+  {
+    "number": 836,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain data lake architecture."
+  },
+  {
+    "number": 837,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is lakehouse?"
+  },
+  {
+    "number": 838,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain ML platform design."
+  },
+  {
+    "number": 839,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is feature store architecture?"
+  },
+  {
+    "number": 840,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain real-time inference design."
+  },
+  {
+    "number": 841,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is model serving architecture?"
+  },
+  {
+    "number": 842,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain ML training platform."
+  },
+  {
+    "number": 843,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is inference gateway?"
+  },
+  {
+    "number": 844,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain GPU cluster architecture."
+  },
+  {
+    "number": 845,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is edge inference?"
+  },
+  {
+    "number": 846,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain hybrid cloud architecture."
+  },
+  {
+    "number": 847,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is API-first design?"
+  },
+  {
+    "number": 848,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain workflow orchestration."
+  },
+  {
+    "number": 849,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is distributed tracing architecture?"
+  },
+  {
+    "number": 850,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain observability pipeline design."
+  },
+  {
+    "number": 851,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is DR testing?"
+  },
+  {
+    "number": 852,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain scaling bottlenecks."
+  },
+  {
+    "number": 853,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is traffic shaping?"
+  },
+  {
+    "number": 854,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain zero downtime deployment."
+  },
+  {
+    "number": 855,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What is immutable deployment?"
+  },
+  {
+    "number": 856,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Explain cloud-native patterns."
+  },
+  {
+    "number": 857,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "What are common system design interview scenarios?"
+  },
+  {
+    "number": 858,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Design a global-scale Kubernetes platform."
+  },
+  {
+    "number": 859,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Design an enterprise MLOps platform."
+  },
+  {
+    "number": 860,
+    "page": 539,
+    "section": "Section 9: System Design & Architecture (761–860)",
+    "question": "Design a highly available SaaS application."
+  },
+  {
+    "number": 861,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain a major production outage you handled."
+  },
+  {
+    "number": 862,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a difficult Kubernetes incident."
+  },
+  {
+    "number": 863,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Tell me about a failed deployment."
+  },
+  {
+    "number": 864,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain how you reduced MTTR."
+  },
+  {
+    "number": 865,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a Sev-1 incident."
+  },
+  {
+    "number": 866,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "How do you prioritize incidents?"
+  },
+  {
+    "number": 867,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain your RCA process."
+  },
+  {
+    "number": 868,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a networking issue you solved."
+  },
+  {
+    "number": 869,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain a scaling problem you fixed."
+  },
+  {
+    "number": 870,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a cloud cost optimization initiative."
+  },
+  {
+    "number": 871,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain a CI/CD pipeline failure."
+  },
+  {
+    "number": 872,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a Terraform state issue."
+  },
+  {
+    "number": 873,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain a Kubernetes upgrade challenge."
+  },
+  {
+    "number": 874,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a security incident response."
+  },
+  {
+    "number": 875,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain how you handled alert fatigue."
+  },
+  {
+    "number": 876,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a high-pressure production issue."
+  },
+  {
+    "number": 877,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain a monitoring gap you identified."
+  },
+  {
+    "number": 878,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe your on-call experience."
+  },
+  {
+    "number": 879,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain a rollback strategy you used."
+  },
+  {
+    "number": 880,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a migration project."
+  },
+  {
+    "number": 881,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain a multi-cloud challenge."
+  },
+  {
+    "number": 882,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a difficult stakeholder conversation."
+  },
+  {
+    "number": 883,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain how you mentor juniors."
+  },
+  {
+    "number": 884,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a failed architecture decision."
+  },
+  {
+    "number": 885,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain a successful automation project."
+  },
+  {
+    "number": 886,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a GitOps implementation."
+  },
+  {
+    "number": 887,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain your Kubernetes troubleshooting process."
+  },
+  {
+    "number": 888,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a DNS outage scenario."
+  },
+  {
+    "number": 889,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain pod crash debugging."
+  },
+  {
+    "number": 890,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a memory leak investigation."
+  },
+  {
+    "number": 891,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain a CPU spike incident."
+  },
+  {
+    "number": 892,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe node pressure handling."
+  },
+  {
+    "number": 893,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain cluster autoscaler issues."
+  },
+  {
+    "number": 894,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe API latency troubleshooting."
+  },
+  {
+    "number": 895,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain a database bottleneck issue."
+  },
+  {
+    "number": 896,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe an observability improvement project."
+  },
+  {
+    "number": 897,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain a service mesh issue."
+  },
+  {
+    "number": 898,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a deployment rollback scenario."
+  },
+  {
+    "number": 899,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain blue-green deployment implementation."
+  },
+  {
+    "number": 900,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe canary deployment monitoring."
+  },
+  {
+    "number": 901,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain infrastructure drift remediation."
+  },
+  {
+    "number": 902,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe an IaC governance project."
+  },
+  {
+    "number": 903,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain secret management implementation."
+  },
+  {
+    "number": 904,
+    "page": 540,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe cloud migration planning."
+  },
+  {
+    "number": 905,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain a compliance audit experience."
+  },
+  {
+    "number": 906,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe Kubernetes RBAC troubleshooting."
+  },
+  {
+    "number": 907,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain image vulnerability remediation."
+  },
+  {
+    "number": 908,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe reducing deployment time."
+  },
+  {
+    "number": 909,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain optimizing CI/CD pipelines."
+  },
+  {
+    "number": 910,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a failed release."
+  },
+  {
+    "number": 911,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain disaster recovery testing."
+  },
+  {
+    "number": 912,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe backup restoration testing."
+  },
+  {
+    "number": 913,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain a load balancer issue."
+  },
+  {
+    "number": 914,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe SSL certificate outage handling."
+  },
+  {
+    "number": 915,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain how you secure Kubernetes."
+  },
+  {
+    "number": 916,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a platform engineering initiative."
+  },
+  {
+    "number": 917,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain how you define SLOs."
+  },
+  {
+    "number": 918,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe error budget enforcement."
+  },
+  {
+    "number": 919,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain reducing infrastructure costs."
+  },
+  {
+    "number": 920,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a monitoring dashboard you built."
+  },
+  {
+    "number": 921,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain a production debugging strategy."
+  },
+  {
+    "number": 922,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe improving deployment reliability."
+  },
+  {
+    "number": 923,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain handling conflicting priorities."
+  },
+  {
+    "number": 924,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a difficult team conflict."
+  },
+  {
+    "number": 925,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain how you handle criticism."
+  },
+  {
+    "number": 926,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a project you owned end-to-end."
+  },
+  {
+    "number": 927,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain a leadership experience."
+  },
+  {
+    "number": 928,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe your communication style."
+  },
+  {
+    "number": 929,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain a project delay and recovery."
+  },
+  {
+    "number": 930,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe your biggest technical achievement."
+  },
+  {
+    "number": 931,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain your biggest failure."
+  },
+  {
+    "number": 932,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a time you learned quickly."
+  },
+  {
+    "number": 933,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain how you handle ambiguity."
+  },
+  {
+    "number": 934,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe working with cross-functional teams."
+  },
+  {
+    "number": 935,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain how you document systems."
+  },
+  {
+    "number": 936,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe knowledge-sharing initiatives."
+  },
+  {
+    "number": 937,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain improving operational excellence."
+  },
+  {
+    "number": 938,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe reducing toil."
+  },
+  {
+    "number": 939,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain self-healing infrastructure."
+  },
+  {
+    "number": 940,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe chaos engineering implementation."
+  },
+  {
+    "number": 941,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain handling a cascading failure."
+  },
+  {
+    "number": 942,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a cloud outage response."
+  },
+  {
+    "number": 943,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain Kubernetes API server failure handling."
+  },
+  {
+    "number": 944,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe etcd corruption recovery."
+  },
+  {
+    "number": 945,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain multi-region failover."
+  },
+  {
+    "number": 946,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe implementing DR architecture."
+  },
+  {
+    "number": 947,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain scaling ML inference systems."
+  },
+  {
+    "number": 948,
+    "page": 541,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe GPU resource optimization."
+  },
+  {
+    "number": 949,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain model deployment rollback."
+  },
+  {
+    "number": 950,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe ML monitoring implementation."
+  },
+  {
+    "number": 951,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain data drift remediation."
+  },
+  {
+    "number": 952,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a feature store implementation."
+  },
+  {
+    "number": 953,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain an enterprise DevOps transformation."
+  },
+  {
+    "number": 954,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe implementing GitOps at scale."
+  },
+  {
+    "number": 955,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain improving developer productivity."
+  },
+  {
+    "number": 956,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe platform reliability improvements."
+  },
+  {
+    "number": 957,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain reducing cloud spend."
+  },
+  {
+    "number": 958,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe a Kubernetes security audit."
+  },
+  {
+    "number": 959,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain your incident command process."
+  },
+  {
+    "number": 960,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe managing technical debt."
+  },
+  {
+    "number": 961,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain how you prepare for on-call."
+  },
+  {
+    "number": 962,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe improving system resilience."
+  },
+  {
+    "number": 963,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain implementing HA architecture."
+  },
+  {
+    "number": 964,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe handling a noisy neighbor issue."
+  },
+  {
+    "number": 965,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain storage outage troubleshooting."
+  },
+  {
+    "number": 966,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe cluster networking debugging."
+  },
+  {
+    "number": 967,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain debugging service discovery issues."
+  },
+  {
+    "number": 968,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe production traffic migration."
+  },
+  {
+    "number": 969,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain zero downtime upgrade strategy."
+  },
+  {
+    "number": 970,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe implementing policy as code."
+  },
+  {
+    "number": 971,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain managing secrets securely."
+  },
+  {
+    "number": 972,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe handling insider security risks."
+  },
+  {
+    "number": 973,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain improving audit readiness."
+  },
+  {
+    "number": 974,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe cloud governance implementation."
+  },
+  {
+    "number": 975,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain stakeholder management."
+  },
+  {
+    "number": 976,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe balancing speed vs stability."
+  },
+  {
+    "number": 977,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain handling unrealistic deadlines."
+  },
+  {
+    "number": 978,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe mentoring an underperforming engineer."
+  },
+  {
+    "number": 979,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain your learning strategy."
+  },
+  {
+    "number": 980,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe your approach to system design interviews."
+  },
+  {
+    "number": 981,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain how you stay updated."
+  },
+  {
+    "number": 982,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe your favorite automation project."
+  },
+  {
+    "number": 983,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain a complex debugging session."
+  },
+  {
+    "number": 984,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe handling customer-impacting incidents."
+  },
+  {
+    "number": 985,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain reducing deployment risk."
+  },
+  {
+    "number": 986,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe implementing observability at scale."
+  },
+  {
+    "number": 987,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain SRE best practices."
+  },
+  {
+    "number": 988,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe scaling Kubernetes clusters."
+  },
+  {
+    "number": 989,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain enterprise platform modernization."
+  },
+  {
+    "number": 990,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe migrating from monolith to microservices."
+  },
+  {
+    "number": 991,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain designing an ML platform for millions of users."
+  },
+  {
+    "number": 992,
+    "page": 542,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe scaling Kafka infrastructure."
+  },
+  {
+    "number": 993,
+    "page": 543,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain implementing platform security."
+  },
+  {
+    "number": 994,
+    "page": 543,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe optimizing Kubernetes costs."
+  },
+  {
+    "number": 995,
+    "page": 543,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain enterprise incident management."
+  },
+  {
+    "number": 996,
+    "page": 543,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe improving team culture."
+  },
+  {
+    "number": 997,
+    "page": 543,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain how you prepare for Google interviews."
+  },
+  {
+    "number": 998,
+    "page": 543,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Describe your ideal platform architecture."
+  },
+  {
+    "number": 999,
+    "page": 543,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Explain your long-term technical vision."
+  },
+  {
+    "number": 1000,
+    "page": 543,
+    "section": "Section 10: SRE, Behavioural & Scenario Questions",
+    "question": "Design and explain a complete enterprise-grade DevOps + MLOps platform for Google-scale systems."
+  }
+]

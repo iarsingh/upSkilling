@@ -1,0 +1,34 @@
+---
+date: 2029-07-21
+slot: 02:00
+format: mcq
+status: scheduled
+questionId: pdf-0353
+---
+
+Previous quiz answer — CI/CD & GitOps · PDF #352
+Topic: Explain artifact promotion.
+Which release practice preserves artifact identity?
+
+B. Promote and deploy the tested immutable digest, with provenance or signature checks under a trusted policy.
+
+Why: A content digest identifies particular bytes; tags are references that may be mutable. Trust verification additionally requires a policy for accepted signers or provenance. Store release metadata linking tests to the deployed digest.
+
+Practical takeaway: Check the running image digest against the approved release artifact.
+
+Today's CI/CD & GitOps scenario quiz · PDF #353
+
+Interview topic: What is environment drift?
+
+A long-lived feature branch diverges from the release branch. The team repeatedly resolves large conflicts immediately before deployment.
+
+Which practice most directly reduces integration risk?
+
+A. Resolve every conflict by choosing one side without understanding behavior.
+B. Keep changes isolated for longer so conflicts grow before review.
+C. Use version numbers as a replacement for compatibility testing.
+D. Integrate small changes frequently with automated checks and explicit review of conflicting intent.
+
+Which option would you choose, and why? The answer will appear in the next quiz post.
+
+#DevOps #GitOps #CICD

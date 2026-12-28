@@ -13,7 +13,12 @@ B. An inventory of software components used to support supply-chain analysis
 
 Why: A software bill of materials records components and dependencies. It supports vulnerability and license analysis but does not prove that the software is secure or that every vulnerable component is exploitable.
 
-Today's System Design quiz
+Practical takeaway: Turn the security decision into an enforced control and verify its behavior with a safe failure test.
+
+Today's System Design scenario quiz
+
+A recommendations dependency takes five seconds to fail. Every product-page request calls it, causing application threads to accumulate while the dependency is unavailable.
+
 A service receives repeated failures from an unavailable dependency. What does a circuit breaker primarily do?
 
 A. Make the dependency strongly consistent

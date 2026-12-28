@@ -13,7 +13,12 @@ D. Capture the reason and context, then review the disagreement with the operato
 
 Why: Disagreements may expose missing context, changed policy, model errors or operator mistakes. Capture evidence and adjudicate it before using overrides as training labels.
 
-Today's DSA quiz
+Practical takeaway: Make the customer constraint, decision owner and measurable outcome explicit before expanding scope.
+
+Today's DSA scenario quiz
+
+An API gateway must cache up to 50,000 recent authorization lookups. On every hit, that entry becomes most recently used; when full, the least recently used entry must be removed.
+
 Which data structures support an LRU cache with expected O(1) lookup, insert and eviction?
 
 A. Hash map plus doubly linked list
